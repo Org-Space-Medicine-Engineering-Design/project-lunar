@@ -22,12 +22,16 @@ Outputs:
 
 from __future__ import annotations
 
+import sys
 from pathlib import Path
 import numpy as np
 import pandas as pd
 import matplotlib.pyplot as plt
 from scipy.linalg import pinvh
 from scipy.spatial.distance import mahalanobis
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "NHANES"))
+from nhanes_reference_rows import select_reference_rows  # noqa: E402
 
 TRUE_17_VARIABLES = [
     "ALBUMIN",
@@ -112,6 +116,10 @@ def coalesce_columns(df: pd.DataFrame, primary: str | None, secondary: str | Non
 
 def load_nhanes(path: Path) -> pd.DataFrame:
     raw = pd.read_csv(path, low_memory=False)
+    # Reference rows: 2001-2002 LBDS* names, first exam only, 2017-2018 not counted twice.
+    raw, row_audit = select_reference_rows(raw)
+    print("NHANES reference row selection:")
+    print(row_audit.to_string(index=False))
     out = pd.DataFrame(index=raw.index)
 
     if "SEQN" in raw.columns:
@@ -350,8 +358,24 @@ def plot_trajectories(long: pd.DataFrame, out_png: Path, out_pdf: Path):
     plt.close(fig)
 
 
+def build_workbook_openpyxl(output_path: Path, long: pd.DataFrame, phase_summary: pd.DataFrame, delta_table: pd.DataFrame, reference_stats: pd.DataFrame, analysis_panel: pd.DataFrame, method_rows: list[list]):
+    """Same sheets and values as build_workbook(), using only packages in requirements.txt."""
+    with pd.ExcelWriter(output_path, engine="openpyxl") as writer:
+        pd.DataFrame(method_rows[1:], columns=method_rows[0]).to_excel(writer, index=False, sheet_name="README_Methods")
+        long.to_excel(writer, index=False, sheet_name="Subject_Distances")
+        phase_summary.to_excel(writer, index=False, sheet_name="Phase_Summary")
+        delta_table.to_excel(writer, index=False, sheet_name="Phase_Deltas")
+        reference_stats.to_excel(writer, index=False, sheet_name="NHANES_Reference")
+        analysis_panel.to_excel(writer, index=False, sheet_name="Analysis_Panel")
+
+
 def build_workbook(output_path: Path, long: pd.DataFrame, phase_summary: pd.DataFrame, delta_table: pd.DataFrame, reference_stats: pd.DataFrame, analysis_panel: pd.DataFrame, method_rows: list[list]):
-    from artifact_tool import Workbook, SpreadsheetFile
+    try:
+        from artifact_tool import Workbook, SpreadsheetFile
+    except ImportError:
+        # artifact_tool is not on PyPI or in requirements.txt; fall back to a plain openpyxl workbook.
+        build_workbook_openpyxl(output_path, long, phase_summary, delta_table, reference_stats, analysis_panel, method_rows)
+        return
 
     wb = Workbook.create()
 
@@ -477,6 +501,7 @@ def main():
         "Variable": TRUE_17_VARIABLES,
         "NHANES_Column_Primary": [NHANES_MAP.get(v, "") for v in TRUE_17_VARIABLES],
         "NHANES_Column_Secondary": [NHANES_SECOND_DAY_MAP.get(v, "") for v in TRUE_17_VARIABLES],
+        "NHANES_Column_2001_2002": [{"LBXSAPSI": "LBDSAPSI", "LBXSTB": "LBDSTB", "LBXSCR": "LBDSCR"}.get(NHANES_MAP.get(v, ""), "") for v in TRUE_17_VARIABLES],
         "Derived_in_NHANES": [v in ["ALBUMIN/GLOBULIN RATIO", "BUN/CREATININE RATIO"] for v in TRUE_17_VARIABLES],
         "Log_Transformed": [v in SKEWED_VARS for v in TRUE_17_VARIABLES],
     })
@@ -484,6 +509,7 @@ def main():
     method_rows = [
         ["Section", "Description"],
         ["Reference population", f"NHANES complete-case participants with non-missing positive values for all 17 biomarkers were retained (N = {len(nhanes):,})."],
+        ["Reference rows", "2001-2002 alkaline phosphatase, total bilirubin and creatinine are read from their 2001-2002 names (LBDSAPSI, LBDSTB, LBDSCR). The 2001-2002 second-exam rows (repeat draws) are excluded, so each participant contributes first-exam values only. 2017-2018 rows are excluded because the same participants are re-issued in the 2017-March 2020 pre-pandemic file."],
         ["Biomarker panel", "The 17-variable panel excluded CRP because CRP was not available in NHANES."],
         ["Phase aggregation", "Inspiration4 preflight was averaged across L-92, L-44, and L-3; postflight was averaged across R+1, R+45, R+82, and R+194. Bed rest was summarized as Pre-BR, In-BR, and Post-BR."],
         ["Transformation", "Right-skewed markers were natural-log transformed before reference scaling."],
