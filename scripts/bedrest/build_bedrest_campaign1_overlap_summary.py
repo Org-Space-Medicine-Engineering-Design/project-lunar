@@ -90,11 +90,12 @@ RAW_TO_INSPIRATION4: Dict[str, str] = {
     "chloride mmol/l": "CHLORIDE",
     "calcium": "CALCIUM",
     "calcium mg/dl": "CALCIUM",
+    "calcium mmol/l": "CALCIUM",
     "serum calcium (icp)": "CALCIUM",
     "serum calcium (icp) mg/dl": "CALCIUM",
     "serum calcium (icp) mmol/l": "CALCIUM",
-    "pcba-ionized calcium": "CALCIUM",
-    "pcba-ionized calcium mmol/l": "CALCIUM",
+    "pcba-ionized calcium": "IONIZED CALCIUM",
+    "pcba-ionized calcium mmol/l": "IONIZED CALCIUM",
     "carbon dioxide": "CARBON DIOXIDE",
     "carbon dioxide mmol/l": "CARBON DIOXIDE",
     # Inflammation
@@ -253,6 +254,13 @@ def map_to_inspiration4(source_file: str, raw_var: str, canonical: str, sample_t
     return None, None, False
 
 
+def normalize_measurement(i4_var: Optional[str], value: float, unit: Optional[str]) -> Tuple[float, Optional[str]]:
+    """Convert total calcium to the mg/dL reference unit; keep ionized calcium separate."""
+    if i4_var == "CALCIUM" and unit is not None and str(unit).strip().lower() == "mmol/l":
+        return value * 4.008, "mg/dL"
+    return value, unit
+
+
 def open_csv_files(input_path: Path) -> Iterable[Tuple[str, pd.DataFrame]]:
     """Yield (filename, dataframe) for all CSV files in a directory or ZIP archive."""
     if input_path.is_file() and input_path.suffix.lower() == ".zip":
@@ -306,6 +314,7 @@ def rows_from_standard_wide(source_file: str, df: pd.DataFrame) -> List[dict]:
             canonical = canonicalize_variable(raw_var)
             sample_type = infer_sample_type(source_file, raw_var)
             i4_var, match_note, is_overlap = map_to_inspiration4(source_file, raw_var, canonical, sample_type)
+            value_num, unit = normalize_measurement(i4_var, value_num, unit)
             time_min = np.nan
             if normalize_key(raw_var) == "time (min)":
                 canonical = "Time"
@@ -354,6 +363,8 @@ def rows_from_long_value_file(source_file: str, df: pd.DataFrame) -> List[dict]:
         canonical = canonicalize_variable(str(raw_var))
         sample_type = infer_sample_type(source_file, str(raw_var))
         i4_var, match_note, is_overlap = map_to_inspiration4(source_file, str(raw_var), canonical, sample_type)
+        unit = infer_unit(str(raw_var))
+        value_num, unit = normalize_measurement(i4_var, value_num, unit)
         rows.append(
             {
                 "Dataset": DATASET_NAME,
@@ -370,7 +381,7 @@ def rows_from_long_value_file(source_file: str, df: pd.DataFrame) -> List[dict]:
                 "Value_Raw": raw_value,
                 "Value_Numeric": value_num,
                 "Value_Flag": value_flag,
-                "Unit": infer_unit(str(raw_var)),
+                "Unit": unit,
                 "Statistic": rec.get("Statistic", np.nan),
                 "Time_Period": rec.get("Time_Period", np.nan),
                 "Trial": rec.get("Trial", np.nan),

@@ -4,7 +4,9 @@ All notable changes to the active LUNAR workflow are documented here. The Data C
 
 ## Unreleased
 
-Changes after the frozen baseline will be added here under an appropriate heading.
+### Fixed
+
+- **Exploratory / post-submission:** Keep ionized calcium separate from total calcium, convert total calcium in mmol/L to mg/dL, and assert that each Bed Rest variable has at most one distinct recorded unit before aggregation.
 
 ## hrp-data-challenge-v1.0.0 — Data Challenge submission baseline
 
