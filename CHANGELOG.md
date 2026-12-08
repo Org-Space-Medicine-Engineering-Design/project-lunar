@@ -6,6 +6,10 @@ All notable changes to the active LUNAR workflow are documented here. The Data C
 
 Changes after the frozen baseline will be added here under an appropriate heading.
 
+### Documentation
+
+- Corrected the README's 17-variable analysis panel to match the executable cross-dataset analysis scripts.
+
 ## hrp-data-challenge-v1.0.0 — Data Challenge submission baseline
 
 ### Fixed scientific scope

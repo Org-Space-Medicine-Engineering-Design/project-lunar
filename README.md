@@ -17,7 +17,7 @@ The submitted demonstration used publicly available proxy data:
 | Ground analog | UTMB Bed Rest Campaign 1 | 3 participants with complete profiles across study phases |
 | Operational spaceflight example | Inspiration4 | 4 crewmembers with comparable pre- and post-flight profiles |
 
-The locked shared panel contains 17 biochemical variables: albumin, globulin, albumin/globulin ratio, ALT, AST, BUN, creatinine, BUN/creatinine ratio, calcium, chloride, carbon dioxide, glucose, potassium, sodium, total protein, anion gap, and osmolality.
+The analysis panel contains 17 biochemical variables: albumin, alkaline phosphatase, ALT, AST, total bilirubin, calcium, carbon dioxide, chloride, creatinine, glucose, potassium, total protein, sodium, BUN, globulin, albumin/globulin ratio, and BUN/creatinine ratio.
 
 The baseline workflow:
 
