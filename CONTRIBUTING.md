@@ -10,7 +10,7 @@
 2. **Create one branch for one task.** Start it from your updated `main`. Name it for the work, such as `docs/data-source-map` or `fix/bedrest-calcium`.
 3. **Edit and commit.** A commit saves your edits with a short message. Check that your branch contains only the intended changes and that everything you added can be shared publicly.
 4. **Open a pull request (PR).** If your work took a while, check for upstream updates. If you need to catch up, bring your fork's updated `main` into your task branch. On the PR page, set the **base** to the organization’s `project-lunar` repository and `main` branch. Set the **head** to your fork and your task branch. Check **Files changed** before submitting.
-5. **Fill in the PR template.** Open a draft if you want early feedback or the change depends on an open decision. When the work is ready for formal review, select **Ready for review** if it was a draft. If you can't use the **Reviewers** panel, mention a LUNAR maintainer by their GitHub username in the PR description so they can route it.
+5. **Fill in the PR template.** Open a draft if you want early feedback or the change depends on an open decision. When the work is ready for formal review, select **Ready for review** if it was a draft. Request review from LUNAR lead Hayley Brawley (`@hbrawley19`) in the **Reviewers** panel. If you can't use the panel, mention her in the PR description. Hayley can review the change herself when eligible or request review from another eligible contributor. If Hayley opened the PR, she requests review from someone else.
 6. **Respond and revise.** Save requested edits on the same task branch. GitHub adds them to the open PR. Reply to feedback in the PR so the reviewer can see what changed.
 
 Maintainers with write access can create a task branch in the organization repository and open a PR from that branch. The same review requirements apply.
@@ -30,6 +30,6 @@ Maintainers with write access can create a task branch in the organization repos
 
 ## Review and merge
 
-The author proposes the change. An eligible reviewer checks the edits and validation evidence and records approval in GitHub. A maintainer merges after at least one required approval and resolution of review conversations. When new edits invalidate approval, the updated PR needs a fresh approval. GitHub also requires approval from someone other than the person who made the most recent reviewable push.
+The author proposes the change. An eligible reviewer checks the edits and validation evidence and records approval in GitHub. The OSMED repository maintainer merges after at least one required approval and resolution of review conversations. When new edits invalidate approval, the updated PR needs a fresh approval. GitHub also requires approval from someone other than the person who made the most recent reviewable push.
 
 Small documentation edits can be reviewed asynchronously. Subgroup-specific work can be discussed in its subgroup. Bring changes that affect shared methods, data, outputs, or interpretation to the monthly LUNAR meeting and record the decision and formal approval in the PR.
