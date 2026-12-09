@@ -4,7 +4,9 @@ All notable changes to the active LUNAR workflow are documented here. The Data C
 
 ## Unreleased
 
-Changes after the frozen baseline will be added here under an appropriate heading.
+### Fixed
+
+- **Exploratory / post-submission (DEI review follow-up):** Keep ionized calcium separate; drop ICP mmol/L rows only when the same subject/accession has the mg/dL result, preserving mmol/L-only measurements. Canonicalize equivalent unit-label casing, scope Bed Rest unit assertions to analysis-panel variables, and regenerate labeled overlap and Final 18 input workbooks under `output/exploratory/bedrest_calcium_fix/`. Leave Flight Chemistry vs. ICP aggregation unchanged pending the data-decisions log.
 
 ## hrp-data-challenge-v1.0.0 — Data Challenge submission baseline
 
