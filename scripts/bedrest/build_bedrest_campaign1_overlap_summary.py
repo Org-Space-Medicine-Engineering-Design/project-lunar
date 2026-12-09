@@ -196,16 +196,25 @@ def infer_unit(raw_var: str) -> Optional[str]:
     """Infer units from the column name when units are embedded in the header."""
     if raw_var is None:
         return None
+
+    def canonical_unit(unit: str) -> str:
+        normalized = re.sub(r"\s+", "", unit).lower()
+        return {
+            "mg/dl": "mg/dL",
+            "g/dl": "g/dL",
+            "mmol/l": "mmol/L",
+            "u/l": "U/L",
+        }.get(normalized, unit)
+
     s = str(raw_var)
     for pat in UNIT_PATTERNS:
         if re.search(re.escape(pat), s, flags=re.I):
-            # Preserve canonical capitalization for common units.
             found = re.search(re.escape(pat), s, flags=re.I).group(0)
-            return found.replace("g/Dl", "g/dL").replace("mg/dl", "mg/dL").replace("mmol/l", "mmol/L")
+            return canonical_unit(found)
     # Some variables encode units inside parentheses.
     m = re.search(r"\(([^)]*(?:%|mL|mg|g|mmol|U/L|pg|ng|uIU)[^)]*)\)", s, flags=re.I)
     if m:
-        return m.group(1)
+        return canonical_unit(m.group(1))
     return None
 
 
@@ -254,13 +263,6 @@ def map_to_inspiration4(source_file: str, raw_var: str, canonical: str, sample_t
     return None, None, False
 
 
-def normalize_measurement(i4_var: Optional[str], value: float, unit: Optional[str]) -> Tuple[float, Optional[str]]:
-    """Convert total calcium to the mg/dL reference unit; keep ionized calcium separate."""
-    if i4_var == "CALCIUM" and unit is not None and str(unit).strip().lower() == "mmol/l":
-        return value * 4.008, "mg/dL"
-    return value, unit
-
-
 def open_csv_files(input_path: Path) -> Iterable[Tuple[str, pd.DataFrame]]:
     """Yield (filename, dataframe) for all CSV files in a directory or ZIP archive."""
     if input_path.is_file() and input_path.suffix.lower() == ".zip":
@@ -298,6 +300,7 @@ def rows_from_standard_wide(source_file: str, df: pd.DataFrame) -> List[dict]:
         date = rec.get("Date", np.nan)
         test_phase = rec.get("Test_Phase", np.nan)
         br_day = rec.get("BR_Day", np.nan)
+        accession_number = rec.get("Accession Number", rec.get("Accession_Number", np.nan))
         panel = rec.get("Panel", np.nan)
         statistic = rec.get("Statistic", np.nan)
         time_period = rec.get("Time_Period", np.nan)
@@ -314,7 +317,6 @@ def rows_from_standard_wide(source_file: str, df: pd.DataFrame) -> List[dict]:
             canonical = canonicalize_variable(raw_var)
             sample_type = infer_sample_type(source_file, raw_var)
             i4_var, match_note, is_overlap = map_to_inspiration4(source_file, raw_var, canonical, sample_type)
-            value_num, unit = normalize_measurement(i4_var, value_num, unit)
             time_min = np.nan
             if normalize_key(raw_var) == "time (min)":
                 canonical = "Time"
@@ -329,6 +331,7 @@ def rows_from_standard_wide(source_file: str, df: pd.DataFrame) -> List[dict]:
                 "Date": date,
                 "Test_Phase": test_phase,
                 "BR_Day": pd.to_numeric(br_day, errors="coerce"),
+                "Accession_Number": accession_number,
                 "Panel": panel,
                 "Variable_Raw": raw_var,
                 "Variable_Canonical": canonical,
@@ -364,7 +367,6 @@ def rows_from_long_value_file(source_file: str, df: pd.DataFrame) -> List[dict]:
         sample_type = infer_sample_type(source_file, str(raw_var))
         i4_var, match_note, is_overlap = map_to_inspiration4(source_file, str(raw_var), canonical, sample_type)
         unit = infer_unit(str(raw_var))
-        value_num, unit = normalize_measurement(i4_var, value_num, unit)
         rows.append(
             {
                 "Dataset": DATASET_NAME,
@@ -375,6 +377,7 @@ def rows_from_long_value_file(source_file: str, df: pd.DataFrame) -> List[dict]:
                 "Date": rec.get("Date", np.nan),
                 "Test_Phase": rec.get("Test_Phase", np.nan),
                 "BR_Day": pd.to_numeric(rec.get("BR_Day", np.nan), errors="coerce"),
+                "Accession_Number": rec.get("Accession Number", rec.get("Accession_Number", np.nan)),
                 "Panel": np.nan,
                 "Variable_Raw": str(raw_var),
                 "Variable_Canonical": canonical,
@@ -397,6 +400,31 @@ def rows_from_long_value_file(source_file: str, df: pd.DataFrame) -> List[dict]:
     return rows
 
 
+def drop_duplicate_total_calcium_units(master: pd.DataFrame) -> pd.DataFrame:
+    """Drop ICP mmol/L rows only when the same accession also has its mg/dL result."""
+    key_cols = [
+        "Source_File",
+        "Subject_ID",
+        "Accession_Number",
+        "Inspiration4_Variable",
+    ]
+    required = {*key_cols, "Unit", "Variable_Raw"}
+    missing = required - set(master.columns)
+    if missing:
+        raise ValueError(f"Bed Rest master is missing duplicate-detection columns: {sorted(missing)}")
+
+    is_icp_total_calcium = (
+        master["Inspiration4_Variable"].eq("CALCIUM")
+        & master["Variable_Raw"].astype(str).str.contains(r"serum\s+calcium\s*\(icp", case=False, regex=True)
+    )
+    is_mg_dl = is_icp_total_calcium & master["Unit"].astype(str).str.strip().str.lower().eq("mg/dl")
+    is_mmol_l = is_icp_total_calcium & master["Unit"].astype(str).str.strip().str.lower().eq("mmol/l")
+    mg_dl_keys = master.loc[is_mg_dl, key_cols].dropna(subset=key_cols).drop_duplicates()
+    mmol_l = master.loc[is_mmol_l]
+    duplicate_index = mmol_l.reset_index().merge(mg_dl_keys, on=key_cols, how="inner")["index"]
+    return master.drop(index=duplicate_index).copy()
+
+
 def build_master_long(input_path: Path) -> pd.DataFrame:
     """Build a long-format master table from all raw CSV files."""
     all_rows: List[dict] = []
@@ -413,7 +441,7 @@ def build_master_long(input_path: Path) -> pd.DataFrame:
     master.loc[master["Subject_ID"].isin(["nan", "None", ""]), "Subject_ID"] = np.nan
     master["Test_Phase"] = master["Test_Phase"].astype(str).str.strip()
     master.loc[master["Test_Phase"].isin(["nan", "None", ""]), "Test_Phase"] = np.nan
-    return master
+    return drop_duplicate_total_calcium_units(master)
 
 
 def derive_overlap_variables(overlap: pd.DataFrame) -> pd.DataFrame:
@@ -565,7 +593,7 @@ def make_missingness_tables(overlap: pd.DataFrame) -> Tuple[pd.DataFrame, pd.Dat
     )
     grid = pd.MultiIndex.from_product([subjects, phases, variables], names=["Subject_ID", "Test_Phase", "Inspiration4_Variable"]).to_frame(index=False)
     cov = pd.merge(grid, present, on=["Subject_ID", "Test_Phase", "Inspiration4_Variable"], how="left")
-    cov["Present"] = cov["Present"].fillna(False)
+    cov["Present"] = cov["Present"].fillna(False).astype(bool)
 
     missing_by_variable = cov.groupby("Inspiration4_Variable").agg(Expected=("Present", "size"), Present=("Present", "sum")).reset_index()
     missing_by_variable["Missing"] = missing_by_variable["Expected"] - missing_by_variable["Present"]
@@ -596,6 +624,8 @@ def build_summary_tables(master: pd.DataFrame, overlap: pd.DataFrame) -> Dict[st
     dataset_inventory = pd.DataFrame(
         [
             ["Dataset", "Campaign 1 Bed Rest / LUNAR Inspiration4 overlap subset"],
+            ["Analysis status", "Exploratory / post-submission; DEI review follow-up, not original Data Challenge results."],
+            ["Calcium unit QC", "Separate ionized calcium; drop an ICP mmol/L row only when the same subject/accession also has the ICP mg/dL result. Preserve mmol/L-only accessions."],
             ["Overlap cohort participants", len(OVERLAP_COHORT)],
             ["Participant IDs", ", ".join(OVERLAP_COHORT)],
             ["Test phases", ", ".join(["PRE_TEST", "IN_TEST", "POST_TEST"])],
