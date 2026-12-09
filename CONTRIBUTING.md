@@ -32,4 +32,6 @@ Maintainers with write access can create a task branch in the organization repos
 
 The author proposes the change. An eligible reviewer checks the edits and validation evidence and records approval in GitHub. The OSMED repository maintainer merges after at least one required approval and resolution of review conversations. When new edits invalidate approval, the updated PR needs a fresh approval. GitHub also requires approval from someone other than the person who made the most recent reviewable push.
 
+For PRs into `main`, authorized maintainers may bypass approval only to clarify existing instructions or document what was included in the original HRP Data Challenge submission.
+
 Small documentation edits can be reviewed asynchronously. Subgroup-specific work can be discussed in its subgroup. Bring changes that affect shared methods, data, outputs, or interpretation to the monthly LUNAR meeting and record the decision and formal approval in the PR.
