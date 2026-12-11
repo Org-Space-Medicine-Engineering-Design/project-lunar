@@ -19,6 +19,7 @@ Outputs:
 from __future__ import annotations
 
 import argparse
+import sys
 from pathlib import Path
 import numpy as np
 import pandas as pd
@@ -26,6 +27,9 @@ import matplotlib.pyplot as plt
 from scipy.spatial.distance import mahalanobis
 from scipy.linalg import pinvh
 from scipy.stats import gaussian_kde
+
+sys.path.insert(0, str(Path(__file__).resolve().parents[1] / "NHANES"))
+from nhanes_reference_rows import select_reference_rows  # noqa: E402
 
 TRUE_17_VARIABLES = [
     "ALBUMIN",
@@ -111,6 +115,10 @@ def coalesce_columns(df: pd.DataFrame, primary: str | None, secondary: str | Non
 
 def load_nhanes(path: Path) -> pd.DataFrame:
     raw = pd.read_csv(path, low_memory=False)
+    # Reference rows: 2001-2002 LBDS* names, first exam only, 2017-2018 not counted twice.
+    raw, row_audit = select_reference_rows(raw)
+    print("NHANES reference row selection:")
+    print(row_audit.to_string(index=False))
     out = pd.DataFrame(index=raw.index)
     if "SEQN" in raw.columns:
         out["SEQN"] = raw["SEQN"]
