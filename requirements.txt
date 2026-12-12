@@ -1,7 +1,18 @@
-pandas
-numpy
-scipy
-scikit-learn
-openpyxl
-matplotlib
-jupyter
+# LUNAR submission analysis environment. Use Python 3.12.
+# NumPy 1.26.4 is required by the tagged bootstrap script's phase labeling.
+numpy==1.26.4
+pandas==2.2.3
+scipy==1.14.1
+scikit-learn==1.5.2
+matplotlib==3.9.2
+
+# Excel input and output for the statistical comparison and data summaries.
+openpyxl==3.1.5
+statsmodels==0.14.4
+XlsxWriter==3.2.0
+
+# Notebook interface.
+jupyter==1.1.1
+
+# The tagged full-reference script also uses artifact_tool for its Excel export.
+# These public dependencies support its calculations and CSV output.

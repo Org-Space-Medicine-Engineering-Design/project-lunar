@@ -3,7 +3,7 @@
 ## NASA Human Research Program Data Challenge
 
 > **Repository status**  
-> `main` is the current development line. The submitted Data Challenge demonstration will be preserved as the protected release tag `hrp-data-challenge-v1.0.0` after the submission-baseline pull request is merged. Subsequent improvements belong in reviewed pull requests and must not be described as results of the original submission.
+> `main` is the current development line. The protected release tag [`hrp-data-challenge-v1.0.0`](https://github.com/Org-Space-Medicine-Engineering-Design/project-lunar/tree/hrp-data-challenge-v1.0.0) preserves the submitted Data Challenge demonstration. Subsequent improvements belong in reviewed pull requests and must not be described as results of the original submission.
 
 LUNAR is a reference-based framework for interpreting small, longitudinal astronaut biomedical datasets against a documented terrestrial reference population. It retains each participant-by-phase profile, provides marker-level context, and supplements it with a covariance-adjusted whole-profile distance.
 
@@ -70,7 +70,7 @@ External contributors should work in a fork; maintainers may work in a feature b
 4. Describe the scientific purpose, affected data or variables, validation performed, and documentation changes.
 5. Wait for review before merging.
 
-See [CONTRIBUTING.md](CONTRIBUTING.md) for the full workflow. A merge into `main` advances the active project; the protected Data Challenge tag remains the historical, reproducible baseline.
+See [CONTRIBUTING.md](CONTRIBUTING.md) for the full workflow, [the data decisions log](docs/data-decisions.md) for agreed rules, and [the validation guide](docs/validation/README.md) for before-and-after checks. A merge into `main` advances the active project; the protected Data Challenge tag remains the historical, reproducible baseline.
 
 ## AI usage statement
 
