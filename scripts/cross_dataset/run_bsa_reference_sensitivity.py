@@ -881,7 +881,8 @@ def save_conditioning_plot(conditioning: pd.DataFrame) -> None:
                     color=panel_colors[index],
                     marker="s",
                     s=22,
-                    zorder=4,
+                    zorder=5,
+                    clip_on=False,
                 )
                 axes[1].annotate(
                     "≈ 0\n(rank 15/17)",
@@ -892,7 +893,8 @@ def save_conditioning_plot(conditioning: pd.DataFrame) -> None:
                     va="bottom",
                     fontsize=7.5,
                     color=panel_colors[index],
-                    clip_on=True,
+                    clip_on=False,
+                    zorder=6,
                 )
     axes[0].set_yscale("log")
     axes[0].set_ylim(bottom=1, top=max(conditioning["Condition_Number"]) * 100)
@@ -901,7 +903,7 @@ def save_conditioning_plot(conditioning: pd.DataFrame) -> None:
     for ax in axes:
         ax.set_xticks(x, labels, rotation=0, ha="center")
         style_axis(ax)
-    axes[1].set_ylim(-0.055, 0.31)
+    axes[1].set_ylim(0.0, 0.30)
     axes[0].set_title("A. Covariance conditioning", loc="left")
     axes[1].set_title("B. Minimum eigenvalue", loc="left")
     fig.suptitle("NHANES reference covariance by panel and cycle policy", y=0.99)
