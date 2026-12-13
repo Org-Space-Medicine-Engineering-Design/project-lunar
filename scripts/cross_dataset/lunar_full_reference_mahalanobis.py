@@ -168,6 +168,11 @@ def load_bedrest(path: Path) -> pd.DataFrame:
     df["Value_Numeric"] = pd.to_numeric(df["Value_Numeric"], errors="coerce")
     df = df.dropna(subset=["Subject_ID", "Test_Phase", "Inspiration4_Variable", "Value_Numeric"])
 
+    assert "Unit" in df.columns, "Bed Rest overlap data must include Unit before aggregation."
+    unit_counts = df.groupby("Inspiration4_Variable", dropna=False)["Unit"].nunique()
+    mixed_units = unit_counts[unit_counts.gt(1)]
+    assert mixed_units.empty, f"Bed Rest variables have multiple recorded units: {mixed_units.to_dict()}"
+
     avg = df.groupby(["Subject_ID", "Test_Phase", "Inspiration4_Variable"], as_index=False)["Value_Numeric"].mean()
     wide = avg.pivot_table(index=["Subject_ID", "Test_Phase"], columns="Inspiration4_Variable", values="Value_Numeric", aggfunc="mean")
     wide = wide.reset_index().rename(columns={"Test_Phase": "Analysis_Phase"})
