@@ -1,0 +1,5 @@
+Analysis_Label,Reference_N,Condition_Number,Minimum_Eigenvalue,Maximum_Eigenvalue,Covariance_Rank,Precision_Method,Reference_Scenario,Panel,Panel_Size,Largest_Eigenvalue,Seed,N_Iterations
+Exploratory / post-submission,66763,10.945287481467012,0.21796785893778373,2.3857208777938923,14,symmetric Moore-Penrose pseudoinverse,all_main_cycles,14 measured,14,2.3857208777938923,42,1000
+Exploratory / post-submission,66763,1.9972890916945704e+16,-5.566954153021467e-16,2.6628856304276036,15,symmetric Moore-Penrose pseudoinverse,all_main_cycles,17 comparator,17,2.6628856304276036,42,1000
+Exploratory / post-submission,60882,10.859477304761416,0.22060910139306456,2.395699529801789,14,symmetric Moore-Penrose pseudoinverse,duplicate_adjusted_drop_2017-2018,14 measured,14,2.395699529801789,42,1000
+Exploratory / post-submission,60882,5824716009932769.0,-1.2546100788113525e-15,2.645221416373995,15,symmetric Moore-Penrose pseudoinverse,duplicate_adjusted_drop_2017-2018,17 comparator,17,2.645221416373995,42,1000
