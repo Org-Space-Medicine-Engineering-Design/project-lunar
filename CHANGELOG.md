@@ -6,6 +6,10 @@ All notable changes to the active LUNAR workflow are documented here. The Data C
 
 Changes after the frozen baseline will be added here under an appropriate heading.
 
+### Added
+
+- Add an exploratory, non-imputing Missingness & Coverage Report for Bed Rest Campaign 1, Inspiration4, and NHANES, including participant-phase coverage, draw counts, BUN/creatinine derivation audit, source/unit inventory, and summary figures. New outputs are isolated under `output/exploratory/missingness_report/`; baseline inputs and workbooks are read-only.
+
 ## hrp-data-challenge-v1.0.0 — Data Challenge submission baseline
 
 ### Fixed scientific scope
