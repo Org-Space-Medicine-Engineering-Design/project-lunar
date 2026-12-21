@@ -4,7 +4,7 @@
 
 **Author:** José Ignacio García Ojeda (Independent Researcher, Actimbar SpA)
 **Status date:** 21 December 2026
-**Public beta viewer (English/Spanish toggle, English by default):** <https://actimbar.deosorno.cl/arn_gemelo_medula/visor/>
+**Public beta viewer (English/Spanish toggle, English by default):** <https://garciaojedajoseignacio.github.io/project-lunar/>
 **Simulator source snapshot:** <https://github.com/garciaojedajoseignacio/actimbar/tree/main/arn_gemelo_medula>
 
 ## Purpose
