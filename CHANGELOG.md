@@ -4,7 +4,11 @@ All notable changes to the active LUNAR workflow are documented here. The Data C
 
 ## Unreleased
 
-Changes after the frozen baseline will be added here under an appropriate heading.
+### Added (exploratory / post-submission)
+
+- NHANES reference builder (`scripts/NHANES/nhanes_reference_builder.py`): one row per participant from the CDC BIOPRO `.xpt` files, 2001-2002 LBDS* names, first exam only, 2017-2018 counted once, 2007-2008 and 2021-2023 added, globulin and ratios re-derived; linked by SEQN to sex, age, pregnancy and survey design, with optional self-reported conditions. 73,478 participants (60,882 in the repository cycles).
+- Dynamic reference population (`scripts/NHANES/reference_population.py`): user-defined age, sex, pregnancy, condition and cycle criteria; refits means, SDs, covariance, inverse and empirical distance percentiles, with held-out calibration. Scenario run in `output/exploratory/reference_population/`.
+- Reconciliation of the NHANES extraction workflows (`scripts/validation/reconcile_nhanes_extraction.py`, `output/exploratory/nhanes_reconciliation/`). See `docs/validation/nhanes-reference-population.md`.
 
 ## hrp-data-challenge-v1.0.0 — Data Challenge submission baseline
 
