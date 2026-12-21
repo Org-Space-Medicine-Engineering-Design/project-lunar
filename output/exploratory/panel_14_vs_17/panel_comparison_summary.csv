@@ -1,0 +1,13 @@
+reference,panel,N,rank,condition_number,P95,profile_route,above_P95,largest
+"corrected loader, repository cycles, all ages",14 markers,60882,14/14,10.859477304761365,5.4954057190963725,"Flight Chemistry only, Ca total mg/dL (PR #9)",2/9,C1G0003 Pre-BR D=5.880 (pct 96.6)
+"corrected loader, repository cycles, all ages",14 markers,60882,14/14,10.859477304761365,5.4954057190963725,Inspiration4 CMP phase means (PR #9),0/8,C003 Preflight D=4.419 (pct 83.5)
+"corrected loader, repository cycles, all ages",14 markers,60882,14/14,10.859477304761365,5.4954057190963725,"overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",0/9,C1G0003 Pre-BR D=5.443 (pct 94.8)
+"corrected loader, repository cycles, all ages",17 markers,60882,15/17,inf,5.700798356220952,"Flight Chemistry only, Ca total mg/dL (PR #9)",1/9,C1G0003 Pre-BR D=5.916 (pct 95.9)
+"corrected loader, repository cycles, all ages",17 markers,60882,15/17,inf,5.700798356220952,Inspiration4 CMP phase means (PR #9),0/8,C003 Preflight D=4.436 (pct 81.7)
+"corrected loader, repository cycles, all ages",17 markers,60882,15/17,inf,5.700798356220952,"overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",0/9,C1G0003 Pre-BR D=5.480 (pct 93.9)
+"adults 18-64, non-pregnant, all cycles",14 markers,45035,14/14,12.462381089235276,5.49476839434565,"Flight Chemistry only, Ca total mg/dL (PR #9)",2/9,C1G0003 Pre-BR D=6.073 (pct 97.0)
+"adults 18-64, non-pregnant, all cycles",14 markers,45035,14/14,12.462381089235276,5.49476839434565,Inspiration4 CMP phase means (PR #9),0/8,C003 Preflight D=4.649 (pct 88.3)
+"adults 18-64, non-pregnant, all cycles",14 markers,45035,14/14,12.462381089235276,5.49476839434565,"overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",1/9,C1G0003 Pre-BR D=5.515 (pct 95.1)
+"adults 18-64, non-pregnant, all cycles",17 markers,45035,15/17,inf,5.715632549270669,"Flight Chemistry only, Ca total mg/dL (PR #9)",1/9,C1G0003 Pre-BR D=6.109 (pct 96.3)
+"adults 18-64, non-pregnant, all cycles",17 markers,45035,15/17,inf,5.715632549270669,Inspiration4 CMP phase means (PR #9),0/8,C003 Preflight D=4.666 (pct 86.8)
+"adults 18-64, non-pregnant, all cycles",17 markers,45035,15/17,inf,5.715632549270669,"overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",0/9,C1G0003 Pre-BR D=5.553 (pct 94.3)

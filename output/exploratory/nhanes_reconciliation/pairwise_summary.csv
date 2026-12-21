@@ -1,0 +1,10 @@
+pair,N_x,N_y,both,only_x,only_y,net,max_abs_value_diff_14,causes
+W1_main_fb54a6b_17 vs W2_PR2_17,60418,60881,54537,5881,6344,463,120.0,only_W2_PR2_17: 2001-2002 participant: ALP/bilirubin/creatinine stored as LBDS* (dropped by LBXS*-only reader) (6344); only_W1_main_fb54a6b_17: BIOPRO_J (2017-2018) participant: re-issued under a new SEQN in P_BIOPRO (5881)
+W2_PR2_17 vs W3_PR9_17,60881,60882,60881,0,1,1,0.0,only_W3_PR9_17: reported globulin (LBXSGB) missing; re-derived TP-ALB present (1)
+W3_PR9_17 vs W3_PR9_14,60882,60882,60882,0,0,0,0.0,
+W3_PR9_14 vs W0_raw_xpt_14_repo_cycles,60882,60882,60882,0,0,0,0.0,
+W3_PR9_17 vs W0_raw_xpt_17_repo_cycles_rederived,60882,60882,60882,0,0,0,0.0,
+W2_PR2_17 vs W0_raw_xpt_17_repo_cycles_reported_globulin,60881,60881,60881,0,0,0,0.0,
+W3_PR9_17 vs W4_OMROS_Nov11_17,60882,73478,60882,0,12596,12596,0.0,only_W4_OMROS_Nov11_17: 2007-2008 cycle (BIOPRO_E.xpt) not in the repo combined CSV (6362); only_W4_OMROS_Nov11_17: 2021-2023 cycle (BIOPRO_L.xpt) not in the repo combined CSV (6234)
+W4_OMROS_Nov11_17 vs W0_raw_xpt_17_rederived,73478,73478,73478,0,0,0,0.0,
+W0_raw_xpt_17_rederived vs W0_raw_xpt_14,73478,73478,73478,0,0,0,0.0,
