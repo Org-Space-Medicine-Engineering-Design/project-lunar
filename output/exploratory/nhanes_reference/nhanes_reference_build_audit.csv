@@ -1,0 +1,39 @@
+source_file,cycle,rows,status
+LAB18.xpt,1999-2000,6758,used
+L40_B.xpt,2001-2002,7445,used
+L40_C.xpt,2003-2004,6990,used
+BIOPRO_D.xpt,2005-2006,6980,used
+BIOPRO_E.xpt,2007-2008,6917,used
+BIOPRO_F.xpt,2009-2010,7369,used
+BIOPRO_G.xpt,2011-2012,6549,used
+BIOPRO_H.xpt,2013-2014,6979,used
+BIOPRO_I.xpt,2015-2016,6744,used
+BIOPRO_J.xpt,2017-2018,6401,dropped: participants re-issued in P_BIOPRO (2017-March 2020)
+P_BIOPRO.xpt,2017-March 2020,10409,used
+BIOPRO_L.xpt,2021-2023,7199,used
+all,all,80339,first-exam rows used
+all,all,6861,dropped: incomplete or non-positive marker
+all,all,73478,complete-case reference rows
+all,all,73478,rows linked to demographics
+questionnaire,all,7131,diabetes == yes
+questionnaire,all,66299,diabetes == no
+questionnaire,all,20339,hypertension == yes
+questionnaire,all,44662,hypertension == no
+questionnaire,all,1922,heart_failure == yes
+questionnaire,all,55017,heart_failure == no
+questionnaire,all,2448,coronary_heart_disease == yes
+questionnaire,all,54406,coronary_heart_disease == no
+questionnaire,all,1593,angina == yes
+questionnaire,all,55311,angina == no
+questionnaire,all,2488,heart_attack == yes
+questionnaire,all,54521,heart_attack == no
+questionnaire,all,2231,stroke == yes
+questionnaire,all,54796,stroke == no
+questionnaire,all,5524,cancer == yes
+questionnaire,all,51517,cancer == no
+questionnaire,all,2312,liver_condition == yes
+questionnaire,all,54681,liver_condition == no
+questionnaire,all,1722,kidney_disease == yes
+questionnaire,all,51158,kidney_disease == no
+questionnaire,all,11519,current_smoker == yes
+questionnaire,all,46633,current_smoker == no
