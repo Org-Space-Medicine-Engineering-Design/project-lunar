@@ -21,6 +21,7 @@ The NHANES-reported globulin is kept as GLOBULIN_REPORTED for audit.
 Linkage (SEQN is unique within NHANES; P_DEMO re-issues 2017-2018 participants):
 - DEMO files -> SEX, AGE (RIDAGEYR, top-coded by NHANES), PREGNANT (RIDEXPRG == 1),
   PREGNANCY_STATUS (yes / no / not_ascertained / not_asked), WTMEC2YR, SDMVPSU, SDMVSTRA;
+  2017-March 2020 has no two-year weight, so its own weight is kept apart as WTMECPRP;
 - questionnaire files, when present -> one column per condition in
   `HEALTH_CONDITIONS` coded yes / no / unknown. Missing files leave the
   condition as "unknown"; nothing is imputed.
@@ -142,7 +143,7 @@ def pregnancy_status(df: pd.DataFrame) -> pd.Series:
 
 
 def load_demographics(demo_dir: Path | None, demographics_csv: Path | None) -> pd.DataFrame:
-    keep = ["SEQN", "SEX", "AGE", "PREGNANT", "PREGNANCY_STATUS", "WTMEC2YR", "SDMVPSU", "SDMVSTRA", "demo_file"]
+    keep = ["SEQN", "SEX", "AGE", "PREGNANT", "PREGNANCY_STATUS", "WTMEC2YR", "WTMECPRP", "SDMVPSU", "SDMVSTRA", "demo_file"]
     frames = []
     if demo_dir is not None:
         for _, (cycle, demo_file, _) in CYCLES.items():
@@ -155,7 +156,7 @@ def load_demographics(demo_dir: Path | None, demographics_csv: Path | None) -> p
             o["AGE"] = pd.to_numeric(d["RIDAGEYR"], errors="coerce")
             o["PREGNANCY_STATUS"] = pregnancy_status(d).to_numpy()
             o["PREGNANT"] = o["PREGNANCY_STATUS"].eq("yes")
-            for c in ["WTMEC2YR", "SDMVPSU", "SDMVSTRA"]:
+            for c in ["WTMEC2YR", "WTMECPRP", "SDMVPSU", "SDMVSTRA"]:
                 o[c] = pd.to_numeric(d[c], errors="coerce") if c in d.columns else np.nan
             o["demo_file"] = demo_file
             frames.append(o)

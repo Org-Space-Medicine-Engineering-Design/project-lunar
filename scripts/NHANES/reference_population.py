@@ -34,6 +34,7 @@ from __future__ import annotations
 
 import argparse
 import json
+import warnings
 from dataclasses import asdict, dataclass, field
 from pathlib import Path
 
@@ -63,7 +64,8 @@ class ReferenceCriteria:
     80 or 85 depending on the cycle). pregnancy: "include", "exclude" (drop RIDEXPRG == 1)
     or "only". exclude_conditions lists columns built by nhanes_reference_builder
     (yes/no/unknown); a participant is dropped if any listed condition is "yes".
-    unknown_conditions decides what happens to "unknown" for a listed condition.
+    unknown_conditions decides what happens to "unknown" for a listed condition; if a
+    listed condition is "unknown" for every row, select_reference raises a UserWarning.
     cycles, if given, restricts the reference to those NHANES cycles.
     """
     age_min: float | None = None
@@ -134,9 +136,17 @@ def select_reference(table: pd.DataFrame, criteria: ReferenceCriteria) -> tuple[
         if cond not in df.columns:
             raise ValueError(f"condition '{cond}' is not a column of the reference table")
         status = df[cond].fillna("unknown").astype(str)
+        n_unknown = int(status.eq("unknown").sum())
+        if len(df) and n_unknown == len(df):
+            effect = ("every row is dropped" if criteria.unknown_conditions == "drop"
+                      else "this filter removes nobody and the reference is NOT screened for it")
+            warnings.warn(f"condition '{cond}' is 'unknown' for all {len(df)} rows; {effect}",
+                          UserWarning, stacklevel=2)
         step(f"exclude {cond} == yes", status.ne("yes"))
         if criteria.unknown_conditions == "drop":
             step(f"exclude {cond} unknown", df[cond].fillna("unknown").astype(str).ne("unknown"))
+        elif n_unknown:
+            step(f"keep {cond} unknown (n={n_unknown})", pd.Series(True, index=df.index))
     return df.copy(), pd.DataFrame(audit)
 
 
