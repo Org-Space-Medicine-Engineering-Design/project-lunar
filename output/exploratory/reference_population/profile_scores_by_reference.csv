@@ -1,256 +1,307 @@
 reference,panel,estimator,Dataset,Subject_ID,Analysis_Phase,D,empirical_percentile,above_P95
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Inspiration4,C001,Postflight,3.2725413661311884,44.49426759961894,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Inspiration4,C001,Preflight,3.2135281606723147,41.60835714989652,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Inspiration4,C002,Postflight,2.3778892324383403,7.972799842317927,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Inspiration4,C002,Preflight,2.6807926867470258,17.637396931769654,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Inspiration4,C003,Postflight,3.4871929880943466,54.406885450543676,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Inspiration4,C003,Preflight,4.418857832231572,83.45159488847278,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Inspiration4,C004,Postflight,3.258522687199261,43.773200617588124,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Inspiration4,C004,Preflight,3.239793477708872,42.864886173253176,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Inspiration4,C001,Postflight,3.272541366131187,44.49426759961894,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Inspiration4,C001,Preflight,3.213528160672315,41.60835714989652,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Inspiration4,C002,Postflight,2.3778892324383425,7.972799842317927,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Inspiration4,C002,Preflight,2.6807926867470306,17.637396931769654,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Inspiration4,C003,Postflight,3.487192988094352,54.406885450543676,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Inspiration4,C003,Preflight,4.418857832231578,83.45159488847278,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Inspiration4,C004,Postflight,3.2585226871992647,43.773200617588124,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Inspiration4,C004,Preflight,3.239793477708876,42.864886173253176,False
 "R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Bed Rest,C1G0001,In-BR,3.7719596094567787,65.79777274071154,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Bed Rest,C1G0001,Post-BR,3.2288484763167467,42.326139088729015,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Bed Rest,C1G0001,Pre-BR,4.498500190308948,84.85102329095628,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Bed Rest,C1G0002,In-BR,3.6123161144637534,59.68759239183995,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Bed Rest,C1G0002,Post-BR,3.00247711832422,31.628395913406262,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Bed Rest,C1G0002,Pre-BR,5.505458762936721,95.05765250813049,True
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Bed Rest,C1G0003,In-BR,3.9134825899649734,70.71219736539535,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Bed Rest,C1G0003,Post-BR,3.151205550432161,38.63703557701784,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Bed Rest,C1G0003,Pre-BR,5.8802016125060454,96.55891724976183,True
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Inspiration4,C001,Postflight,3.2725408835195466,44.527118031602114,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Inspiration4,C001,Preflight,3.213460612631922,41.64449262507802,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Inspiration4,C002,Postflight,2.377575624377114,7.981012450313721,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Inspiration4,C002,Preflight,2.679487668804996,17.619329194178903,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Inspiration4,C003,Postflight,3.4867557221188226,54.42659570973358,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Inspiration4,C003,Preflight,4.418102516516091,83.4548799316711,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Inspiration4,C004,Postflight,3.2581014608972896,43.801123484773825,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Inspiration4,C004,Preflight,3.238997498286457,42.87309878124897,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Bed Rest,C1G0001,In-BR,3.770488100537421,65.7797050031208,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Bed Rest,C1G0001,Post-BR,3.2271164197925515,42.27686344075425,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Bed Rest,C1G0001,Pre-BR,4.4962668391212075,84.82638546696889,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Bed Rest,C1G0002,In-BR,3.609522008014315,59.61696396307612,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Bed Rest,C1G0002,Post-BR,3.0021450893701265,31.661246345389443,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Bed Rest,C1G0002,Pre-BR,5.5017980120983285,95.04943990013469,True
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Bed Rest,C1G0003,In-BR,3.91084138995947,70.66127919582142,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Bed Rest,C1G0003,Post-BR,3.1488045634997484,38.55655201865905,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Bed Rest,C1G0003,Pre-BR,5.877602030883543,96.55891724976183,True
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Inspiration4,C001,Postflight,3.3525597809706853,45.717946190992414,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Inspiration4,C001,Preflight,3.324670627217032,44.3234453533064,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Inspiration4,C002,Postflight,2.4203525348266646,8.028645576689334,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Inspiration4,C002,Preflight,2.72700931701665,17.887060214841824,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Inspiration4,C003,Postflight,3.502942023199744,52.42600440195788,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Inspiration4,C003,Preflight,4.435697924641466,81.7154495581617,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Inspiration4,C004,Postflight,3.293352891890625,42.851746000459904,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Inspiration4,C004,Preflight,3.267812348996798,41.687198186656154,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Bed Rest,C1G0001,In-BR,3.790464964791282,63.86945238329884,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Bed Rest,C1G0001,Post-BR,3.264383245530424,41.50323576755034,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Bed Rest,C1G0001,Pre-BR,4.553260052288484,83.9197135442331,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Bed Rest,C1G0002,In-BR,3.612851525364831,56.98892940442167,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Bed Rest,C1G0002,Post-BR,3.0660593384318706,32.369173154626985,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Bed Rest,C1G0002,Pre-BR,5.515670254538451,94.12470023980815,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Bed Rest,C1G0003,In-BR,3.9305372721918435,68.7740218783877,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Bed Rest,C1G0003,Post-BR,3.1788286888526507,37.541473670378764,False
-"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Bed Rest,C1G0003,Pre-BR,5.915627128665506,95.89041095890411,True
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Inspiration4,C001,Postflight,3.285156072272375,45.2135333024851,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Inspiration4,C001,Preflight,3.2315760465763206,42.59097961294537,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Inspiration4,C002,Postflight,2.361980576179958,7.624050736274803,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Inspiration4,C002,Preflight,2.6689787870397055,17.17384795448978,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Inspiration4,C003,Postflight,3.466118948610353,53.64462832412423,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Bed Rest,C1G0001,Post-BR,3.228848476316751,42.326139088729015,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Bed Rest,C1G0001,Pre-BR,4.498500190308949,84.85102329095628,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Bed Rest,C1G0002,In-BR,3.612316114463752,59.68759239183995,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Bed Rest,C1G0002,Post-BR,3.002477118324221,31.628395913406262,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Bed Rest,C1G0002,Pre-BR,5.505458762936717,95.05765250813049,True
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Bed Rest,C1G0003,In-BR,3.9134825899649743,70.71219736539535,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Bed Rest,C1G0003,Post-BR,3.1512055504321657,38.63703557701784,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,empirical,Bed Rest,C1G0003,Pre-BR,5.880201612506047,96.55891724976183,True
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Inspiration4,C001,Postflight,3.2725408835195435,44.527118031602114,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Inspiration4,C001,Preflight,3.2134606126319203,41.64449262507802,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Inspiration4,C002,Postflight,2.3775756243771156,7.981012450313721,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Inspiration4,C002,Preflight,2.6794876688049976,17.619329194178903,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Inspiration4,C003,Postflight,3.486755722118826,54.42659570973358,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Inspiration4,C003,Preflight,4.418102516516092,83.4548799316711,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Inspiration4,C004,Postflight,3.258101460897293,43.801123484773825,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Inspiration4,C004,Preflight,3.238997498286459,42.87309878124897,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Bed Rest,C1G0001,In-BR,3.7704881005374196,65.7797050031208,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Bed Rest,C1G0001,Post-BR,3.227116419792557,42.27686344075425,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Bed Rest,C1G0001,Pre-BR,4.496266839121202,84.82638546696889,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Bed Rest,C1G0002,In-BR,3.6095220080143093,59.61696396307612,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Bed Rest,C1G0002,Post-BR,3.0021450893701234,31.661246345389443,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Bed Rest,C1G0002,Pre-BR,5.501798012098323,95.04943990013469,True
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Bed Rest,C1G0003,In-BR,3.9108413899594643,70.66127919582142,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Bed Rest,C1G0003,Post-BR,3.148804563499748,38.55655201865905,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",14,ledoit_wolf,Bed Rest,C1G0003,Pre-BR,5.877602030883545,96.55891724976183,True
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Inspiration4,C001,Postflight,3.352559780970684,45.717946190992414,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Inspiration4,C001,Preflight,3.3246706272170297,44.3234453533064,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Inspiration4,C002,Postflight,2.4203525348266672,8.028645576689334,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Inspiration4,C002,Preflight,2.7270093170166523,17.887060214841824,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Inspiration4,C003,Postflight,3.502942023199749,52.42600440195788,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Inspiration4,C003,Preflight,4.435697924641471,81.7154495581617,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Inspiration4,C004,Postflight,3.293352891890627,42.851746000459904,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Inspiration4,C004,Preflight,3.2678123489968045,41.687198186656154,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Bed Rest,C1G0001,In-BR,3.7904649647912865,63.86945238329884,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Bed Rest,C1G0001,Post-BR,3.2643832455304316,41.50323576755034,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Bed Rest,C1G0001,Pre-BR,4.553260052288479,83.9197135442331,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Bed Rest,C1G0002,In-BR,3.6128515253648326,56.98892940442167,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Bed Rest,C1G0002,Post-BR,3.066059338431869,32.369173154626985,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Bed Rest,C1G0002,Pre-BR,5.5156702545384535,94.12470023980815,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Bed Rest,C1G0003,In-BR,3.9305372721918443,68.7740218783877,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Bed Rest,C1G0003,Post-BR,3.178828688852654,37.541473670378764,False
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",17,empirical,Bed Rest,C1G0003,Pre-BR,5.915627128665505,95.89041095890411,True
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Inspiration4,C001,Postflight,3.2851560722723794,45.2135333024851,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Inspiration4,C001,Preflight,3.2315760465763215,42.59097961294537,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Inspiration4,C002,Postflight,2.3619805761799566,7.624050736274803,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Inspiration4,C002,Preflight,2.668978787039706,17.17384795448978,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Inspiration4,C003,Postflight,3.4661189486103545,53.64462832412423,False
 "R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Inspiration4,C003,Preflight,4.384238434249701,82.75129970875636,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Inspiration4,C004,Postflight,3.2365876918829364,42.82778518740303,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Inspiration4,C004,Preflight,3.215245728304879,41.78529627915839,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Bed Rest,C1G0001,In-BR,3.780827059993068,66.31372655760909,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Bed Rest,C1G0001,Post-BR,3.2160589856257706,41.827485778056015,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Bed Rest,C1G0001,Pre-BR,4.488301954605706,84.68112904542856,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Bed Rest,C1G0002,In-BR,3.5914409918227674,58.93192520210131,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Bed Rest,C1G0002,Post-BR,2.9877124726136404,30.97661885190125,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Bed Rest,C1G0002,Pre-BR,5.470590116760444,94.82566210294237,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Bed Rest,C1G0003,In-BR,3.91331086283734,70.88516290590381,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Bed Rest,C1G0003,Post-BR,3.1559435324951677,39.03481314134843,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Bed Rest,C1G0003,Pre-BR,5.878677417893623,96.5431829935491,True
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Inspiration4,C001,Postflight,3.285154551526775,45.25027899507336,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Inspiration4,C001,Preflight,3.2315370795156184,42.63725196657503,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Inspiration4,C002,Postflight,2.3617412613911597,7.626772639429489,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Inspiration4,C002,Preflight,2.6679362339116146,17.162960341871035,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Inspiration4,C004,Postflight,3.236587691882936,42.82778518740303,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Inspiration4,C004,Preflight,3.2152457283048803,41.78529627915839,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Bed Rest,C1G0001,In-BR,3.7808270599930673,66.31372655760909,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Bed Rest,C1G0001,Post-BR,3.216058985625768,41.827485778056015,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Bed Rest,C1G0001,Pre-BR,4.48830195460569,84.68112904542856,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Bed Rest,C1G0002,In-BR,3.591440991822755,58.93192520210131,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Bed Rest,C1G0002,Post-BR,2.9877124726136333,30.97661885190125,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Bed Rest,C1G0002,Pre-BR,5.470590116760426,94.82566210294237,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Bed Rest,C1G0003,In-BR,3.9133108628373345,70.88516290590381,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Bed Rest,C1G0003,Post-BR,3.155943532495168,39.03481314134843,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,empirical,Bed Rest,C1G0003,Pre-BR,5.87867741789361,96.5431829935491,True
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Inspiration4,C001,Postflight,3.285154551526776,45.25027899507336,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Inspiration4,C001,Preflight,3.2315370795156224,42.63725196657503,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Inspiration4,C002,Postflight,2.361741261391159,7.626772639429489,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Inspiration4,C002,Preflight,2.667936233911613,17.162960341871035,False
 "R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Inspiration4,C003,Postflight,3.4657985748482196,53.66776450093906,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Inspiration4,C003,Preflight,4.3837076173093905,82.75402161191104,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Inspiration4,C004,Postflight,3.2363094647471704,42.86044802525926,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Inspiration4,C004,Preflight,3.214669674436548,41.789379133890414,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Bed Rest,C1G0001,In-BR,3.779578644869089,66.30828275129971,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Bed Rest,C1G0001,Post-BR,3.214623648039231,41.788018182313074,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Bed Rest,C1G0001,Pre-BR,4.486498269731259,84.6634366749231,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Bed Rest,C1G0002,In-BR,3.589168643018062,58.88565284847165,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Bed Rest,C1G0002,Post-BR,2.987431261528471,30.994311222406708,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Bed Rest,C1G0002,Pre-BR,5.467682189367087,94.81749639347832,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Bed Rest,C1G0003,In-BR,3.9111472353523475,70.85658292277961,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Bed Rest,C1G0003,Post-BR,3.1539777530772,38.989901739296116,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Bed Rest,C1G0003,Pre-BR,5.876623063684414,96.53637823566237,True
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Inspiration4,C003,Preflight,4.383707617309392,82.75402161191104,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Inspiration4,C004,Postflight,3.23630946474717,42.86044802525926,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Inspiration4,C004,Preflight,3.214669674436549,41.789379133890414,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Bed Rest,C1G0001,In-BR,3.779578644869086,66.30828275129971,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Bed Rest,C1G0001,Post-BR,3.2146236480392285,41.788018182313074,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Bed Rest,C1G0001,Pre-BR,4.486498269731247,84.6634366749231,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Bed Rest,C1G0002,In-BR,3.589168643018051,58.88565284847165,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Bed Rest,C1G0002,Post-BR,2.9874312615284655,30.994311222406708,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Bed Rest,C1G0002,Pre-BR,5.467682189367076,94.81749639347832,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Bed Rest,C1G0003,In-BR,3.9111472353523404,70.85658292277961,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Bed Rest,C1G0003,Post-BR,3.1539777530771955,38.989901739296116,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",14,ledoit_wolf,Bed Rest,C1G0003,Pre-BR,5.876623063684402,96.53637823566237,True
 "R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Inspiration4,C001,Postflight,3.3757065462965796,46.86028471106998,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Inspiration4,C001,Preflight,3.357540181323805,45.987914749993195,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Inspiration4,C002,Postflight,2.4017433297963215,7.568251721603746,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Inspiration4,C002,Preflight,2.711688191778431,17.239173630202238,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Inspiration4,C003,Postflight,3.480212380897659,51.548762895016196,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Inspiration4,C001,Preflight,3.3575401813238015,45.987914749993195,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Inspiration4,C002,Postflight,2.401743329796324,7.568251721603746,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Inspiration4,C002,Preflight,2.7116881917784323,17.239173630202238,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Inspiration4,C003,Postflight,3.48021238089766,51.548762895016196,False
 "R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Inspiration4,C003,Preflight,4.4002830670952875,80.98614551294266,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Inspiration4,C004,Postflight,3.267963085936339,41.778491521271675,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Inspiration4,C004,Preflight,3.239986411297934,40.46245134598111,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Bed Rest,C1G0001,In-BR,3.796902942127051,64.30904488418302,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Bed Rest,C1G0001,Post-BR,3.2500336424512466,40.94014534962846,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Bed Rest,C1G0001,Pre-BR,4.5420069123238,83.69307820027764,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Bed Rest,C1G0002,In-BR,3.5923223626435785,56.28895723890144,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Bed Rest,C1G0002,Post-BR,3.052332389862605,31.740112686790603,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Bed Rest,C1G0002,Pre-BR,5.479618917712292,93.83080649990474,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Bed Rest,C1G0003,In-BR,3.9322407718946186,68.98255260077846,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Bed Rest,C1G0003,Post-BR,3.184953198693187,37.9419690247421,False
-"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Bed Rest,C1G0003,Pre-BR,5.914221565209974,95.83276627017611,True
-"R2 adults 18-64, non-pregnant",14,empirical,Inspiration4,C001,Postflight,3.3600365766064084,48.75097146663706,False
-"R2 adults 18-64, non-pregnant",14,empirical,Inspiration4,C001,Preflight,3.3074399922424798,46.055290329743535,False
-"R2 adults 18-64, non-pregnant",14,empirical,Inspiration4,C002,Postflight,2.432114513381488,8.531142444765182,False
-"R2 adults 18-64, non-pregnant",14,empirical,Inspiration4,C002,Preflight,2.766785585241256,20.0288664372155,False
-"R2 adults 18-64, non-pregnant",14,empirical,Inspiration4,C003,Postflight,3.56456252502332,58.44787387587432,False
-"R2 adults 18-64, non-pregnant",14,empirical,Inspiration4,C003,Preflight,4.64942714641129,88.33795936493838,False
-"R2 adults 18-64, non-pregnant",14,empirical,Inspiration4,C004,Postflight,3.362105300823564,48.84867325413567,False
-"R2 adults 18-64, non-pregnant",14,empirical,Inspiration4,C004,Preflight,3.283287904002918,44.77628511157988,False
-"R2 adults 18-64, non-pregnant",14,empirical,Bed Rest,C1G0001,In-BR,3.925458652352279,72.33707116687022,False
-"R2 adults 18-64, non-pregnant",14,empirical,Bed Rest,C1G0001,Post-BR,3.2251500808553666,41.82524703008771,False
-"R2 adults 18-64, non-pregnant",14,empirical,Bed Rest,C1G0001,Pre-BR,4.651151245086279,88.36238481181303,False
-"R2 adults 18-64, non-pregnant",14,empirical,Bed Rest,C1G0002,In-BR,3.6301564263798087,61.2257133340735,False
-"R2 adults 18-64, non-pregnant",14,empirical,Bed Rest,C1G0002,Post-BR,3.070853666108825,34.32885533473965,False
-"R2 adults 18-64, non-pregnant",14,empirical,Bed Rest,C1G0002,Pre-BR,5.561109204280834,95.27700677251028,True
-"R2 adults 18-64, non-pregnant",14,empirical,Bed Rest,C1G0003,In-BR,3.942658394672151,72.85000555123793,False
-"R2 adults 18-64, non-pregnant",14,empirical,Bed Rest,C1G0003,Post-BR,3.043159786058811,32.92994337737316,False
-"R2 adults 18-64, non-pregnant",14,empirical,Bed Rest,C1G0003,Pre-BR,6.0725723018811655,96.97346508271345,True
-"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Inspiration4,C001,Postflight,3.3604278539121166,48.82868879760186,False
-"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Inspiration4,C001,Preflight,3.3077806764343176,46.159653602753416,False
-"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Inspiration4,C002,Postflight,2.4314866160729216,8.546685910958143,False
-"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Inspiration4,C002,Preflight,2.7642271567347656,19.95559009659154,False
-"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Inspiration4,C003,Postflight,3.564171933496797,58.496724769623626,False
-"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Inspiration4,C003,Preflight,4.64825697178914,88.34240035527922,False
-"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Inspiration4,C004,Postflight,3.361504431371064,48.88642167203286,False
-"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Inspiration4,C004,Preflight,3.2820098155795203,44.77850560675031,False
-"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0001,In-BR,3.923094173713617,72.31708671033641,False
-"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0001,Post-BR,3.2225466349089786,41.77195514599756,False
-"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0001,Pre-BR,4.648602363710486,88.35128233596092,False
-"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0002,In-BR,3.62685807792136,61.15243699344954,False
-"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0002,Post-BR,3.070604544724562,34.39547018985234,False
-"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0002,Pre-BR,5.556450221391344,95.27256578216942,True
-"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0003,In-BR,3.9392614240918244,72.80337515265904,False
-"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0003,Post-BR,3.040063871041258,32.83668258021539,False
-"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0003,Pre-BR,6.069339232837189,96.96458310203175,True
-"R2 adults 18-64, non-pregnant",17,empirical,Inspiration4,C001,Postflight,3.4629623433517476,50.807149994448764,False
-"R2 adults 18-64, non-pregnant",17,empirical,Inspiration4,C001,Preflight,3.45060366848859,50.203175308093705,False
-"R2 adults 18-64, non-pregnant",17,empirical,Inspiration4,C002,Postflight,2.4746467487508754,8.440102142777839,False
-"R2 adults 18-64, non-pregnant",17,empirical,Inspiration4,C002,Preflight,2.8117294012449827,19.99333851448873,False
-"R2 adults 18-64, non-pregnant",17,empirical,Inspiration4,C003,Postflight,3.578820741069409,56.1962917730654,False
-"R2 adults 18-64, non-pregnant",17,empirical,Inspiration4,C003,Preflight,4.66604778468456,86.79693571666482,False
-"R2 adults 18-64, non-pregnant",17,empirical,Inspiration4,C004,Postflight,3.3965206662038856,47.5097146663706,False
-"R2 adults 18-64, non-pregnant",17,empirical,Inspiration4,C004,Preflight,3.310879517788129,43.36182968802043,False
-"R2 adults 18-64, non-pregnant",17,empirical,Bed Rest,C1G0001,In-BR,3.941700489967451,70.04552015099367,False
-"R2 adults 18-64, non-pregnant",17,empirical,Bed Rest,C1G0001,Post-BR,3.2611094086494035,40.73942489175086,False
-"R2 adults 18-64, non-pregnant",17,empirical,Bed Rest,C1G0001,Pre-BR,4.708049906234787,87.38092594648607,False
-"R2 adults 18-64, non-pregnant",17,empirical,Bed Rest,C1G0002,In-BR,3.6320329083715537,58.445653380703895,False
-"R2 adults 18-64, non-pregnant",17,empirical,Bed Rest,C1G0002,Post-BR,3.145889526733282,35.35472410347508,False
-"R2 adults 18-64, non-pregnant",17,empirical,Bed Rest,C1G0002,Pre-BR,5.5688160073887,94.35550127678472,False
-"R2 adults 18-64, non-pregnant",17,empirical,Bed Rest,C1G0003,In-BR,3.965826681955163,70.80714999444876,False
-"R2 adults 18-64, non-pregnant",17,empirical,Bed Rest,C1G0003,Post-BR,3.0746159232189503,31.906295103808148,False
-"R2 adults 18-64, non-pregnant",17,empirical,Bed Rest,C1G0003,Pre-BR,6.109343314187085,96.31397801709781,True
-"R3 age 25+, non-pregnant",14,empirical,Inspiration4,C001,Postflight,3.3085243651088714,46.91415765370749,False
-"R3 age 25+, non-pregnant",14,empirical,Inspiration4,C001,Preflight,3.301769637231295,46.59066549741791,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Inspiration4,C004,Postflight,3.2679630859363407,41.778491521271675,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Inspiration4,C004,Preflight,3.2399864112979375,40.46245134598111,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Bed Rest,C1G0001,In-BR,3.7969029421270477,64.30904488418302,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Bed Rest,C1G0001,Post-BR,3.250033642451249,40.94014534962846,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Bed Rest,C1G0001,Pre-BR,4.542006912323796,83.69307820027764,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Bed Rest,C1G0002,In-BR,3.592322362643575,56.28895723890144,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Bed Rest,C1G0002,Post-BR,3.0523323898625994,31.740112686790603,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Bed Rest,C1G0002,Pre-BR,5.479618917712286,93.83080649990474,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Bed Rest,C1G0003,In-BR,3.932240771894617,68.98255260077846,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Bed Rest,C1G0003,Post-BR,3.1849531986931874,37.9419690247421,False
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",17,empirical,Bed Rest,C1G0003,Pre-BR,5.91422156520997,95.83276627017611,True
+"R2 adults 18-64, non-pregnant",14,empirical,Inspiration4,C001,Postflight,3.360036576606405,48.75097146663706,False
+"R2 adults 18-64, non-pregnant",14,empirical,Inspiration4,C001,Preflight,3.3074399922424744,46.055290329743535,False
+"R2 adults 18-64, non-pregnant",14,empirical,Inspiration4,C002,Postflight,2.4321145133814857,8.531142444765182,False
+"R2 adults 18-64, non-pregnant",14,empirical,Inspiration4,C002,Preflight,2.766785585241253,20.0288664372155,False
+"R2 adults 18-64, non-pregnant",14,empirical,Inspiration4,C003,Postflight,3.5645625250233186,58.44787387587432,False
+"R2 adults 18-64, non-pregnant",14,empirical,Inspiration4,C003,Preflight,4.649427146411289,88.33795936493838,False
+"R2 adults 18-64, non-pregnant",14,empirical,Inspiration4,C004,Postflight,3.3621053008235626,48.84867325413567,False
+"R2 adults 18-64, non-pregnant",14,empirical,Inspiration4,C004,Preflight,3.283287904002916,44.77628511157988,False
+"R2 adults 18-64, non-pregnant",14,empirical,Bed Rest,C1G0001,In-BR,3.9254586523522783,72.33707116687022,False
+"R2 adults 18-64, non-pregnant",14,empirical,Bed Rest,C1G0001,Post-BR,3.2251500808553657,41.82524703008771,False
+"R2 adults 18-64, non-pregnant",14,empirical,Bed Rest,C1G0001,Pre-BR,4.651151245086277,88.36238481181303,False
+"R2 adults 18-64, non-pregnant",14,empirical,Bed Rest,C1G0002,In-BR,3.630156426379808,61.2257133340735,False
+"R2 adults 18-64, non-pregnant",14,empirical,Bed Rest,C1G0002,Post-BR,3.0708536661088233,34.32885533473965,False
+"R2 adults 18-64, non-pregnant",14,empirical,Bed Rest,C1G0002,Pre-BR,5.561109204280836,95.27700677251028,True
+"R2 adults 18-64, non-pregnant",14,empirical,Bed Rest,C1G0003,In-BR,3.9426583946721525,72.85000555123793,False
+"R2 adults 18-64, non-pregnant",14,empirical,Bed Rest,C1G0003,Post-BR,3.0431597860588115,32.92994337737316,False
+"R2 adults 18-64, non-pregnant",14,empirical,Bed Rest,C1G0003,Pre-BR,6.072572301881169,96.97346508271345,True
+"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Inspiration4,C001,Postflight,3.3604278539121157,48.82868879760186,False
+"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Inspiration4,C001,Preflight,3.3077806764343163,46.159653602753416,False
+"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Inspiration4,C002,Postflight,2.4314866160729203,8.546685910958143,False
+"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Inspiration4,C002,Preflight,2.7642271567347634,19.95559009659154,False
+"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Inspiration4,C003,Postflight,3.5641719334967967,58.496724769623626,False
+"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Inspiration4,C003,Preflight,4.648256971789139,88.34240035527922,False
+"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Inspiration4,C004,Postflight,3.3615044313710634,48.88642167203286,False
+"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Inspiration4,C004,Preflight,3.28200981557952,44.77850560675031,False
+"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0001,In-BR,3.923094173713615,72.31708671033641,False
+"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0001,Post-BR,3.2225466349089777,41.77195514599756,False
+"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0001,Pre-BR,4.64860236371049,88.35128233596092,False
+"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0002,In-BR,3.6268580779213613,61.15243699344954,False
+"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0002,Post-BR,3.070604544724563,34.39547018985234,False
+"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0002,Pre-BR,5.55645022139135,95.27256578216942,True
+"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0003,In-BR,3.9392614240918276,72.80337515265904,False
+"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0003,Post-BR,3.04006387104126,32.83668258021539,False
+"R2 adults 18-64, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0003,Pre-BR,6.069339232837197,96.96458310203175,True
+"R2 adults 18-64, non-pregnant",17,empirical,Inspiration4,C001,Postflight,3.4629623433517467,50.807149994448764,False
+"R2 adults 18-64, non-pregnant",17,empirical,Inspiration4,C001,Preflight,3.450603668488585,50.203175308093705,False
+"R2 adults 18-64, non-pregnant",17,empirical,Inspiration4,C002,Postflight,2.474646748750875,8.440102142777839,False
+"R2 adults 18-64, non-pregnant",17,empirical,Inspiration4,C002,Preflight,2.8117294012449774,19.99333851448873,False
+"R2 adults 18-64, non-pregnant",17,empirical,Inspiration4,C003,Postflight,3.5788207410694084,56.1962917730654,False
+"R2 adults 18-64, non-pregnant",17,empirical,Inspiration4,C003,Preflight,4.666047784684563,86.79693571666482,False
+"R2 adults 18-64, non-pregnant",17,empirical,Inspiration4,C004,Postflight,3.396520666203886,47.5097146663706,False
+"R2 adults 18-64, non-pregnant",17,empirical,Inspiration4,C004,Preflight,3.310879517788133,43.36182968802043,False
+"R2 adults 18-64, non-pregnant",17,empirical,Bed Rest,C1G0001,In-BR,3.9417004899674524,70.04552015099367,False
+"R2 adults 18-64, non-pregnant",17,empirical,Bed Rest,C1G0001,Post-BR,3.2611094086494052,40.73942489175086,False
+"R2 adults 18-64, non-pregnant",17,empirical,Bed Rest,C1G0001,Pre-BR,4.708049906234792,87.38092594648607,False
+"R2 adults 18-64, non-pregnant",17,empirical,Bed Rest,C1G0002,In-BR,3.6320329083715523,58.445653380703895,False
+"R2 adults 18-64, non-pregnant",17,empirical,Bed Rest,C1G0002,Post-BR,3.1458895267332854,35.35472410347508,False
+"R2 adults 18-64, non-pregnant",17,empirical,Bed Rest,C1G0002,Pre-BR,5.568816007388699,94.35550127678472,False
+"R2 adults 18-64, non-pregnant",17,empirical,Bed Rest,C1G0003,In-BR,3.965826681955167,70.80714999444876,False
+"R2 adults 18-64, non-pregnant",17,empirical,Bed Rest,C1G0003,Post-BR,3.0746159232189485,31.906295103808148,False
+"R2 adults 18-64, non-pregnant",17,empirical,Bed Rest,C1G0003,Pre-BR,6.109343314187094,96.31397801709781,True
+"R3 age 25+, non-pregnant",14,empirical,Inspiration4,C001,Postflight,3.3085243651088696,46.91415765370749,False
+"R3 age 25+, non-pregnant",14,empirical,Inspiration4,C001,Preflight,3.3017696372312937,46.59066549741791,False
 "R3 age 25+, non-pregnant",14,empirical,Inspiration4,C002,Postflight,2.311948729393419,6.407483192049108,False
 "R3 age 25+, non-pregnant",14,empirical,Inspiration4,C002,Preflight,2.758837147107525,20.7502679528403,False
-"R3 age 25+, non-pregnant",14,empirical,Inspiration4,C003,Postflight,3.4219746816282046,52.16798207151905,False
+"R3 age 25+, non-pregnant",14,empirical,Inspiration4,C003,Postflight,3.4219746816282037,52.16798207151905,False
 "R3 age 25+, non-pregnant",14,empirical,Inspiration4,C003,Preflight,4.534666984414843,85.92419370554418,False
-"R3 age 25+, non-pregnant",14,empirical,Inspiration4,C004,Postflight,3.035048475263037,33.46584819253629,False
-"R3 age 25+, non-pregnant",14,empirical,Inspiration4,C004,Preflight,3.0516194139359434,34.233654876741696,False
-"R3 age 25+, non-pregnant",14,empirical,Bed Rest,C1G0001,In-BR,3.9135499610276434,71.50540777550424,False
-"R3 age 25+, non-pregnant",14,empirical,Bed Rest,C1G0001,Post-BR,3.1652219796855747,39.88112637630323,False
-"R3 age 25+, non-pregnant",14,empirical,Bed Rest,C1G0001,Pre-BR,4.449178319814479,84.44119653122868,False
-"R3 age 25+, non-pregnant",14,empirical,Bed Rest,C1G0002,In-BR,3.494064764679877,55.44772483679236,False
-"R3 age 25+, non-pregnant",14,empirical,Bed Rest,C1G0002,Post-BR,2.956384740277094,29.652148494592225,False
-"R3 age 25+, non-pregnant",14,empirical,Bed Rest,C1G0002,Pre-BR,5.36166838966981,93.95303517490012,False
-"R3 age 25+, non-pregnant",14,empirical,Bed Rest,C1G0003,In-BR,3.86134812355582,69.78661210172464,False
-"R3 age 25+, non-pregnant",14,empirical,Bed Rest,C1G0003,Post-BR,3.153218381865578,39.32573321640846,False
-"R3 age 25+, non-pregnant",14,empirical,Bed Rest,C1G0003,Pre-BR,5.909569378849519,96.42989379323784,True
-"R3 age 25+, non-pregnant",14,ledoit_wolf,Inspiration4,C001,Postflight,3.3086918298394212,46.97456883952061,False
-"R3 age 25+, non-pregnant",14,ledoit_wolf,Inspiration4,C001,Preflight,3.301853762614629,46.65302543116048,False
-"R3 age 25+, non-pregnant",14,ledoit_wolf,Inspiration4,C002,Postflight,2.3115363610974633,6.409431939978564,False
-"R3 age 25+, non-pregnant",14,ledoit_wolf,Inspiration4,C002,Preflight,2.7568468351747533,20.707395498392284,False
-"R3 age 25+, non-pregnant",14,ledoit_wolf,Inspiration4,C003,Postflight,3.4215870209506427,52.22059826561434,False
-"R3 age 25+, non-pregnant",14,ledoit_wolf,Inspiration4,C003,Preflight,4.533654806845853,85.93393744519146,False
-"R3 age 25+, non-pregnant",14,ledoit_wolf,Inspiration4,C004,Postflight,3.03478643174994,33.50092565526649,False
-"R3 age 25+, non-pregnant",14,ledoit_wolf,Inspiration4,C004,Preflight,3.051049188976098,34.27068108740134,False
-"R3 age 25+, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0001,In-BR,3.9110038871237327,71.47422780863295,False
-"R3 age 25+, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0001,Post-BR,3.1625492439389467,39.82461268634902,False
-"R3 age 25+, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0001,Pre-BR,4.446215181173912,84.40611906849848,False
-"R3 age 25+, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0002,In-BR,3.4901817368864734,55.307414985871574,False
-"R3 age 25+, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0002,Post-BR,2.955652730226647,29.677482217675145,False
-"R3 age 25+, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0002,Pre-BR,5.3567665827358955,93.93354769560557,False
-"R3 age 25+, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0003,In-BR,3.857710983242181,69.73009841177044,False
-"R3 age 25+, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0003,Post-BR,3.150291253014085,39.238039559582965,False
-"R3 age 25+, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0003,Pre-BR,5.90601268440246,96.42794504530839,True
-"R3 age 25+, non-pregnant",17,empirical,Inspiration4,C001,Postflight,3.41175281691608,48.99542044236578,False
-"R3 age 25+, non-pregnant",17,empirical,Inspiration4,C001,Preflight,3.4406196592614675,50.34005651368995,False
-"R3 age 25+, non-pregnant",17,empirical,Inspiration4,C002,Postflight,2.3478913425686723,6.2749683328461465,False
-"R3 age 25+, non-pregnant",17,empirical,Inspiration4,C002,Preflight,2.7955085521390775,20.418980804832895,False
-"R3 age 25+, non-pregnant",17,empirical,Inspiration4,C003,Postflight,3.4341459578309306,50.03410308876547,False
-"R3 age 25+, non-pregnant",17,empirical,Inspiration4,C003,Preflight,4.550682111829052,84.36714410990939,False
-"R3 age 25+, non-pregnant",17,empirical,Inspiration4,C004,Postflight,3.0671525608740047,32.635681574588325,False
+"R3 age 25+, non-pregnant",14,empirical,Inspiration4,C004,Postflight,3.035048475263036,33.46584819253629,False
+"R3 age 25+, non-pregnant",14,empirical,Inspiration4,C004,Preflight,3.051619413935943,34.233654876741696,False
+"R3 age 25+, non-pregnant",14,empirical,Bed Rest,C1G0001,In-BR,3.9135499610276425,71.50540777550424,False
+"R3 age 25+, non-pregnant",14,empirical,Bed Rest,C1G0001,Post-BR,3.165221979685574,39.88112637630323,False
+"R3 age 25+, non-pregnant",14,empirical,Bed Rest,C1G0001,Pre-BR,4.449178319814474,84.44119653122868,False
+"R3 age 25+, non-pregnant",14,empirical,Bed Rest,C1G0002,In-BR,3.494064764679872,55.44772483679236,False
+"R3 age 25+, non-pregnant",14,empirical,Bed Rest,C1G0002,Post-BR,2.9563847402770924,29.652148494592225,False
+"R3 age 25+, non-pregnant",14,empirical,Bed Rest,C1G0002,Pre-BR,5.361668389669803,93.95303517490012,False
+"R3 age 25+, non-pregnant",14,empirical,Bed Rest,C1G0003,In-BR,3.8613481235558154,69.78661210172464,False
+"R3 age 25+, non-pregnant",14,empirical,Bed Rest,C1G0003,Post-BR,3.1532183818655772,39.32573321640846,False
+"R3 age 25+, non-pregnant",14,empirical,Bed Rest,C1G0003,Pre-BR,5.90956937884951,96.42989379323784,True
+"R3 age 25+, non-pregnant",14,ledoit_wolf,Inspiration4,C001,Postflight,3.308691829839418,46.97456883952061,False
+"R3 age 25+, non-pregnant",14,ledoit_wolf,Inspiration4,C001,Preflight,3.3018537626146256,46.65302543116048,False
+"R3 age 25+, non-pregnant",14,ledoit_wolf,Inspiration4,C002,Postflight,2.311536361097463,6.409431939978564,False
+"R3 age 25+, non-pregnant",14,ledoit_wolf,Inspiration4,C002,Preflight,2.756846835174751,20.707395498392284,False
+"R3 age 25+, non-pregnant",14,ledoit_wolf,Inspiration4,C003,Postflight,3.4215870209506405,52.22059826561434,False
+"R3 age 25+, non-pregnant",14,ledoit_wolf,Inspiration4,C003,Preflight,4.533654806845854,85.93393744519146,False
+"R3 age 25+, non-pregnant",14,ledoit_wolf,Inspiration4,C004,Postflight,3.034786431749937,33.50092565526649,False
+"R3 age 25+, non-pregnant",14,ledoit_wolf,Inspiration4,C004,Preflight,3.0510491889760956,34.27068108740134,False
+"R3 age 25+, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0001,In-BR,3.91100388712373,71.47422780863295,False
+"R3 age 25+, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0001,Post-BR,3.1625492439389453,39.82461268634902,False
+"R3 age 25+, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0001,Pre-BR,4.446215181173903,84.40611906849848,False
+"R3 age 25+, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0002,In-BR,3.4901817368864654,55.307414985871574,False
+"R3 age 25+, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0002,Post-BR,2.9556527302266415,29.677482217675145,False
+"R3 age 25+, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0002,Pre-BR,5.3567665827358875,93.93354769560557,False
+"R3 age 25+, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0003,In-BR,3.8577109832421757,69.73009841177044,False
+"R3 age 25+, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0003,Post-BR,3.150291253014083,39.238039559582965,False
+"R3 age 25+, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0003,Pre-BR,5.90601268440245,96.42794504530839,True
+"R3 age 25+, non-pregnant",17,empirical,Inspiration4,C001,Postflight,3.4117528169160796,48.99542044236578,False
+"R3 age 25+, non-pregnant",17,empirical,Inspiration4,C001,Preflight,3.4406196592614653,50.34005651368995,False
+"R3 age 25+, non-pregnant",17,empirical,Inspiration4,C002,Postflight,2.3478913425686705,6.2749683328461465,False
+"R3 age 25+, non-pregnant",17,empirical,Inspiration4,C002,Preflight,2.795508552139076,20.418980804832895,False
+"R3 age 25+, non-pregnant",17,empirical,Inspiration4,C003,Postflight,3.434145957830929,50.03410308876547,False
+"R3 age 25+, non-pregnant",17,empirical,Inspiration4,C003,Preflight,4.550682111829049,84.36714410990939,False
+"R3 age 25+, non-pregnant",17,empirical,Inspiration4,C004,Postflight,3.0671525608740033,32.635681574588325,False
 "R3 age 25+, non-pregnant",17,empirical,Inspiration4,C004,Preflight,3.075819890315947,33.08973984215142,False
-"R3 age 25+, non-pregnant",17,empirical,Bed Rest,C1G0001,In-BR,3.9254309409129973,69.43973497028159,False
-"R3 age 25+, non-pregnant",17,empirical,Bed Rest,C1G0001,Post-BR,3.194599594612831,38.86193120919809,False
-"R3 age 25+, non-pregnant",17,empirical,Bed Rest,C1G0001,Pre-BR,4.499910458431943,83.41030887654682,False
-"R3 age 25+, non-pregnant",17,empirical,Bed Rest,C1G0002,In-BR,3.4967797971670205,52.83445386339277,False
-"R3 age 25+, non-pregnant",17,empirical,Bed Rest,C1G0002,Post-BR,3.023500153350482,30.523238819058754,False
-"R3 age 25+, non-pregnant",17,empirical,Bed Rest,C1G0002,Pre-BR,5.366229611158708,92.94163499951281,False
-"R3 age 25+, non-pregnant",17,empirical,Bed Rest,C1G0003,In-BR,3.885439242802645,68.09120140309851,False
-"R3 age 25+, non-pregnant",17,empirical,Bed Rest,C1G0003,Post-BR,3.1780690472867064,38.01422585988502,False
-"R3 age 25+, non-pregnant",17,empirical,Bed Rest,C1G0003,Pre-BR,5.942604248123657,95.74588326999903,True
-"R4 age 25-55, non-pregnant",14,empirical,Inspiration4,C001,Postflight,3.4090189451829893,51.13777556888778,False
-"R4 age 25-55, non-pregnant",14,empirical,Inspiration4,C001,Preflight,3.352597746611049,48.258724129362065,False
-"R4 age 25-55, non-pregnant",14,empirical,Inspiration4,C002,Postflight,2.5086195361586303,10.426355213177606,False
-"R4 age 25-55, non-pregnant",14,empirical,Inspiration4,C002,Preflight,2.91490965065658,26.380063190031596,False
-"R4 age 25-55, non-pregnant",14,empirical,Inspiration4,C003,Postflight,3.576363164498157,58.96907948453974,False
-"R4 age 25-55, non-pregnant",14,empirical,Inspiration4,C003,Preflight,4.662789853810993,88.7819943909972,False
-"R4 age 25-55, non-pregnant",14,empirical,Inspiration4,C004,Postflight,3.4156733034495903,51.43952571976286,False
-"R4 age 25-55, non-pregnant",14,empirical,Inspiration4,C004,Preflight,3.327400119877725,46.95587347793674,False
-"R4 age 25-55, non-pregnant",14,empirical,Bed Rest,C1G0001,In-BR,3.95822448058233,73.64123682061842,False
-"R4 age 25-55, non-pregnant",14,empirical,Bed Rest,C1G0001,Post-BR,3.2490474366493243,43.09347154673577,False
-"R4 age 25-55, non-pregnant",14,empirical,Bed Rest,C1G0001,Pre-BR,4.7351324583403995,89.71919485959744,False
-"R4 age 25-55, non-pregnant",14,empirical,Bed Rest,C1G0002,In-BR,3.713832069744,64.7981823990912,False
+"R3 age 25+, non-pregnant",17,empirical,Bed Rest,C1G0001,In-BR,3.9254309409129946,69.43973497028159,False
+"R3 age 25+, non-pregnant",17,empirical,Bed Rest,C1G0001,Post-BR,3.1945995946128303,38.86193120919809,False
+"R3 age 25+, non-pregnant",17,empirical,Bed Rest,C1G0001,Pre-BR,4.499910458431933,83.41030887654682,False
+"R3 age 25+, non-pregnant",17,empirical,Bed Rest,C1G0002,In-BR,3.4967797971670134,52.83445386339277,False
+"R3 age 25+, non-pregnant",17,empirical,Bed Rest,C1G0002,Post-BR,3.023500153350477,30.523238819058754,False
+"R3 age 25+, non-pregnant",17,empirical,Bed Rest,C1G0002,Pre-BR,5.366229611158696,92.94163499951281,False
+"R3 age 25+, non-pregnant",17,empirical,Bed Rest,C1G0003,In-BR,3.8854392428026383,68.09120140309851,False
+"R3 age 25+, non-pregnant",17,empirical,Bed Rest,C1G0003,Post-BR,3.178069047286705,38.01422585988502,False
+"R3 age 25+, non-pregnant",17,empirical,Bed Rest,C1G0003,Pre-BR,5.9426042481236445,95.74588326999903,True
+"R4 age 25-55, non-pregnant",14,empirical,Inspiration4,C001,Postflight,3.4090189451829875,51.13777556888778,False
+"R4 age 25-55, non-pregnant",14,empirical,Inspiration4,C001,Preflight,3.352597746611048,48.258724129362065,False
+"R4 age 25-55, non-pregnant",14,empirical,Inspiration4,C002,Postflight,2.5086195361586276,10.426355213177606,False
+"R4 age 25-55, non-pregnant",14,empirical,Inspiration4,C002,Preflight,2.914909650656577,26.380063190031596,False
+"R4 age 25-55, non-pregnant",14,empirical,Inspiration4,C003,Postflight,3.576363164498152,58.96907948453974,False
+"R4 age 25-55, non-pregnant",14,empirical,Inspiration4,C003,Preflight,4.662789853810987,88.7819943909972,False
+"R4 age 25-55, non-pregnant",14,empirical,Inspiration4,C004,Postflight,3.4156733034495854,51.43952571976286,False
+"R4 age 25-55, non-pregnant",14,empirical,Inspiration4,C004,Preflight,3.3274001198777206,46.95587347793674,False
+"R4 age 25-55, non-pregnant",14,empirical,Bed Rest,C1G0001,In-BR,3.958224480582327,73.64123682061842,False
+"R4 age 25-55, non-pregnant",14,empirical,Bed Rest,C1G0001,Post-BR,3.24904743664932,43.09347154673577,False
+"R4 age 25-55, non-pregnant",14,empirical,Bed Rest,C1G0001,Pre-BR,4.735132458340396,89.71919485959744,False
+"R4 age 25-55, non-pregnant",14,empirical,Bed Rest,C1G0002,In-BR,3.7138320697439946,64.7981823990912,False
 "R4 age 25-55, non-pregnant",14,empirical,Bed Rest,C1G0002,Post-BR,3.1664631806667263,39.00386950193475,False
-"R4 age 25-55, non-pregnant",14,empirical,Bed Rest,C1G0002,Pre-BR,5.65935670667407,95.72934786467393,True
-"R4 age 25-55, non-pregnant",14,empirical,Bed Rest,C1G0003,In-BR,3.976636358133439,74.24473712236856,False
-"R4 age 25-55, non-pregnant",14,empirical,Bed Rest,C1G0003,Post-BR,3.0628242481188153,33.91316695658348,False
-"R4 age 25-55, non-pregnant",14,empirical,Bed Rest,C1G0003,Pre-BR,6.1411434775148495,97.13159856579928,True
-"R4 age 25-55, non-pregnant",14,ledoit_wolf,Inspiration4,C001,Postflight,3.4097393564754874,51.272675636337816,False
-"R4 age 25-55, non-pregnant",14,ledoit_wolf,Inspiration4,C001,Preflight,3.3532780350888736,48.35102417551209,False
-"R4 age 25-55, non-pregnant",14,ledoit_wolf,Inspiration4,C002,Postflight,2.5072680614716836,10.426355213177606,False
-"R4 age 25-55, non-pregnant",14,ledoit_wolf,Inspiration4,C002,Preflight,2.91014404230076,26.255813127906563,False
-"R4 age 25-55, non-pregnant",14,ledoit_wolf,Inspiration4,C003,Postflight,3.57585837601117,59.03297951648976,False
-"R4 age 25-55, non-pregnant",14,ledoit_wolf,Inspiration4,C003,Preflight,4.661004123967358,88.7961943980972,False
+"R4 age 25-55, non-pregnant",14,empirical,Bed Rest,C1G0002,Pre-BR,5.659356706674066,95.72934786467393,True
+"R4 age 25-55, non-pregnant",14,empirical,Bed Rest,C1G0003,In-BR,3.9766363581334323,74.24473712236856,False
+"R4 age 25-55, non-pregnant",14,empirical,Bed Rest,C1G0003,Post-BR,3.0628242481188113,33.91316695658348,False
+"R4 age 25-55, non-pregnant",14,empirical,Bed Rest,C1G0003,Pre-BR,6.141143477514842,97.13159856579928,True
+"R4 age 25-55, non-pregnant",14,ledoit_wolf,Inspiration4,C001,Postflight,3.4097393564754856,51.272675636337816,False
+"R4 age 25-55, non-pregnant",14,ledoit_wolf,Inspiration4,C001,Preflight,3.3532780350888722,48.35102417551209,False
+"R4 age 25-55, non-pregnant",14,ledoit_wolf,Inspiration4,C002,Postflight,2.5072680614716805,10.426355213177606,False
+"R4 age 25-55, non-pregnant",14,ledoit_wolf,Inspiration4,C002,Preflight,2.9101440423007565,26.255813127906563,False
+"R4 age 25-55, non-pregnant",14,ledoit_wolf,Inspiration4,C003,Postflight,3.5758583760111673,59.03297951648976,False
+"R4 age 25-55, non-pregnant",14,ledoit_wolf,Inspiration4,C003,Preflight,4.661004123967354,88.7961943980972,False
 "R4 age 25-55, non-pregnant",14,ledoit_wolf,Inspiration4,C004,Postflight,3.4144769347717325,51.517625758812876,False
-"R4 age 25-55, non-pregnant",14,ledoit_wolf,Inspiration4,C004,Preflight,3.3250764239035586,46.93457346728673,False
-"R4 age 25-55, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0001,In-BR,3.9543693241517697,73.5986367993184,False
-"R4 age 25-55, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0001,Post-BR,3.2449489305066277,43.00827150413575,False
-"R4 age 25-55, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0001,Pre-BR,4.731213915736793,89.71209485604743,False
-"R4 age 25-55, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0002,In-BR,3.709155661930204,64.72008236004118,False
-"R4 age 25-55, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0002,Post-BR,3.1659985336789553,39.11391955695978,False
-"R4 age 25-55, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0002,Pre-BR,5.65254494210566,95.70449785224892,True
-"R4 age 25-55, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0003,In-BR,3.971756539726561,74.17728708864354,False
-"R4 age 25-55, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0003,Post-BR,3.0586135480870738,33.76051688025844,False
-"R4 age 25-55, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0003,Pre-BR,6.136290762664736,97.12449856224929,True
-"R4 age 25-55, non-pregnant",17,empirical,Inspiration4,C001,Postflight,3.509275895280888,52.84887642443821,False
-"R4 age 25-55, non-pregnant",17,empirical,Inspiration4,C001,Preflight,3.490737367803886,51.996875998438,False
-"R4 age 25-55, non-pregnant",17,empirical,Inspiration4,C002,Postflight,2.5526051329827606,10.35890517945259,False
-"R4 age 25-55, non-pregnant",17,empirical,Inspiration4,C002,Preflight,2.960272879456078,26.099613049806525,False
-"R4 age 25-55, non-pregnant",17,empirical,Inspiration4,C003,Postflight,3.5925047757347177,56.789378394689194,False
-"R4 age 25-55, non-pregnant",17,empirical,Inspiration4,C003,Preflight,4.681374492262786,87.2128936064468,False
-"R4 age 25-55, non-pregnant",17,empirical,Inspiration4,C004,Postflight,3.453121719309391,50.299975149987574,False
-"R4 age 25-55, non-pregnant",17,empirical,Inspiration4,C004,Preflight,3.3569459761143365,45.52167276083638,False
-"R4 age 25-55, non-pregnant",17,empirical,Bed Rest,C1G0001,In-BR,3.9765966170708844,71.47218573609287,False
-"R4 age 25-55, non-pregnant",17,empirical,Bed Rest,C1G0001,Post-BR,3.2866447356383497,42.202421101210554,False
-"R4 age 25-55, non-pregnant",17,empirical,Bed Rest,C1G0001,Pre-BR,4.792964386035145,88.77489438744719,False
-"R4 age 25-55, non-pregnant",17,empirical,Bed Rest,C1G0002,In-BR,3.7146819962148756,61.87653093826547,False
-"R4 age 25-55, non-pregnant",17,empirical,Bed Rest,C1G0002,Post-BR,3.2368320628613834,39.70676985338493,False
-"R4 age 25-55, non-pregnant",17,empirical,Bed Rest,C1G0002,Pre-BR,5.670160131269989,94.78859739429869,False
-"R4 age 25-55, non-pregnant",17,empirical,Bed Rest,C1G0003,In-BR,3.9995040127811134,72.21058610529305,False
-"R4 age 25-55, non-pregnant",17,empirical,Bed Rest,C1G0003,Post-BR,3.0967063182594186,32.83751641875821,False
-"R4 age 25-55, non-pregnant",17,empirical,Bed Rest,C1G0003,Pre-BR,6.178822669674074,96.47839823919912,True
+"R4 age 25-55, non-pregnant",14,ledoit_wolf,Inspiration4,C004,Preflight,3.3250764239035573,46.93457346728673,False
+"R4 age 25-55, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0001,In-BR,3.9543693241517675,73.5986367993184,False
+"R4 age 25-55, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0001,Post-BR,3.2449489305066237,43.00827150413575,False
+"R4 age 25-55, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0001,Pre-BR,4.731213915736792,89.71209485604743,False
+"R4 age 25-55, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0002,In-BR,3.7091556619302004,64.72008236004118,False
+"R4 age 25-55, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0002,Post-BR,3.165998533678956,39.11391955695978,False
+"R4 age 25-55, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0002,Pre-BR,5.652544942105655,95.70449785224892,True
+"R4 age 25-55, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0003,In-BR,3.9717565397265573,74.17728708864354,False
+"R4 age 25-55, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0003,Post-BR,3.0586135480870693,33.76051688025844,False
+"R4 age 25-55, non-pregnant",14,ledoit_wolf,Bed Rest,C1G0003,Pre-BR,6.13629076266473,97.12449856224929,True
+"R4 age 25-55, non-pregnant",17,empirical,Inspiration4,C001,Postflight,3.5092758952808913,52.84887642443821,False
+"R4 age 25-55, non-pregnant",17,empirical,Inspiration4,C001,Preflight,3.4907373678038907,51.996875998438,False
+"R4 age 25-55, non-pregnant",17,empirical,Inspiration4,C002,Postflight,2.552605132982758,10.35890517945259,False
+"R4 age 25-55, non-pregnant",17,empirical,Inspiration4,C002,Preflight,2.960272879456074,26.099613049806525,False
+"R4 age 25-55, non-pregnant",17,empirical,Inspiration4,C003,Postflight,3.592504775734714,56.789378394689194,False
+"R4 age 25-55, non-pregnant",17,empirical,Inspiration4,C003,Preflight,4.681374492262787,87.2128936064468,False
+"R4 age 25-55, non-pregnant",17,empirical,Inspiration4,C004,Postflight,3.4531217193093906,50.299975149987574,False
+"R4 age 25-55, non-pregnant",17,empirical,Inspiration4,C004,Preflight,3.3569459761143334,45.52167276083638,False
+"R4 age 25-55, non-pregnant",17,empirical,Bed Rest,C1G0001,In-BR,3.976596617070883,71.47218573609287,False
+"R4 age 25-55, non-pregnant",17,empirical,Bed Rest,C1G0001,Post-BR,3.286644735638345,42.202421101210554,False
+"R4 age 25-55, non-pregnant",17,empirical,Bed Rest,C1G0001,Pre-BR,4.792964386035149,88.77489438744719,False
+"R4 age 25-55, non-pregnant",17,empirical,Bed Rest,C1G0002,In-BR,3.7146819962148783,61.87653093826547,False
+"R4 age 25-55, non-pregnant",17,empirical,Bed Rest,C1G0002,Post-BR,3.236832062861385,39.70676985338493,False
+"R4 age 25-55, non-pregnant",17,empirical,Bed Rest,C1G0002,Pre-BR,5.670160131269993,94.78859739429869,False
+"R4 age 25-55, non-pregnant",17,empirical,Bed Rest,C1G0003,In-BR,3.999504012781114,72.21058610529305,False
+"R4 age 25-55, non-pregnant",17,empirical,Bed Rest,C1G0003,Post-BR,3.096706318259421,32.83751641875821,False
+"R4 age 25-55, non-pregnant",17,empirical,Bed Rest,C1G0003,Pre-BR,6.178822669674077,96.47839823919912,True
+"R7 adults 20+, non-pregnant, no reported condition",14,empirical,Inspiration4,C001,Postflight,3.5229001149290426,53.706324964612975,False
+"R7 adults 20+, non-pregnant, no reported condition",14,empirical,Inspiration4,C001,Preflight,3.5356180064609015,54.29859196900842,False
+"R7 adults 20+, non-pregnant, no reported condition",14,empirical,Inspiration4,C002,Postflight,2.6987948122309335,14.449079937420844,False
+"R7 adults 20+, non-pregnant, no reported condition",14,empirical,Inspiration4,C002,Preflight,3.0687338258210652,30.7122103851598,False
+"R7 adults 20+, non-pregnant, no reported condition",14,empirical,Inspiration4,C003,Postflight,3.7939884553877197,66.20353125232809,False
+"R7 adults 20+, non-pregnant, no reported condition",14,empirical,Inspiration4,C003,Preflight,4.959909766937513,92.90024584668107,False
+"R7 adults 20+, non-pregnant, no reported condition",14,empirical,Inspiration4,C004,Postflight,3.603137652112691,57.6696714594353,False
+"R7 adults 20+, non-pregnant, no reported condition",14,empirical,Inspiration4,C004,Preflight,3.499299858373342,52.60001489979885,False
+"R7 adults 20+, non-pregnant, no reported condition",14,empirical,Bed Rest,C1G0001,In-BR,4.133965301406335,78.279818222454,False
+"R7 adults 20+, non-pregnant, no reported condition",14,empirical,Bed Rest,C1G0001,Post-BR,3.3680471094679474,45.846681069805555,False
+"R7 adults 20+, non-pregnant, no reported condition",14,empirical,Bed Rest,C1G0001,Pre-BR,4.709087210583535,90.07673396409149,False
+"R7 adults 20+, non-pregnant, no reported condition",14,empirical,Bed Rest,C1G0002,In-BR,3.938081662682434,71.84683006779409,False
+"R7 adults 20+, non-pregnant, no reported condition",14,empirical,Bed Rest,C1G0002,Post-BR,3.4046565626654033,47.70543097668182,False
+"R7 adults 20+, non-pregnant, no reported condition",14,empirical,Bed Rest,C1G0002,Pre-BR,5.948139349902772,97.40371004991432,True
+"R7 adults 20+, non-pregnant, no reported condition",14,empirical,Bed Rest,C1G0003,In-BR,4.036342201359391,75.16576026223646,False
+"R7 adults 20+, non-pregnant, no reported condition",14,empirical,Bed Rest,C1G0003,Post-BR,3.185144394707546,36.78387841764136,False
+"R7 adults 20+, non-pregnant, no reported condition",14,empirical,Bed Rest,C1G0003,Pre-BR,6.176015716729204,97.86932876406169,True
+"R7 adults 20+, non-pregnant, no reported condition",14,ledoit_wolf,Inspiration4,C001,Postflight,3.523391605062083,53.82179840572152,False
+"R7 adults 20+, non-pregnant, no reported condition",14,ledoit_wolf,Inspiration4,C001,Preflight,3.5360155908627893,54.39544066155107,False
+"R7 adults 20+, non-pregnant, no reported condition",14,ledoit_wolf,Inspiration4,C002,Postflight,2.6981197733248066,14.49750428369217,False
+"R7 adults 20+, non-pregnant, no reported condition",14,ledoit_wolf,Inspiration4,C002,Preflight,3.065432550729745,30.622811592043508,False
+"R7 adults 20+, non-pregnant, no reported condition",14,ledoit_wolf,Inspiration4,C003,Postflight,3.793309163506616,66.2705803471653,False
+"R7 adults 20+, non-pregnant, no reported condition",14,ledoit_wolf,Inspiration4,C003,Preflight,4.95778515336751,92.91142069582061,False
+"R7 adults 20+, non-pregnant, no reported condition",14,ledoit_wolf,Inspiration4,C004,Postflight,3.6025030334917028,57.74789540341205,False
+"R7 adults 20+, non-pregnant, no reported condition",14,ledoit_wolf,Inspiration4,C004,Preflight,3.4973712625975057,52.588840050659314,False
+"R7 adults 20+, non-pregnant, no reported condition",14,ledoit_wolf,Bed Rest,C1G0001,In-BR,4.130020141412445,78.22766892646949,False
+"R7 adults 20+, non-pregnant, no reported condition",14,ledoit_wolf,Bed Rest,C1G0001,Post-BR,3.3638963141810017,45.753557326976086,False
+"R7 adults 20+, non-pregnant, no reported condition",14,ledoit_wolf,Bed Rest,C1G0001,Pre-BR,4.705255073773975,90.05810921552559,False
+"R7 adults 20+, non-pregnant, no reported condition",14,ledoit_wolf,Bed Rest,C1G0002,In-BR,3.9336438976257257,71.77233107353051,False
+"R7 adults 20+, non-pregnant, no reported condition",14,ledoit_wolf,Bed Rest,C1G0002,Post-BR,3.404439153279601,47.75013037323996,False
+"R7 adults 20+, non-pregnant, no reported condition",14,ledoit_wolf,Bed Rest,C1G0002,Pre-BR,5.942134604681679,97.39253520077479,True
+"R7 adults 20+, non-pregnant, no reported condition",14,ledoit_wolf,Bed Rest,C1G0003,In-BR,4.031123456018154,75.06518661998064,False
+"R7 adults 20+, non-pregnant, no reported condition",14,ledoit_wolf,Bed Rest,C1G0003,Post-BR,3.180446855133016,36.638605378827386,False
+"R7 adults 20+, non-pregnant, no reported condition",14,ledoit_wolf,Bed Rest,C1G0003,Pre-BR,6.171100443017567,97.86932876406169,True
+"R7 adults 20+, non-pregnant, no reported condition",17,empirical,Inspiration4,C001,Postflight,3.6013603469563082,54.57051329807047,False
+"R7 adults 20+, non-pregnant, no reported condition",17,empirical,Inspiration4,C001,Preflight,3.641836371104062,56.44043805408627,False
+"R7 adults 20+, non-pregnant, no reported condition",17,empirical,Inspiration4,C002,Postflight,2.7426928604386034,14.583178127095284,False
+"R7 adults 20+, non-pregnant, no reported condition",17,empirical,Inspiration4,C002,Preflight,3.1172415743744613,30.74573493257841,False
+"R7 adults 20+, non-pregnant, no reported condition",17,empirical,Inspiration4,C003,Postflight,3.8113618956738335,63.961111524994415,False
+"R7 adults 20+, non-pregnant, no reported condition",17,empirical,Inspiration4,C003,Preflight,4.9771587888814315,91.45496535796767,False
+"R7 adults 20+, non-pregnant, no reported condition",17,empirical,Inspiration4,C004,Postflight,3.6359105890701944,56.17596662445057,False
+"R7 adults 20+, non-pregnant, no reported condition",17,empirical,Inspiration4,C004,Preflight,3.5285021534831253,50.975936824852866,False
+"R7 adults 20+, non-pregnant, no reported condition",17,empirical,Bed Rest,C1G0001,In-BR,4.156980624418423,76.1640467853684,False
+"R7 adults 20+, non-pregnant, no reported condition",17,empirical,Bed Rest,C1G0001,Post-BR,3.4068116309769643,44.99366758548759,False
+"R7 adults 20+, non-pregnant, no reported condition",17,empirical,Bed Rest,C1G0001,Pre-BR,4.765246813726321,88.91454965357968,False
+"R7 adults 20+, non-pregnant, no reported condition",17,empirical,Bed Rest,C1G0002,In-BR,3.9404341161341674,69.09036728004172,False
+"R7 adults 20+, non-pregnant, no reported condition",17,empirical,Bed Rest,C1G0002,Post-BR,3.451216574669055,47.157863368844524,False
+"R7 adults 20+, non-pregnant, no reported condition",17,empirical,Bed Rest,C1G0002,Pre-BR,5.980802413918441,96.72576920211577,True
+"R7 adults 20+, non-pregnant, no reported condition",17,empirical,Bed Rest,C1G0003,In-BR,4.047248939858207,72.64396930641436,False
+"R7 adults 20+, non-pregnant, no reported condition",17,empirical,Bed Rest,C1G0003,Post-BR,3.217009767800762,35.755792296803996,False
+"R7 adults 20+, non-pregnant, no reported condition",17,empirical,Bed Rest,C1G0003,Pre-BR,6.2077631079858895,97.22863741339492,True

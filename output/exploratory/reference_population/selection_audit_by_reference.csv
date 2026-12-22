@@ -27,3 +27,27 @@ R5 men 18-64,sex == male,24392,22169
 "R6 women 18-64, non-pregnant",age <= 64,14489,46561
 "R6 women 18-64, non-pregnant",sex == female,22169,24392
 "R6 women 18-64, non-pregnant",exclude pregnant (RIDEXPRG == 1),1526,22866
+"R7 adults 20+, non-pregnant, no reported condition",linked reference rows,0,73478
+"R7 adults 20+, non-pregnant, no reported condition",drop rows without linked demographics,0,73478
+"R7 adults 20+, non-pregnant, no reported condition",age >= 20,16380,57098
+"R7 adults 20+, non-pregnant, no reported condition",exclude pregnant (RIDEXPRG == 1),1416,55682
+"R7 adults 20+, non-pregnant, no reported condition",exclude diabetes == yes,7031,48651
+"R7 adults 20+, non-pregnant, no reported condition",exclude diabetes unknown,35,48616
+"R7 adults 20+, non-pregnant, no reported condition",exclude hypertension == yes,15011,33605
+"R7 adults 20+, non-pregnant, no reported condition",exclude hypertension unknown,169,33436
+"R7 adults 20+, non-pregnant, no reported condition",exclude heart_failure == yes,296,33140
+"R7 adults 20+, non-pregnant, no reported condition",exclude heart_failure unknown,42,33098
+"R7 adults 20+, non-pregnant, no reported condition",exclude coronary_heart_disease == yes,354,32744
+"R7 adults 20+, non-pregnant, no reported condition",exclude coronary_heart_disease unknown,37,32707
+"R7 adults 20+, non-pregnant, no reported condition",exclude angina == yes,161,32546
+"R7 adults 20+, non-pregnant, no reported condition",exclude angina unknown,20,32526
+"R7 adults 20+, non-pregnant, no reported condition",exclude heart_attack == yes,205,32321
+"R7 adults 20+, non-pregnant, no reported condition",exclude heart_attack unknown,12,32309
+"R7 adults 20+, non-pregnant, no reported condition",exclude stroke == yes,324,31985
+"R7 adults 20+, non-pregnant, no reported condition",exclude stroke unknown,17,31968
+"R7 adults 20+, non-pregnant, no reported condition",exclude cancer == yes,1912,30056
+"R7 adults 20+, non-pregnant, no reported condition",exclude cancer unknown,24,30032
+"R7 adults 20+, non-pregnant, no reported condition",exclude liver_condition == yes,752,29280
+"R7 adults 20+, non-pregnant, no reported condition",exclude liver_condition unknown,31,29249
+"R7 adults 20+, non-pregnant, no reported condition",exclude kidney_disease == yes,216,29033
+"R7 adults 20+, non-pregnant, no reported condition",exclude kidney_disease unknown,2187,26846

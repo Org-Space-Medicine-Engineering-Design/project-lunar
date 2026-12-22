@@ -30,6 +30,11 @@ from reference_population import ReferenceCriteria, fit_reference, select_refere
 REPO_CYCLES = ("1999-2000", "2001-2002", "2003-2004", "2005-2006", "2009-2010", "2011-2012",
                "2013-2014", "2015-2016", "2017-March 2020")
 
+# Smoking is not part of this definition. "unknown" is dropped, which removes 1999-2000
+# (its kidney question is worded differently and is not mapped).
+HEALTHY_CONDITIONS = ("diabetes", "hypertension", "heart_failure", "coronary_heart_disease", "angina",
+                      "heart_attack", "stroke", "cancer", "liver_condition", "kidney_disease")
+
 SCENARIOS = [
     ReferenceCriteria(cycles=REPO_CYCLES, label="R0 corrected loader, repository cycles, all ages (PR #9 primary)"),
     ReferenceCriteria(label="R1 all cycles incl. 2007-2008 and 2021-2023, all ages"),
@@ -38,6 +43,8 @@ SCENARIOS = [
     ReferenceCriteria(age_min=25, age_max=55, pregnancy="exclude", label="R4 age 25-55, non-pregnant"),
     ReferenceCriteria(age_min=18, age_max=64, sex="male", label="R5 men 18-64"),
     ReferenceCriteria(age_min=18, age_max=64, sex="female", pregnancy="exclude", label="R6 women 18-64, non-pregnant"),
+    ReferenceCriteria(age_min=20, pregnancy="exclude", exclude_conditions=HEALTHY_CONDITIONS, unknown_conditions="drop",
+                      label="R7 adults 20+, non-pregnant, no reported condition"),
 ]
 ID_COLUMNS = ["Dataset", "Subject_ID", "Analysis_Phase"]
 
