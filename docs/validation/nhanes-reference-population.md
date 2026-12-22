@@ -43,7 +43,7 @@ All 73,478 participants link to demographics (SEX, AGE, PREGNANT) read directly 
 
 `scripts/NHANES/reference_population.py` takes `ReferenceCriteria` (age range, sex, pregnancy include/exclude/only, conditions to exclude, policy for unknown condition status, cycles) and refits the means, standard deviations, covariance, its inverse, condition number, rank and the empirical distance percentiles of the selected population, with optional held-out calibration (fit 50%, P95 on 25%, exceedance on 25%). Estimators: empirical, Ledoit-Wolf, MCD. Each step of the selection is written to an audit table.
 
-Health status: `nhanes_reference_builder.py` codes diabetes, hypertension, heart failure, coronary heart disease, angina, heart attack, stroke, cancer, liver condition, kidney disease and current smoking as yes / no / unknown from the DIQ, BPQ, MCQ, KIQ_U and SMQ files. These columns are now filled from the CDC files (counts in `nhanes_reference_build_audit.csv`). The disease questions other than diabetes and hypertension are asked from age 20, so younger participants stay "unknown". Kidney disease is "unknown" for 1999-2000, whose questionnaire uses a different item (KIQ020) that is not mapped here.
+Health status: `nhanes_reference_builder.py` codes diabetes, hypertension, heart failure, coronary heart disease, angina, heart attack, stroke, cancer, liver condition, kidney disease and current smoking as yes / no / unknown from the DIQ, BPQ, MCQ, KIQ_U and SMQ files. These columns are now filled from the CDC files (counts in `nhanes_reference_build_audit.csv`). The disease questions other than diabetes and hypertension are asked from age 20, so younger participants stay "unknown". Kidney disease is "unknown" for 1999-2000, whose questionnaire uses a different item (KIQ020) that is not mapped here. `select_reference` warns when a listed condition is "unknown" for every candidate row, and the selection audit records how many "unknown" rows are kept.
 
 Results (14 markers, empirical covariance, PR #9 phase profiles; 17-marker rows in `reference_population_summary.csv`):
 
@@ -97,8 +97,8 @@ python scripts/validation/check_condition_marker_directions.py \
 python -m unittest discover -s tests -v
 ```
 
-Environment: the 22 December rebuild, scenarios, condition check and the 14 unit tests were run in Python 3.12 with the versions pinned in the repository (NumPy 1.26.4, pandas 2.2.3, SciPy 1.14.1, scikit-learn 1.5.2). The reconciliation in sections 1 and 2 was run on 21 December in Python 3.13.
+Environment: the 22 December rebuild, scenarios, condition check and the unit tests (16 after the additions below) were run in Python 3.12 with the versions pinned in the repository (NumPy 1.26.4, pandas 2.2.3, SciPy 1.14.1, scikit-learn 1.5.2). The reconciliation in sections 1 and 2 was run on 21 December in Python 3.13.
 
 ## Limits
 
-Unweighted reference (survey weights WTMEC2YR, SDMVPSU and SDMVSTRA are carried in the table for the BSA weighting check); RIDAGEYR is top-coded by NHANES; health status is self-reported; distances are descriptive deviations from a reference, not risk scores.
+Unweighted reference. The examination weights and the design variables SDMVPSU and SDMVSTRA are carried in the table for the BSA weighting check. WTMEC2YR is filled for every cycle except 2017-March 2020, whose weight is in WTMECPRP; the two are kept in separate columns because 2017-March 2020 covers 3.2 years instead of 2, so they must be rescaled before cycles are combined; RIDAGEYR is top-coded by NHANES; health status is self-reported; distances are descriptive deviations from a reference, not risk scores.

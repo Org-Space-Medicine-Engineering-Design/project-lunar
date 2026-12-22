@@ -5,6 +5,7 @@ Run: python -m unittest discover -s tests -v
 import sys
 import tempfile
 import unittest
+import warnings
 from pathlib import Path
 from unittest import mock
 
@@ -52,6 +53,16 @@ class SelectionTests(unittest.TestCase):
         self.assertFalse(s["PREGNANT"].any())
         self.assertEqual(audit["rows_left"].iloc[-1], len(s))
         self.assertEqual(audit["rows_removed"].sum(), len(self.t) - len(s))
+
+    def test_warns_when_a_condition_is_unknown_for_everyone(self):
+        t = self.t.assign(diabetes="unknown")
+        with self.assertWarnsRegex(UserWarning, "NOT screened"):
+            s, _ = select_reference(t, ReferenceCriteria(exclude_conditions=("diabetes",)))
+        self.assertEqual(len(s), len(t))
+        with warnings.catch_warnings():
+            warnings.simplefilter("error")
+            _, audit = select_reference(self.t, ReferenceCriteria(exclude_conditions=("diabetes",)))
+        self.assertTrue(audit["step"].str.startswith("keep diabetes unknown").any())
 
     def test_condition_exclusion_and_unknown_policy(self):
         keep, _ = select_reference(self.t, ReferenceCriteria(exclude_conditions=("diabetes",)))
@@ -176,6 +187,20 @@ class BuilderTests(unittest.TestCase):
         self.assertEqual(ref.loc[ref.SEQN.eq(3), "diabetes"].item(), "unknown")
         self.assertEqual(ref.loc[ref.SEQN.eq(1), "hypertension"].item(), "unknown")
         self.assertIn("complete-case reference rows", set(audit["status"]))
+
+    def test_prepandemic_weight_is_kept_apart(self):
+        demo = {"DEMO_I.xpt": pd.DataFrame({"SEQN": [1], "RIAGENDR": [1.0], "RIDAGEYR": [30.0], "RIDEXPRG": [np.nan], "WTMEC2YR": [500.0]}),
+                "P_DEMO.xpt": pd.DataFrame({"SEQN": [2], "RIAGENDR": [2.0], "RIDAGEYR": [40.0], "RIDEXPRG": [2.0], "WTMECPRP": [900.0]})}
+        with tempfile.TemporaryDirectory() as d:
+            d = Path(d)
+            for name in demo:
+                (d / name).write_bytes(b"")
+            with mock.patch.object(builder, "read_xpt", side_effect=lambda p: demo[Path(p).name].copy()):
+                out = builder.load_demographics(d, None).set_index("SEQN")
+        self.assertEqual(out.loc[1, "WTMEC2YR"], 500.0)
+        self.assertTrue(np.isnan(out.loc[1, "WTMECPRP"]))
+        self.assertEqual(out.loc[2, "WTMECPRP"], 900.0)
+        self.assertTrue(np.isnan(out.loc[2, "WTMEC2YR"]))
 
     def test_2017_2018_dropped_by_default(self):
         files = self._fake_files()
