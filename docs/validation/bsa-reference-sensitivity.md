@@ -5,9 +5,9 @@
 Can the public NHANES reference, covariance estimator, 14- versus 17-variable panel, and within-person repeat-pair layer be independently checked using only files already present in the repository?
 
 - Workstream: BSA subgroup; exploratory / post-submission.
-- Pull request: not opened; this record is prepared for pre-commit review.
+- Pull request: [#9 — BSA reference sensitivity checks](https://github.com/Org-Space-Medicine-Engineering-Design/project-lunar/pull/9).
 - Baseline: `upstream/main`, commit `fb54a6be7e38b8f2374b4c71cfd008ce8259bdd6`.
-- Proposed commit: pending; no commit or push has been made.
+- Existing branch commits: `85b6335`, `6e503f8`.
 - Frozen tag `hrp-data-challenge-v1.0.0` and baseline `output/Workbooks/` files were not changed.
 
 ## Inputs and assumptions
@@ -59,6 +59,8 @@ This is a post-submission sensitivity analysis rather than a code-for-code compa
 ## Outputs and unresolved issues
 
 All generated tables and figures are under `output/exploratory/bsa_sensitivity/`, including cycle and duplicate audits, covariance conditioning, classical/MCD comparisons and fit warnings, LOCO sensitivity, bootstrap intervals and iterations, input-join audit, and the within-person repeat-pair results.
+
+The shared `output/exploratory/bsa_sensitivity/sample_phase_profiles.csv` retained its committed schema and values in the pinned-environment rerun; Draft PRs #11 and #12 depend on this file.
 
 The principal unresolved limitation is the rank-deficient 17-variable panel. The repeat-pair analysis also lacks demographic fields needed to reproduce the age/pregnancy-filtered slide cohort. No imputation, external download, clinical interpretation, or replacement of baseline results was performed.
 
