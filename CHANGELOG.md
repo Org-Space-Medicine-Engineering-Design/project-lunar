@@ -4,7 +4,9 @@ All notable changes to the active LUNAR workflow are documented here. The Data C
 
 ## Unreleased
 
-Changes after the frozen baseline will be added here under an appropriate heading.
+### Exploratory / post-submission analysis
+
+- Added a reproducible Bed Rest CO2 comparability analysis against NHANES and Inspiration4, including cycle summaries, CO2 z-scores, Mahalanobis D2 contributions, and 17- versus 14-marker sensitivity outputs. Calcium is reconstructed from Flight Chemistry mg/dL in memory; baseline workbooks and raw data remain unchanged.
 
 ## hrp-data-challenge-v1.0.0 — Data Challenge submission baseline
 
