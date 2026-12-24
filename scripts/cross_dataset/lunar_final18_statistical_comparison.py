@@ -259,8 +259,9 @@ def prepare_bedrest_wide(bedrest):
     - Test_Phase
     - Variable_Canonical
     - Value_Numeric
+    - Unit
     """
-    required = {"Subject_ID", "Test_Phase", "Variable_Canonical", "Value_Numeric"}
+    required = {"Subject_ID", "Test_Phase", "Variable_Canonical", "Value_Numeric", "Unit"}
     missing = required - set(bedrest.columns)
 
     if missing:
@@ -279,6 +280,12 @@ def prepare_bedrest_wide(bedrest):
     bedrest = bedrest.dropna(
         subset=["Subject_ID", "Phase_Group", "Variable_Canonical", "Value_Numeric"]
     )
+
+    panel_variables = set(FINAL_18_VARIABLES).union(BR_VARIABLE_MAP.values())
+    panel_bedrest = bedrest[bedrest["Variable_Canonical"].isin(panel_variables)]
+    unit_counts = panel_bedrest.groupby("Variable_Canonical", dropna=False)["Unit"].nunique()
+    mixed_units = unit_counts[unit_counts.gt(1)]
+    assert mixed_units.empty, f"Bed Rest variables have multiple recorded units: {mixed_units.to_dict()}"
 
     bedrest_agg = (
         bedrest.groupby(["Subject_ID", "Phase_Group", "Variable_Canonical"], as_index=False)[
