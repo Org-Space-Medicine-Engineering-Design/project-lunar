@@ -7,6 +7,7 @@ import sys
 import tempfile
 from pathlib import Path
 
+import numpy as np
 import pandas as pd
 
 REPO_ROOT = Path(__file__).resolve().parents[3]
@@ -49,6 +50,16 @@ PHASE_GROUPS = {
     "IN_TEST": "In-BR",
     "POST_TEST": "Post-BR",
 }
+DERIVED_17_VARIABLES = {
+    "GLOBULIN",
+    "ALBUMIN/GLOBULIN RATIO",
+    "BUN/CREATININE RATIO",
+}
+DIRECT_14_VARIABLES = [
+    variable
+    for variable in full_reference.TRUE_17_VARIABLES
+    if variable not in DERIVED_17_VARIABLES
+]
 
 
 def load_bedrest_rows() -> pd.DataFrame:
@@ -138,6 +149,135 @@ def calculate_mahalanobis_medians(
     return dict(zip(summary["Phase"], summary["Median"]))
 
 
+def load_nhanes_14marker(path: Path) -> pd.DataFrame:
+    raw = pd.read_csv(path, low_memory=False)
+    nhanes = pd.DataFrame(index=raw.index)
+    if "SEQN" in raw.columns:
+        nhanes["SEQN"] = raw["SEQN"]
+
+    for variable in DIRECT_14_VARIABLES:
+        nhanes[variable] = full_reference.coalesce_columns(
+            raw,
+            full_reference.NHANES_MAP[variable],
+            full_reference.NHANES_SECOND_DAY_MAP.get(variable),
+        )
+        nhanes.loc[nhanes[variable] <= 0, variable] = np.nan
+
+    if "SEQN" in nhanes.columns:
+        nhanes = nhanes.groupby("SEQN", as_index=False)[DIRECT_14_VARIABLES].first()
+    return nhanes.dropna(subset=DIRECT_14_VARIABLES).reset_index(drop=True)
+
+
+def prepare_14marker_reference(nhanes: pd.DataFrame) -> dict:
+    transformed = nhanes[DIRECT_14_VARIABLES].copy()
+    for variable in full_reference.SKEWED_VARS.intersection(DIRECT_14_VARIABLES):
+        transformed[variable] = np.log(transformed[variable])
+
+    mean = transformed.mean(axis=0)
+    sd = transformed.std(axis=0, ddof=1).replace(0, np.nan)
+    nhanes_z = (transformed - mean) / sd
+    if nhanes_z.isna().any().any():
+        raise ValueError("Missing or invalid NHANES values remain in the 14-marker reference.")
+
+    centroid = nhanes_z.mean(axis=0).to_numpy(float)
+    covariance = np.cov(nhanes_z.to_numpy(float), rowvar=False)
+    inverse_covariance = full_reference.pinvh(
+        covariance + np.eye(len(DIRECT_14_VARIABLES)) * 1e-6
+    )
+    distances = np.array(
+        [
+            full_reference.mahalanobis(row, centroid, inverse_covariance)
+            for row in nhanes_z.to_numpy(float)
+        ]
+    )
+    return {
+        "N": len(nhanes),
+        "mean": mean,
+        "sd": sd,
+        "centroid": centroid,
+        "inverse_covariance": inverse_covariance,
+        "empirical_p95": float(np.percentile(distances, 95)),
+    }
+
+
+def prepare_bedrest_14marker_profiles(data: pd.DataFrame) -> pd.DataFrame:
+    bedrest = data.copy()
+    bedrest["Inspiration4_Variable"] = bedrest["Inspiration4_Variable"].replace(
+        {"UREA NITROGEN (BUN)": "BUN"}
+    )
+    bedrest = bedrest[
+        bedrest["Inspiration4_Variable"].isin(DIRECT_14_VARIABLES)
+        & bedrest["Test_Phase"].isin(PHASE_GROUPS)
+    ].copy()
+    bedrest["Value_Numeric"] = pd.to_numeric(bedrest["Value_Numeric"], errors="coerce")
+    bedrest = bedrest.dropna(
+        subset=["Subject_ID", "Test_Phase", "Inspiration4_Variable", "Value_Numeric"]
+    )
+    bedrest["Phase"] = bedrest["Test_Phase"].map(PHASE_GROUPS)
+    averages = bedrest.groupby(
+        ["Subject_ID", "Phase", "Inspiration4_Variable"], as_index=False
+    )["Value_Numeric"].mean()
+    profiles = averages.pivot(
+        index=["Subject_ID", "Phase"],
+        columns="Inspiration4_Variable",
+        values="Value_Numeric",
+    ).reset_index()
+    profiles.columns.name = None
+    incomplete = profiles[DIRECT_14_VARIABLES].isna().any(axis=1)
+    if incomplete.any():
+        missing = profiles.loc[incomplete, ["Subject_ID", "Phase"]].to_dict("records")
+        raise ValueError(f"Incomplete Bed Rest 14-marker profiles: {missing}")
+    expected_profiles = len(bedrest_builder.OVERLAP_COHORT) * len(PHASE_GROUPS)
+    if len(profiles) != expected_profiles:
+        raise ValueError(
+            f"Expected {expected_profiles} Bed Rest subject-phase profiles; found {len(profiles)}."
+        )
+    return profiles.sort_values(["Subject_ID", "Phase"]).reset_index(drop=True)
+
+
+def calculate_14marker_policy_profiles(
+    data: pd.DataFrame,
+    reference: dict,
+    input_label: str,
+    scenario: str,
+    policy_label: str,
+) -> list[dict]:
+    profiles = prepare_bedrest_14marker_profiles(data)
+    values = profiles[DIRECT_14_VARIABLES].copy()
+    for variable in full_reference.SKEWED_VARS.intersection(DIRECT_14_VARIABLES):
+        values[variable] = np.log(values[variable])
+    z_profiles = (values - reference["mean"]) / reference["sd"]
+    if z_profiles.isna().any().any():
+        raise ValueError(f"{input_label} {scenario} has invalid transformed 14-marker values.")
+
+    distances = [
+        full_reference.mahalanobis(
+            row,
+            reference["centroid"],
+            reference["inverse_covariance"],
+        )
+        for row in z_profiles.to_numpy(float)
+    ]
+    profiles["Mahalanobis_Distance"] = distances
+    above_p95 = profiles["Mahalanobis_Distance"].gt(reference["empirical_p95"])
+    profiles["Phase_Median_Mahalanobis"] = profiles.groupby("Phase")[
+        "Mahalanobis_Distance"
+    ].transform("median")
+    profiles["N_BedRest_Profiles_Above_NHANES_14marker_P95_This_Phase"] = (
+        above_p95.groupby(profiles["Phase"]).transform("sum").astype(int)
+    )
+    profiles["Non_Calcium_Input"] = input_label
+    profiles["Scenario"] = scenario
+    profiles["Policy"] = policy_label
+    profiles["N_NHANES_14marker_Complete_Cases"] = reference["N"]
+    profiles["NHANES_14marker_Empirical_P95"] = reference["empirical_p95"]
+    profiles["N_BedRest_Profiles_Above_NHANES_14marker_P95_All_Phases"] = int(
+        above_p95.sum()
+    )
+    profiles["N_BedRest_Profiles_Scored"] = len(profiles)
+    return profiles.to_dict("records")
+
+
 def main() -> None:
     base = pd.read_excel(BASELINE_WORKBOOK, sheet_name="Overlap_Data")
     rebuilt = pd.read_excel(CURRENT_WORKBOOK, sheet_name="Overlap_Data")
@@ -212,10 +352,70 @@ def main() -> None:
         index=False,
     )
 
+    nhanes_14marker = load_nhanes_14marker(NHANES_CSV)
+    reference_14marker = prepare_14marker_reference(nhanes_14marker)
+    baseline_calcium = baseline_calcium.copy()
+    baseline_calcium["Unit"] = "mg/dL"
+    calcium_policies = {
+        "Baseline": (
+            "Pre-fix baseline workbook (mixed calcium units)",
+            baseline_calcium,
+        )
+    }
+    for code, specification in SCENARIOS.items():
+        policy_calcium = calcium_rows[
+            calcium_rows["Source_File"].isin(specification["sources"])
+        ].copy()
+        if code == "C":
+            policy_calcium = policy_calcium[
+                policy_calcium["Unit"].astype(str).str.strip().str.lower().eq("mg/dl")
+            ]
+        calcium_policies[code] = (specification["label"], policy_calcium)
+
+    profiles_14marker = []
+    non_calcium_inputs = {
+        "Baseline workbook non-calcium panel": base,
+        "Current workbook non-calcium panel (Flight-Chemistry-only route)": rebuilt,
+    }
+    for input_label, non_calcium_data in non_calcium_inputs.items():
+        for scenario, (policy_label, policy_calcium) in calcium_policies.items():
+            data = make_scenario_data(non_calcium_data, policy_calcium)
+            profiles_14marker.extend(
+                calculate_14marker_policy_profiles(
+                    data,
+                    reference_14marker,
+                    input_label,
+                    scenario,
+                    policy_label,
+                )
+            )
+    profiles_14marker_frame = pd.DataFrame(profiles_14marker)
+    profiles_14marker_frame.to_csv(
+        OUTPUT_DIR / "calcium_source_policy_14marker_exploratory_post_submission.csv",
+        index=False,
+    )
+
     print("Exploratory / post-submission calcium source policy comparison")
     print(scenario_frame.to_string(index=False, float_format=lambda value: f"{value:.4f}"))
     print("\nBefore/after comparison")
     print(pd.DataFrame(before_after).to_string(index=False, float_format=lambda value: f"{value:.4f}"))
+    print(
+        "\n14-marker reference: "
+        f"NHANES complete-case N={reference_14marker['N']:,}; "
+        f"empirical P95={reference_14marker['empirical_p95']:.4f}"
+    )
+    summary_14marker = (
+        profiles_14marker_frame.groupby(
+            ["Non_Calcium_Input", "Scenario", "Phase"], as_index=False
+        )
+        .agg(
+            Median_Mahalanobis=("Phase_Median_Mahalanobis", "first"),
+            N_Above_P95=("N_BedRest_Profiles_Above_NHANES_14marker_P95_This_Phase", "first"),
+            N_Profiles=("Subject_ID", "count"),
+        )
+    )
+    print("\n14-marker exploratory policy comparison")
+    print(summary_14marker.to_string(index=False, float_format=lambda value: f"{value:.4f}"))
 
 
 if __name__ == "__main__":
