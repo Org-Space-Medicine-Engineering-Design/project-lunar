@@ -6,8 +6,8 @@ Assess whether the UTMB Bed Rest Campaign 1 (2004) CO2 measurements are numerica
 
 - Workstream: DEI subgroup; exploratory / post-submission.
 - Baseline: `upstream/main` at `fb54a6be7e38b8f2374b4c71cfd008ce8259bdd6`.
-- Proposed commit: not created; planned message is `analysis: assess bed rest CO2 comparability`.
-- No PR is open from this branch yet.
+- Initial commit: `64b4560`.
+- Draft pull request: [#8 — Bed Rest CO2 comparability](https://github.com/Org-Space-Medicine-Engineering-Design/project-lunar/pull/8).
 
 ## Inputs and settings
 
@@ -18,9 +18,8 @@ Assess whether the UTMB Bed Rest Campaign 1 (2004) CO2 measurements are numerica
 - The 17-marker panel is the repository's locked panel: 14 non-derived measures plus globulin, albumin/globulin ratio, and BUN/creatinine ratio. The direct-only panel excludes those three derived variables.
 - Measurements are averaged only within the documented participant-phase/timepoint groupings. Missing measurements are not imputed. Derived ratios are calculated from their component measurements when absent, following the existing overlap definitions.
 - The NHANES reference uses first non-null values per `SEQN`, complete cases per analyzed marker set, the existing log transforms for skewed markers, sample SDs, and a `1e-6` covariance ridge with a symmetric pseudo-inverse. No bootstrap or random sampling is used.
-- Reproduction command: `python scripts/cross_dataset/analyze_bedrest_co2_comparability.py`
-- Command used in this environment: `.\.venv\Scripts\python.exe scripts\cross_dataset\analyze_bedrest_co2_comparability.py`
-- Runtime used here: Python 3.13.14, NumPy 2.5.5, pandas 3.1.2, SciPy 1.18.1, Matplotlib 3.11.2, and openpyxl 3.1.5. The repository documents Python 3.12 and pinned dependencies; execution under that supported environment remains to be repeated.
+- Reproduction command: `python -B scripts/cross_dataset/analyze_bedrest_co2_comparability.py`
+- Runtime used here: Python 3.12.10, NumPy 1.26.4, pandas 2.2.3, SciPy 1.14.1, Matplotlib 3.9.2, and openpyxl 3.1.5, matching the pinned versions in `requirements.txt`.
 
 ## Raw Bed Rest CO2 inventory
 
@@ -44,7 +43,7 @@ The source file has no `Accession Number` column. The `A` suffix is retained as 
 ## Method and matrix comparability
 
 - `docs/BedRest/README.md` identifies the Flight Chemistry overlap data and reports CO2 in mmol/L, but does not identify the analyzer, specimen matrix, or measurement method. Methods-review slide 15 also says those UTMB details are undocumented.
-- The Inspiration4 overlap workbook maps CO2 to `CMP__CARBON DIOXIDE`; its `Units_Audit` says “See source CMP/Eve panel metadata.” The workbook does not establish a unit, analyzer, matrix, or method. Those source metadata are not supplied in the overlap workbook.
+- The Inspiration4 overlap workbook maps CO2 to `CMP__CARBON DIOXIDE`; its `Units_Audit` says “See source CMP/Eve panel metadata.” The workbook does not establish a unit, analyzer, matrix, or method. The underlying source file, `data/raw/Inspiration4/LSDS-8_Comprehensive_Metabolic_Panel_CMP.upload_SUBMITTED.csv`, records CO2 in `mmol/L` (cross-checked in Draft PR #10), matching the calculation assumption used here.
 - `docs/NHANES/README.md` describes BIOPRO as serum chemistry and identifies `LBXSC3SI` / mmol/L. It does not map analyzer/method by cycle. Slide 15 lists indirect ion-selective electrode for 2001–2016 and enzymatic methods for 2017–2023; this analysis treats that as a review-slide statement, not an independently verified cycle-to-file mapping.
 - The combined input includes a separate `2017-March 2020` / `P_BIOPRO.xpt` provenance group in addition to the `2017-2018` file, although the README describes the reference as 1999–2018. Both groups are reported separately; the scope discrepancy is unresolved.
 - Therefore, observed numeric similarity or difference does not establish assay equivalence. The slide's “day -10” description also differs in sign from raw `BR_Day=10`; confirm the sign convention with the source owner.
@@ -81,7 +80,8 @@ The retained-versus-excluded comparison uses the same source workbooks, reconstr
 - Expected: preserve every raw CO2 row and flag, use no imputation, and keep new files separate from the frozen baseline. Observed: all 12 Bed Rest and 28 Inspiration4 CO2 source rows were preserved; no raw or baseline workbook was changed.
 - Expected: produce participant-phase scores for Bed Rest and Inspiration4, and compare the four panel/CO2 combinations. Observed: 34 CO2 score rows, 68 sensitivity rows, and 12 Bed Rest phase summaries were generated; all target rows were complete after explicitly deriving the documented ratios from observed components.
 - Expected: report NHANES cycle variability. Observed: 10 cycles with `LBXSC3SI` plus the 2001–2002 `LB2SC3SI` repeat-exam distribution were summarized.
-- Validation command completed successfully; output-shape assertions passed (12 Bed Rest raw rows, 28 Inspiration4 source rows, 11 cycle/source summaries, 34 CO2 score rows, 68 Mahalanobis rows, 12 phase summaries with n=3, six CSVs, and one PNG).
+- The pinned Python 3.12.10 rerun completed successfully; all output-shape assertions passed (12 Bed Rest raw rows, 28 Inspiration4 source rows, 11 cycle/source summaries, 34 CO2 score rows, 68 Mahalanobis rows, 12 phase summaries with n=3, six CSVs, and one PNG).
+- Compared with the committed artifacts, all six CSVs retain the same table structure and values within floating-point precision; the maximum absolute numeric difference was `6.6e-11`, and all reported Mahalanobis sensitivity medians remain unchanged to three decimals. The regenerated PNG retains its 2700 × 1650 dimensions but differs at the pixel level, so the rerun image is retained.
 
 ## Outputs and related decisions
 

@@ -1,69 +1,69 @@
 Analysis_Status,Dataset,Subject_ID,Phase,Panel,CO2_Included,N_Markers,NHANES_Reference_N,N_Missing_Markers,Missing_Markers,Mahalanobis_D2,Mahalanobis_Distance
-Exploratory / post-submission,Bed Rest,C1G0001,In-BR,17-marker panel (14 direct + 3 derived),True,17,60418,0,,53.70517492802475,7.328381467147078
-Exploratory / post-submission,Bed Rest,C1G0001,Post-BR,17-marker panel (14 direct + 3 derived),True,17,60418,0,,24.065294755399343,4.90563907716409
-Exploratory / post-submission,Bed Rest,C1G0001,Pre-BR,17-marker panel (14 direct + 3 derived),True,17,60418,0,,24.955152270608746,4.995513213935956
-Exploratory / post-submission,Bed Rest,C1G0002,In-BR,17-marker panel (14 direct + 3 derived),True,17,60418,0,,76.93348338985459,8.771173432891096
-Exploratory / post-submission,Bed Rest,C1G0002,Post-BR,17-marker panel (14 direct + 3 derived),True,17,60418,0,,8.08669087509511,2.843710757987723
-Exploratory / post-submission,Bed Rest,C1G0002,Pre-BR,17-marker panel (14 direct + 3 derived),True,17,60418,0,,127.83022987827883,11.306203159251952
-Exploratory / post-submission,Bed Rest,C1G0003,In-BR,17-marker panel (14 direct + 3 derived),True,17,60418,0,,67.4594230845929,8.213368558916184
-Exploratory / post-submission,Bed Rest,C1G0003,Post-BR,17-marker panel (14 direct + 3 derived),True,17,60418,0,,16.05050357831234,4.006307973472876
-Exploratory / post-submission,Bed Rest,C1G0003,Pre-BR,17-marker panel (14 direct + 3 derived),True,17,60418,0,,43.83040164275807,6.620453280762433
-Exploratory / post-submission,Inspiration4,C001,Postflight,17-marker panel (14 direct + 3 derived),True,17,60418,0,,101.31800286096072,10.06568442089065
-Exploratory / post-submission,Inspiration4,C001,Preflight,17-marker panel (14 direct + 3 derived),True,17,60418,0,,43.65465508002438,6.607166948096921
-Exploratory / post-submission,Inspiration4,C002,Postflight,17-marker panel (14 direct + 3 derived),True,17,60418,0,,5.889296541077373,2.4267872879750656
-Exploratory / post-submission,Inspiration4,C002,Preflight,17-marker panel (14 direct + 3 derived),True,17,60418,0,,7.515961038709674,2.741525312432784
-Exploratory / post-submission,Inspiration4,C003,Postflight,17-marker panel (14 direct + 3 derived),True,17,60418,0,,16.410875473854762,4.051033877154666
-Exploratory / post-submission,Inspiration4,C003,Preflight,17-marker panel (14 direct + 3 derived),True,17,60418,0,,76.12683367680461,8.725069264871461
-Exploratory / post-submission,Inspiration4,C004,Postflight,17-marker panel (14 direct + 3 derived),True,17,60418,0,,38.22415886293281,6.182568953350445
-Exploratory / post-submission,Inspiration4,C004,Preflight,17-marker panel (14 direct + 3 derived),True,17,60418,0,,11.041316106181268,3.32284758997178
-Exploratory / post-submission,Bed Rest,C1G0001,In-BR,17-marker panel (14 direct + 3 derived),False,16,60419,0,,53.69770090605634,7.327871512660162
-Exploratory / post-submission,Bed Rest,C1G0001,Post-BR,17-marker panel (14 direct + 3 derived),False,16,60419,0,,21.7477758948797,4.663451071350455
-Exploratory / post-submission,Bed Rest,C1G0001,Pre-BR,17-marker panel (14 direct + 3 derived),False,16,60419,0,,17.730767395951474,4.210791777795653
-Exploratory / post-submission,Bed Rest,C1G0002,In-BR,17-marker panel (14 direct + 3 derived),False,16,60419,0,,72.80103655153393,8.532352345721192
-Exploratory / post-submission,Bed Rest,C1G0002,Post-BR,17-marker panel (14 direct + 3 derived),False,16,60419,0,,7.310289682589476,2.7037547378764732
-Exploratory / post-submission,Bed Rest,C1G0002,Pre-BR,17-marker panel (14 direct + 3 derived),False,16,60419,0,,110.79550380006371,10.525944318685317
-Exploratory / post-submission,Bed Rest,C1G0003,In-BR,17-marker panel (14 direct + 3 derived),False,16,60419,0,,62.379545867951954,7.8980722880935925
-Exploratory / post-submission,Bed Rest,C1G0003,Post-BR,17-marker panel (14 direct + 3 derived),False,16,60419,0,,15.099895900444338,3.885858450901723
-Exploratory / post-submission,Bed Rest,C1G0003,Pre-BR,17-marker panel (14 direct + 3 derived),False,16,60419,0,,18.10064499107188,4.254485279216733
-Exploratory / post-submission,Inspiration4,C001,Postflight,17-marker panel (14 direct + 3 derived),False,16,60419,0,,101.31640347742592,10.065604973245568
-Exploratory / post-submission,Inspiration4,C001,Preflight,17-marker panel (14 direct + 3 derived),False,16,60419,0,,43.222147377527094,6.574355282271189
-Exploratory / post-submission,Inspiration4,C002,Postflight,17-marker panel (14 direct + 3 derived),False,16,60419,0,,4.708976441909499,2.1700176132717215
-Exploratory / post-submission,Inspiration4,C002,Preflight,17-marker panel (14 direct + 3 derived),False,16,60419,0,,7.127553546729567,2.6697478432858723
-Exploratory / post-submission,Inspiration4,C003,Postflight,17-marker panel (14 direct + 3 derived),False,16,60419,0,,14.653579891738445,3.8279994633931764
-Exploratory / post-submission,Inspiration4,C003,Preflight,17-marker panel (14 direct + 3 derived),False,16,60419,0,,71.85939142955229,8.476991885660402
-Exploratory / post-submission,Inspiration4,C004,Postflight,17-marker panel (14 direct + 3 derived),False,16,60419,0,,36.09573273300087,6.00797243111192
-Exploratory / post-submission,Inspiration4,C004,Preflight,17-marker panel (14 direct + 3 derived),False,16,60419,0,,9.95739031890053,3.155533285975689
-Exploratory / post-submission,Bed Rest,C1G0001,In-BR,14-marker direct-only panel,True,14,60427,0,,7.9643819896327805,2.822123666608673
-Exploratory / post-submission,Bed Rest,C1G0001,Post-BR,14-marker direct-only panel,True,14,60427,0,,9.26217972044552,3.0433829401581263
-Exploratory / post-submission,Bed Rest,C1G0001,Pre-BR,14-marker direct-only panel,True,14,60427,0,,12.754931535045518,3.5714047005408838
-Exploratory / post-submission,Bed Rest,C1G0002,In-BR,14-marker direct-only panel,True,14,60427,0,,7.6298100453071385,2.762211079064585
-Exploratory / post-submission,Bed Rest,C1G0002,Post-BR,14-marker direct-only panel,True,14,60427,0,,5.733816187079103,2.394538825552658
-Exploratory / post-submission,Bed Rest,C1G0002,Pre-BR,14-marker direct-only panel,True,14,60427,0,,25.844714108629933,5.083769675017735
-Exploratory / post-submission,Bed Rest,C1G0003,In-BR,14-marker direct-only panel,True,14,60427,0,,13.81751021876077,3.717191173286729
-Exploratory / post-submission,Bed Rest,C1G0003,Post-BR,14-marker direct-only panel,True,14,60427,0,,10.118117644343961,3.1808988736431028
-Exploratory / post-submission,Bed Rest,C1G0003,Pre-BR,14-marker direct-only panel,True,14,60427,0,,29.09975017210998,5.394418427607371
-Exploratory / post-submission,Inspiration4,C001,Postflight,14-marker direct-only panel,True,14,60427,0,,10.802638672334092,3.286736781723491
+Exploratory / post-submission,Bed Rest,C1G0001,In-BR,17-marker panel (14 direct + 3 derived),True,17,60418,0,,53.70517492803498,7.328381467147775
+Exploratory / post-submission,Bed Rest,C1G0001,Post-BR,17-marker panel (14 direct + 3 derived),True,17,60418,0,,24.06529475540269,4.905639077164431
+Exploratory / post-submission,Bed Rest,C1G0001,Pre-BR,17-marker panel (14 direct + 3 derived),True,17,60418,0,,24.955152270606867,4.995513213935768
+Exploratory / post-submission,Bed Rest,C1G0002,In-BR,17-marker panel (14 direct + 3 derived),True,17,60418,0,,76.93348338986831,8.77117343289188
+Exploratory / post-submission,Bed Rest,C1G0002,Post-BR,17-marker panel (14 direct + 3 derived),True,17,60418,0,,8.086690875095428,2.843710757987779
+Exploratory / post-submission,Bed Rest,C1G0002,Pre-BR,17-marker panel (14 direct + 3 derived),True,17,60418,0,,127.83022987830024,11.306203159252899
+Exploratory / post-submission,Bed Rest,C1G0003,In-BR,17-marker panel (14 direct + 3 derived),True,17,60418,0,,67.45942308460569,8.213368558916962
+Exploratory / post-submission,Bed Rest,C1G0003,Post-BR,17-marker panel (14 direct + 3 derived),True,17,60418,0,,16.05050357831357,4.006307973473029
+Exploratory / post-submission,Bed Rest,C1G0003,Pre-BR,17-marker panel (14 direct + 3 derived),True,17,60418,0,,43.83040164275485,6.620453280762191
+Exploratory / post-submission,Inspiration4,C001,Postflight,17-marker panel (14 direct + 3 derived),True,17,60418,0,,101.3180028609354,10.06568442088939
+Exploratory / post-submission,Inspiration4,C001,Preflight,17-marker panel (14 direct + 3 derived),True,17,60418,0,,43.654655080015374,6.607166948096239
+Exploratory / post-submission,Inspiration4,C002,Postflight,17-marker panel (14 direct + 3 derived),True,17,60418,0,,5.889296541077383,2.4267872879750674
+Exploratory / post-submission,Inspiration4,C002,Preflight,17-marker panel (14 direct + 3 derived),True,17,60418,0,,7.515961038709738,2.741525312432796
+Exploratory / post-submission,Inspiration4,C003,Postflight,17-marker panel (14 direct + 3 derived),True,17,60418,0,,16.410875473853615,4.051033877154524
+Exploratory / post-submission,Inspiration4,C003,Preflight,17-marker panel (14 direct + 3 derived),True,17,60418,0,,76.12683367678883,8.725069264870557
+Exploratory / post-submission,Inspiration4,C004,Postflight,17-marker panel (14 direct + 3 derived),True,17,60418,0,,38.22415886292542,6.182568953349847
+Exploratory / post-submission,Inspiration4,C004,Preflight,17-marker panel (14 direct + 3 derived),True,17,60418,0,,11.041316106181263,3.3228475899717793
+Exploratory / post-submission,Bed Rest,C1G0001,In-BR,17-marker panel (14 direct + 3 derived),False,16,60419,0,,53.69770090602856,7.327871512658267
+Exploratory / post-submission,Bed Rest,C1G0001,Post-BR,17-marker panel (14 direct + 3 derived),False,16,60419,0,,21.74777589486896,4.663451071349303
+Exploratory / post-submission,Bed Rest,C1G0001,Pre-BR,17-marker panel (14 direct + 3 derived),False,16,60419,0,,17.73076739594849,4.210791777795299
+Exploratory / post-submission,Bed Rest,C1G0002,In-BR,17-marker panel (14 direct + 3 derived),False,16,60419,0,,72.80103655148818,8.532352345718511
+Exploratory / post-submission,Bed Rest,C1G0002,Post-BR,17-marker panel (14 direct + 3 derived),False,16,60419,0,,7.310289682588123,2.703754737876223
+Exploratory / post-submission,Bed Rest,C1G0002,Pre-BR,17-marker panel (14 direct + 3 derived),False,16,60419,0,,110.79550379999777,10.525944318682185
+Exploratory / post-submission,Bed Rest,C1G0003,In-BR,17-marker panel (14 direct + 3 derived),False,16,60419,0,,62.37954586791582,7.8980722880913055
+Exploratory / post-submission,Bed Rest,C1G0003,Post-BR,17-marker panel (14 direct + 3 derived),False,16,60419,0,,15.099895900440078,3.885858450901175
+Exploratory / post-submission,Bed Rest,C1G0003,Pre-BR,17-marker panel (14 direct + 3 derived),False,16,60419,0,,18.100644991068968,4.25448527921639
+Exploratory / post-submission,Inspiration4,C001,Postflight,17-marker panel (14 direct + 3 derived),False,16,60419,0,,101.3164034774149,10.065604973245021
+Exploratory / post-submission,Inspiration4,C001,Preflight,17-marker panel (14 direct + 3 derived),False,16,60419,0,,43.222147377523214,6.574355282270894
+Exploratory / post-submission,Inspiration4,C002,Postflight,17-marker panel (14 direct + 3 derived),False,16,60419,0,,4.70897644190943,2.1700176132717055
+Exploratory / post-submission,Inspiration4,C002,Preflight,17-marker panel (14 direct + 3 derived),False,16,60419,0,,7.127553546729496,2.669747843285859
+Exploratory / post-submission,Inspiration4,C003,Postflight,17-marker panel (14 direct + 3 derived),False,16,60419,0,,14.65357989173814,3.8279994633931365
+Exploratory / post-submission,Inspiration4,C003,Preflight,17-marker panel (14 direct + 3 derived),False,16,60419,0,,71.85939142954581,8.47699188566002
+Exploratory / post-submission,Inspiration4,C004,Postflight,17-marker panel (14 direct + 3 derived),False,16,60419,0,,36.09573273299793,6.007972431111675
+Exploratory / post-submission,Inspiration4,C004,Preflight,17-marker panel (14 direct + 3 derived),False,16,60419,0,,9.957390318900455,3.155533285975677
+Exploratory / post-submission,Bed Rest,C1G0001,In-BR,14-marker direct-only panel,True,14,60427,0,,7.9643819896327726,2.8221236666086718
+Exploratory / post-submission,Bed Rest,C1G0001,Post-BR,14-marker direct-only panel,True,14,60427,0,,9.262179720445511,3.0433829401581245
+Exploratory / post-submission,Bed Rest,C1G0001,Pre-BR,14-marker direct-only panel,True,14,60427,0,,12.754931535045515,3.571404700540883
+Exploratory / post-submission,Bed Rest,C1G0002,In-BR,14-marker direct-only panel,True,14,60427,0,,7.629810045307139,2.762211079064585
+Exploratory / post-submission,Bed Rest,C1G0002,Post-BR,14-marker direct-only panel,True,14,60427,0,,5.733816187079101,2.3945388255526576
+Exploratory / post-submission,Bed Rest,C1G0002,Pre-BR,14-marker direct-only panel,True,14,60427,0,,25.84471410862995,5.083769675017737
+Exploratory / post-submission,Bed Rest,C1G0003,In-BR,14-marker direct-only panel,True,14,60427,0,,13.817510218760756,3.7171911732867273
+Exploratory / post-submission,Bed Rest,C1G0003,Post-BR,14-marker direct-only panel,True,14,60427,0,,10.11811764434395,3.1808988736431014
+Exploratory / post-submission,Bed Rest,C1G0003,Pre-BR,14-marker direct-only panel,True,14,60427,0,,29.099750172109996,5.394418427607373
+Exploratory / post-submission,Inspiration4,C001,Postflight,14-marker direct-only panel,True,14,60427,0,,10.802638672334094,3.2867367817234916
 Exploratory / post-submission,Inspiration4,C001,Preflight,14-marker direct-only panel,True,14,60427,0,,10.463649855358181,3.2347565372618354
-Exploratory / post-submission,Inspiration4,C002,Postflight,14-marker direct-only panel,True,14,60427,0,,5.665692140257846,2.380271442558148
-Exploratory / post-submission,Inspiration4,C002,Preflight,14-marker direct-only panel,True,14,60427,0,,6.951009386020068,2.6364766993129427
-Exploratory / post-submission,Inspiration4,C003,Postflight,14-marker direct-only panel,True,14,60427,0,,12.194179764338307,3.492016575610475
+Exploratory / post-submission,Inspiration4,C002,Postflight,14-marker direct-only panel,True,14,60427,0,,5.665692140257847,2.380271442558148
+Exploratory / post-submission,Inspiration4,C002,Preflight,14-marker direct-only panel,True,14,60427,0,,6.951009386020063,2.6364766993129414
+Exploratory / post-submission,Inspiration4,C003,Postflight,14-marker direct-only panel,True,14,60427,0,,12.194179764338308,3.492016575610475
 Exploratory / post-submission,Inspiration4,C003,Preflight,14-marker direct-only panel,True,14,60427,0,,19.14709241666295,4.375739070907102
-Exploratory / post-submission,Inspiration4,C004,Postflight,14-marker direct-only panel,True,14,60427,0,,10.892707276689203,3.3004101679471907
-Exploratory / post-submission,Inspiration4,C004,Preflight,14-marker direct-only panel,True,14,60427,0,,10.577040880707377,3.252236289187392
-Exploratory / post-submission,Bed Rest,C1G0001,In-BR,14-marker direct-only panel,False,13,60428,0,,7.9639714911076345,2.82205093701507
-Exploratory / post-submission,Bed Rest,C1G0001,Post-BR,14-marker direct-only panel,False,13,60428,0,,7.052647370351284,2.655682091356434
-Exploratory / post-submission,Bed Rest,C1G0001,Pre-BR,14-marker direct-only panel,False,13,60428,0,,5.526649981330445,2.350882808931667
-Exploratory / post-submission,Bed Rest,C1G0002,In-BR,14-marker direct-only panel,False,13,60428,0,,3.166882734188273,1.7795737507021936
-Exploratory / post-submission,Bed Rest,C1G0002,Post-BR,14-marker direct-only panel,False,13,60428,0,,5.00111326646213,2.2363168975934804
-Exploratory / post-submission,Bed Rest,C1G0002,Pre-BR,14-marker direct-only panel,False,13,60428,0,,9.65152094355246,3.106689708283153
-Exploratory / post-submission,Bed Rest,C1G0003,In-BR,14-marker direct-only panel,False,13,60428,0,,8.35327703798267,2.890203632615299
+Exploratory / post-submission,Inspiration4,C004,Postflight,14-marker direct-only panel,True,14,60427,0,,10.8927072766892,3.30041016794719
+Exploratory / post-submission,Inspiration4,C004,Preflight,14-marker direct-only panel,True,14,60427,0,,10.577040880707372,3.2522362891873913
+Exploratory / post-submission,Bed Rest,C1G0001,In-BR,14-marker direct-only panel,False,13,60428,0,,7.963971491107629,2.822050937015069
+Exploratory / post-submission,Bed Rest,C1G0001,Post-BR,14-marker direct-only panel,False,13,60428,0,,7.052647370351281,2.6556820913564336
+Exploratory / post-submission,Bed Rest,C1G0001,Pre-BR,14-marker direct-only panel,False,13,60428,0,,5.526649981330441,2.350882808931666
+Exploratory / post-submission,Bed Rest,C1G0002,In-BR,14-marker direct-only panel,False,13,60428,0,,3.166882734188272,1.7795737507021934
+Exploratory / post-submission,Bed Rest,C1G0002,Post-BR,14-marker direct-only panel,False,13,60428,0,,5.001113266462124,2.236316897593479
+Exploratory / post-submission,Bed Rest,C1G0002,Pre-BR,14-marker direct-only panel,False,13,60428,0,,9.651520943552455,3.106689708283152
+Exploratory / post-submission,Bed Rest,C1G0003,In-BR,14-marker direct-only panel,False,13,60428,0,,8.353277037982668,2.8902036326152984
 Exploratory / post-submission,Bed Rest,C1G0003,Post-BR,14-marker direct-only panel,False,13,60428,0,,9.217519823527631,3.0360368613585096
-Exploratory / post-submission,Bed Rest,C1G0003,Pre-BR,14-marker direct-only panel,False,13,60428,0,,3.388709410536798,1.8408447545995827
-Exploratory / post-submission,Inspiration4,C001,Postflight,14-marker direct-only panel,False,13,60428,0,,10.802321176557589,3.2866884818244624
-Exploratory / post-submission,Inspiration4,C001,Preflight,14-marker direct-only panel,False,13,60428,0,,10.059614241813469,3.171689493284844
-Exploratory / post-submission,Inspiration4,C002,Postflight,14-marker direct-only panel,False,13,60428,0,,4.4615685676353225,2.1122425446987196
-Exploratory / post-submission,Inspiration4,C002,Preflight,14-marker direct-only panel,False,13,60428,0,,6.540613937794885,2.557462402029575
-Exploratory / post-submission,Inspiration4,C003,Postflight,14-marker direct-only panel,False,13,60428,0,,10.430184253033064,3.2295795783713186
-Exploratory / post-submission,Inspiration4,C003,Preflight,14-marker direct-only panel,False,13,60428,0,,14.943673572014223,3.865704796284142
+Exploratory / post-submission,Bed Rest,C1G0003,Pre-BR,14-marker direct-only panel,False,13,60428,0,,3.388709410536796,1.8408447545995823
+Exploratory / post-submission,Inspiration4,C001,Postflight,14-marker direct-only panel,False,13,60428,0,,10.80232117655758,3.286688481824461
+Exploratory / post-submission,Inspiration4,C001,Preflight,14-marker direct-only panel,False,13,60428,0,,10.059614241813463,3.171689493284843
+Exploratory / post-submission,Inspiration4,C002,Postflight,14-marker direct-only panel,False,13,60428,0,,4.46156856763532,2.112242544698719
+Exploratory / post-submission,Inspiration4,C002,Preflight,14-marker direct-only panel,False,13,60428,0,,6.540613937794878,2.5574624020295738
+Exploratory / post-submission,Inspiration4,C003,Postflight,14-marker direct-only panel,False,13,60428,0,,10.430184253033055,3.2295795783713173
+Exploratory / post-submission,Inspiration4,C003,Preflight,14-marker direct-only panel,False,13,60428,0,,14.943673572014212,3.865704796284141
 Exploratory / post-submission,Inspiration4,C004,Postflight,14-marker direct-only panel,False,13,60428,0,,8.765871786890882,2.96072149769121
-Exploratory / post-submission,Inspiration4,C004,Preflight,14-marker direct-only panel,False,13,60428,0,,9.460403343055194,3.0757768682164177
+Exploratory / post-submission,Inspiration4,C004,Preflight,14-marker direct-only panel,False,13,60428,0,,9.46040334305519,3.0757768682164173
