@@ -6,8 +6,8 @@ Before the January MnM meeting, what observed coverage, draw counts, BUN/creatin
 
 - Workstream: MnM missingness report; exploratory / post-submission.
 - Base: `upstream/main` at `fb54a6b` (local `main` fast-forwarded from upstream before the analysis branch was created).
-- Proposed commit: not created; the author requested review of outputs before commit or push.
-- Related pull request: none yet.
+- Initial commit: `3e26ed8`.
+- Draft pull request: [#10 — Missingness & Coverage Report](https://github.com/Org-Space-Medicine-Engineering-Design/project-lunar/pull/10).
 - The report distinguishes the 14 directly measured markers from derived Globulin, A/G ratio, and BUN/Cr. It does not impute missing measurements.
 
 ## Inputs and software
@@ -22,15 +22,23 @@ The NHANES XPT files in `data/raw/NHANES/biopro_xpt/` are Git LFS pointer files 
 
 The code uses the repository's existing NHANES primary/second-exam fallback mapping for completeness and the NHANES loader's `groupby("SEQN").first()` ordering for the ratio audit. Bed Rest calcium counts preserve the raw source rows, exclude ICP `mmol/L` alternate-unit rows from total-calcium coverage, and keep ionized calcium separate. Duplicate source measurements on the same participant/date count as one dated observation in Table 2; the baseline row count remains visible. Derived values are calculated in memory only from paired, same-participant, same-date observations.
 
+### NHANES scope and follow-up
+
+This report intentionally audits the combined NHANES CSV and loader mapping currently committed on `main`. That keeps PR #10 independent of other in-flight changes on `upstream/main` and reproduces the pre-read v2 finding unchanged, including 462 `BUN/Cr` rows differing by more than 1% in cycle 2001–2002.
+
+The 6.808% coverage reported for 2001–2002 ALP (`LBXSAPSI`), total bilirubin (`LBXSTB`), creatinine (`LBXSCR`), and `BUN/Cr` reflects legacy loader column mappings (`LBXS*` rather than `LBDSAPSI`, `LBDSTB`, and `LBDSCR`, respectively). These mappings were corrected in PR #2 and PR #11; the low coverage is not evidence that the laboratory measurements themselves are missing. The combined CSV currently on `main` also retains 2017–2018 (`BIOPRO_J`) and does not yet include 2007–2008 or 2021–2023.
+
+After PR #11 is merged, NHANES coverage will be rerun against its corrected data as a follow-up; this PR preserves the existing `main`-based audit and its reproducible 462-row discrepancy result.
+
 The figure design uses the Matplotlib object-oriented API, an Okabe-Ito qualitative palette and a sequential viridis heatmap, zero-based percentage/count axes where appropriate, despined axes, labeled units/counts, and an explicit `Exploratory / post-submission` note. Figure guidance was informed by:
 
 Kassis, T., Agarwal, V., He, Y., Patel, D., & Brueckner, A. M. (2026). *Scientific Agent Skills: A Library of Procedural Knowledge for Research Agents*. arXiv:2609.00065, v2. https://doi.org/10.48550/arXiv.2609.00065
 
-Runtime used for this validation: Python 3.13.14, pandas 3.1.2, and Matplotlib 3.11.2. This differs from the repository's pinned Python 3.12 / pandas 2.2.3 / Matplotlib 3.9.2 environment; no dependency manifest was changed.
+Runtime used for this validation: Python 3.12.10, pandas 2.2.3, NumPy 1.26.4, Matplotlib 3.9.2, and openpyxl 3.1.5, matching the pinned versions in `requirements.txt`. No dependency manifest was changed.
 
 ## Commands and settings
 
-Run from the repository root with its virtual environment first on `PATH`:
+Run from the repository root:
 
 ```powershell
 python -B scripts/cross_dataset/build_missingness_coverage_report.py
