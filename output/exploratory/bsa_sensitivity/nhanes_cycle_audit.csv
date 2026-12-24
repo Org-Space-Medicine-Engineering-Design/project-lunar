@@ -1,0 +1,12 @@
+Analysis_Label,NHANES_Cycle,Source_File,Exam_Type,Rows,Unique_SEQN,Rows_After_Main_Exam_Only,Seed,N_Iterations
+Exploratory / post-submission,1999-2000,LAB18.xpt,main,6758,6758,6758,42,1000
+Exploratory / post-submission,2001-2002,L40_B.xpt,main,7445,7445,7445,42,1000
+Exploratory / post-submission,2001-2002,L40_2_B.xpt,second_exam,546,546,0,42,1000
+Exploratory / post-submission,2003-2004,L40_C.xpt,main,6990,6990,6990,42,1000
+Exploratory / post-submission,2005-2006,BIOPRO_D.xpt,main,6980,6980,6980,42,1000
+Exploratory / post-submission,2009-2010,BIOPRO_F.xpt,main,7369,7369,7369,42,1000
+Exploratory / post-submission,2011-2012,BIOPRO_G.xpt,main,6549,6549,6549,42,1000
+Exploratory / post-submission,2013-2014,BIOPRO_H.xpt,main,6979,6979,6979,42,1000
+Exploratory / post-submission,2015-2016,BIOPRO_I.xpt,main,6744,6744,6744,42,1000
+Exploratory / post-submission,2017-2018,BIOPRO_J.xpt,main,6401,6401,6401,42,1000
+Exploratory / post-submission,2017-March 2020,P_BIOPRO.xpt,main_pre_pandemic,10409,10409,10409,42,1000

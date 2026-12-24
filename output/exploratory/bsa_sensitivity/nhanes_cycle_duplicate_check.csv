@@ -1,0 +1,2 @@
+Analysis_Label,Cycle_A,Source_A,Cycle_B,Source_B,Compared_Fields,Rows_A,Complete_14_Rows_A,Rows_B,Complete_14_Rows_B,Exact_Matching_Complete_14_Vectors_In_B,Overlapping_SEQN_Identifiers,Interpretation,Seed,N_Iterations
+Exploratory / post-submission,2017-2018,BIOPRO_J.xpt,2017-March 2020,P_BIOPRO.xpt,14 directly measured chemistry values; exact numeric vector,6401,5881,10409,9434,5881,0,"Exact complete chemistry vectors recur with reissued SEQN identifiers; drop BIOPRO_J.xpt for the primary reference, retaining P_BIOPRO.xpt.",42,1000

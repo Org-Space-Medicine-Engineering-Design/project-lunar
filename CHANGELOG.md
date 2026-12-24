@@ -4,7 +4,9 @@ All notable changes to the active LUNAR workflow are documented here. The Data C
 
 ## Unreleased
 
-Changes after the frozen baseline will be added here under an appropriate heading.
+### Analysis
+
+- Add an exploratory BSA reference-sensitivity script and outputs for NHANES cycle duplication, 14- versus 17-variable covariance conditioning, classical/MCD distances, bootstrap intervals, and the within-person repeat-pair layer. Results are documented in `docs/validation/bsa-reference-sensitivity.md`; baseline workbook outputs remain unchanged.
 
 ## hrp-data-challenge-v1.0.0 — Data Challenge submission baseline
 

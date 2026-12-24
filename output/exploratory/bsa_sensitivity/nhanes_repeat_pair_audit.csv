@@ -1,0 +1,15 @@
+Analysis_Label,Variable,First_Exam_Field,Second_Exam_Field,N_Matched_SEQN,N_First_Exam_Nonmissing,N_Second_Exam_Nonmissing,N_Paired_Nonmissing,N_Complete_14_Pairs,N_Second_Exam_Rows,Second_Exam_Columns,Second_Exam_Field_Present,Second_Exam_Nonmissing_2001_2002,Seed,N_Iterations
+Exploratory / post-submission,ALBUMIN,LBXSAL,LB2SAL,546,537,544,536,536,546,LB2*,True,544,42,1000
+Exploratory / post-submission,ALKALINE PHOSPHATASE,LBDSAPSI,LB2SAPSI,546,537,544,536,536,546,LB2*,True,544,42,1000
+Exploratory / post-submission,ALT,LBXSATSI,LB2SATSI,546,537,544,536,536,546,LB2*,True,544,42,1000
+Exploratory / post-submission,AST,LBXSASSI,LB2SASSI,546,537,544,536,536,546,LB2*,True,544,42,1000
+Exploratory / post-submission,BILIRUBIN; TOTAL,LBDSTB,LB2STB,546,537,544,536,536,546,LB2*,True,544,42,1000
+Exploratory / post-submission,CALCIUM,LBXSCA,LB2SCA,546,537,544,536,536,546,LB2*,True,544,42,1000
+Exploratory / post-submission,CARBON DIOXIDE,LBXSC3SI,LB2SC3SI,546,537,544,536,536,546,LB2*,True,544,42,1000
+Exploratory / post-submission,CHLORIDE,LBXSCLSI,LB2SCLSI,546,537,544,536,536,546,LB2*,True,544,42,1000
+Exploratory / post-submission,CREATININE,LBDSCR,LB2SCR,546,537,544,536,536,546,LB2*,True,544,42,1000
+Exploratory / post-submission,GLUCOSE,LBXSGL,LB2SGL,546,537,544,536,536,546,LB2*,True,544,42,1000
+Exploratory / post-submission,POTASSIUM,LBXSKSI,LB2SKSI,546,537,544,536,536,546,LB2*,True,544,42,1000
+Exploratory / post-submission,PROTEIN; TOTAL,LBXSTP,LB2STP,546,537,544,536,536,546,LB2*,True,544,42,1000
+Exploratory / post-submission,SODIUM,LBXSNASI,LB2SNASI,546,537,544,536,536,546,LB2*,True,544,42,1000
+Exploratory / post-submission,BUN,LBXSBU,LB2SBU,546,537,544,536,536,546,LB2*,True,544,42,1000

@@ -1,0 +1,5 @@
+Analysis_Label,Panel,Estimator,Support_Fraction_Requested,Warnings_Total,Warning_Types_And_Counts,Seed,N_Iterations
+Exploratory / post-submission,14 measured,MinCovDet default support_fraction,,0,,42,1000
+Exploratory / post-submission,14 measured,MinCovDet support_fraction=0.9,0.9,0,,42,1000
+Exploratory / post-submission,17 comparator,MinCovDet default support_fraction,,258,RuntimeWarning: FastMCD determinant increased (257); UserWarning: covariance is not full rank (1),42,1000
+Exploratory / post-submission,17 comparator,MinCovDet support_fraction=0.9,0.9,323,RuntimeWarning: FastMCD determinant increased (322); UserWarning: covariance is not full rank (1),42,1000

@@ -1,0 +1,4 @@
+Analysis_Label,Join_Status,N_Rows,Seed,N_Iterations
+Exploratory / post-submission,both,12,42,1000
+Exploratory / post-submission,left_only,0,42,1000
+Exploratory / post-submission,right_only,0,42,1000

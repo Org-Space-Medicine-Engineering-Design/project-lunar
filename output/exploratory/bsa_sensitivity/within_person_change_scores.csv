@@ -1,0 +1,11 @@
+Analysis_Label,Dataset,Subject_ID,Comparison,N_Reference_Pairs,Within_Person_Change_Distance,Empirical_Null_Percentile,Null_P95,Change_Centered,Seed,N_Iterations
+Exploratory / post-submission,Bed Rest,C1G0001,In-BR vs Pre-BR,536,4.8778467617242525,93.28358208955224,5.3451114779725035,False,42,1000
+Exploratory / post-submission,Bed Rest,C1G0001,Post-BR vs Pre-BR,536,4.536008113321449,91.4179104477612,5.3451114779725035,False,42,1000
+Exploratory / post-submission,Bed Rest,C1G0002,In-BR vs Pre-BR,536,2.7557039112898742,35.634328358208954,5.3451114779725035,False,42,1000
+Exploratory / post-submission,Bed Rest,C1G0002,Post-BR vs Pre-BR,536,5.097470950534962,94.40298507462687,5.3451114779725035,False,42,1000
+Exploratory / post-submission,Bed Rest,C1G0003,In-BR vs Pre-BR,536,4.11524592998687,86.56716417910447,5.3451114779725035,False,42,1000
+Exploratory / post-submission,Bed Rest,C1G0003,Post-BR vs Pre-BR,536,5.446014138194713,95.1492537313433,5.3451114779725035,False,42,1000
+Exploratory / post-submission,Inspiration4,C001,Postflight vs Preflight,536,1.6432120646810076,1.6791044776119404,5.3451114779725035,False,42,1000
+Exploratory / post-submission,Inspiration4,C002,Postflight vs Preflight,536,2.2756930682917997,15.111940298507461,5.3451114779725035,False,42,1000
+Exploratory / post-submission,Inspiration4,C003,Postflight vs Preflight,536,2.3597999755842474,18.84328358208955,5.3451114779725035,False,42,1000
+Exploratory / post-submission,Inspiration4,C004,Postflight vs Preflight,536,2.148573263134049,11.194029850746269,5.3451114779725035,False,42,1000

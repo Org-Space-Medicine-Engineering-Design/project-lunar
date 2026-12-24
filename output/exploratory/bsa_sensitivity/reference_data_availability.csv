@@ -1,0 +1,7 @@
+Source,Exists,Bytes,Git_LFS_Pointer_Not_Data,RIDAGEYR_Available,RIDEXPRG_Available,Interpretation,Repeat_Pair_N,Analysis_Label,Seed,N_Iterations
+output/Workbooks/nhanes_biopro_all_cycles_combined.csv,True,19611194,False,False,False,Inspectable file; demographic columns are not encoded in this source.,536,Exploratory / post-submission,42,1000
+output/Workbooks/LUNAR_NHANES_OVERLAP_Data_Wide_v2.csv,True,7533251,False,False,False,Inspectable file; demographic columns are not encoded in this source.,536,Exploratory / post-submission,42,1000
+data/raw/NHANES/first_pull_xpt/DEMO_B.xpt (2001-2002),False,0,False,False,False,File absent.,536,Exploratory / post-submission,42,1000
+data/raw/NHANES/first_pull_xpt/P_DEMO.xpt (2017-March 2020),True,135,True,False,False,Git LFS pointer only; source contents are not locally available.,536,Exploratory / post-submission,42,1000
+data/raw/NHANES/biopro_xpt/L40_B.xpt (2001-2002),True,135,True,False,False,Git LFS pointer only; source contents are not locally available.,536,Exploratory / post-submission,42,1000
+data/raw/NHANES/biopro_xpt/L40_2_B.xpt (2001-2002),True,134,True,False,False,Git LFS pointer only; source contents are not locally available.,536,Exploratory / post-submission,42,1000
