@@ -1,0 +1,287 @@
+kidney_1999_2000,reference_id,reference,Profile_Route,Dataset,Subject_ID,Analysis_Phase,D,empirical_percentile,above_P95
+before KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,In-BR,3.226387972958428,38.81025106161067,False
+before KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,Post-BR,3.138090551075341,34.19503836698205,False
+before KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,Pre-BR,3.7086408614109194,62.56798033226551,False
+before KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,In-BR,3.1672870481917976,35.88244058705207,False
+before KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,Post-BR,2.8572471546542806,20.669745958429562,False
+before KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,Pre-BR,5.7169913301733395,96.85986739179022,True
+before KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,In-BR,4.056782389070816,75.7580272666319,False
+before KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,Post-BR,3.2031069345019327,37.692766147657004,False
+before KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,Pre-BR,5.606738182387393,96.51717201817776,True
+before KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,In-BR,4.133965301406335,78.279818222454,False
+before KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,Post-BR,3.368047109467948,45.846681069805555,False
+before KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,Pre-BR,4.709087210583533,90.07673396409149,False
+before KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,In-BR,3.938081662682435,71.84683006779409,False
+before KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,Post-BR,3.4046565626654033,47.70543097668182,False
+before KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,Pre-BR,5.948139349902772,97.40371004991432,True
+before KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,In-BR,4.036342201359393,75.16576026223646,False
+before KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,Post-BR,3.1851443947075477,36.78387841764136,False
+before KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,Pre-BR,6.1760157167292045,97.86932876406169,True
+before KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C001,Postflight,3.522900114929041,53.706324964612975,False
+before KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C001,Preflight,3.5356180064609015,54.29859196900842,False
+before KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C002,Postflight,2.698794812230933,14.449079937420844,False
+before KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C002,Preflight,3.0687338258210652,30.7122103851598,False
+before KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C003,Postflight,3.7939884553877183,66.20353125232809,False
+before KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C003,Preflight,4.959909766937511,92.90024584668107,False
+before KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C004,Postflight,3.6031376521126903,57.6696714594353,False
+before KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C004,Preflight,3.499299858373341,52.60001489979885,False
+before KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,In-BR,3.2139615475591317,38.64498878730378,False
+before KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,Post-BR,3.1319389909789725,34.41003967569432,False
+before KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,Pre-BR,3.6657474358433606,60.81162670346731,False
+before KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,In-BR,3.1128581086618285,33.37502156287735,False
+before KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,Post-BR,2.8214192418094965,19.53165430395032,False
+before KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,Pre-BR,5.671646194118398,96.63619113334484,True
+before KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,In-BR,4.060266186891121,76.08676901845783,False
+before KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,Post-BR,3.245039308214784,40.02932551319648,False
+before KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,Pre-BR,5.5979074732867575,96.37312402967052,True
+before KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,In-BR,4.140558017541842,78.59668794203898,False
+before KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,Post-BR,3.3648185351892224,46.02380541659479,False
+before KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,Pre-BR,4.680859440140418,89.63688114542005,False
+before KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,In-BR,3.891629073361728,70.42867000172502,False
+before KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,Post-BR,3.382628498561467,46.98550974642056,False
+before KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,Pre-BR,5.88428574362396,97.16663791616354,True
+before KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,In-BR,4.014690873338717,74.573055028463,False
+before KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,Post-BR,3.2128578126547116,38.597550457132996,False
+before KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,Pre-BR,6.143684013188223,97.71864757633259,True
+before KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C001,Postflight,3.5465664628943623,55.14490253579438,False
+before KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C001,Preflight,3.5728270479303443,56.464550629636015,False
+before KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C002,Postflight,2.7062292700626482,15.0853889943074,False
+before KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C002,Preflight,3.1079139490678287,33.10332930826289,False
+before KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C003,Postflight,3.7879689752006356,66.26703467310678,False
+before KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C003,Preflight,4.959482251761452,92.86700017250301,False
+before KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C004,Postflight,3.5704989464849732,56.317923063653616,False
+before KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C004,Preflight,3.484753763887184,52.117474555804726,False
+before KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,In-BR,3.227813831284733,38.4180790960452,False
+before KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,Post-BR,3.155096768799198,34.644067796610166,False
+before KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,Pre-BR,3.838657208910438,67.87570621468926,False
+before KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,In-BR,3.332666183340417,43.57627118644068,False
+before KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,Post-BR,2.9929754498173238,26.152542372881356,False
+before KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,Pre-BR,5.794513990525051,97.17514124293785,True
+before KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,In-BR,4.099694293452094,77.14124293785311,False
+before KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,Post-BR,3.167490805775358,35.32768361581921,False
+before KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,Pre-BR,5.727537112106346,97.03954802259886,True
+before KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,In-BR,4.147223362030281,78.55932203389831,False
+before KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,Post-BR,3.3919225172260474,46.43502824858757,False
+before KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,Pre-BR,4.876555468732542,92.33333333333333,False
+before KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,In-BR,4.097908272534985,77.0677966101695,False
+before KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,Post-BR,3.58410934285144,56.12429378531073,False
+before KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,Pre-BR,6.131686505662505,97.87005649717514,True
+before KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,In-BR,4.121790273116533,77.80225988700565,False
+before KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,Post-BR,3.1712516513220796,35.51977401129943,False
+before KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,Pre-BR,6.309151298111036,98.2316384180791,True
+before KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C001,Postflight,3.5677376266088583,55.25423728813559,False
+before KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C001,Preflight,3.5523758595957053,54.53107344632768,False
+before KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C002,Postflight,2.7901706751597124,17.26553672316384,False
+before KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C002,Preflight,3.186806750295453,36.282485875706215,False
+before KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C003,Postflight,3.8103128859054762,66.6045197740113,False
+before KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C003,Preflight,4.955816495497953,93.16949152542372,False
+before KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C004,Postflight,3.7222037954116627,62.68926553672316,False
+before KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C004,Preflight,3.570566643030489,55.389830508474574,False
+after KIQ020,R2,"R2 adults 18-64, non-pregnant","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,In-BR,3.0919762237823636,35.29255023870323,False
+after KIQ020,R2,"R2 adults 18-64, non-pregnant","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,Post-BR,3.0243855034796447,31.95736649272788,False
+after KIQ020,R2,"R2 adults 18-64, non-pregnant","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,Pre-BR,3.7192472244514403,64.91395581214611,False
+after KIQ020,R2,"R2 adults 18-64, non-pregnant","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,In-BR,2.811361059928683,21.934051293438436,False
+after KIQ020,R2,"R2 adults 18-64, non-pregnant","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,Post-BR,2.458600832790829,9.226157433107582,False
+after KIQ020,R2,"R2 adults 18-64, non-pregnant","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,Pre-BR,5.2933483403001365,94.04019096258466,False
+after KIQ020,R2,"R2 adults 18-64, non-pregnant","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,In-BR,3.9144101969408607,71.96180748306872,False
+after KIQ020,R2,"R2 adults 18-64, non-pregnant","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,Post-BR,3.038294899054368,32.68124791828578,False
+after KIQ020,R2,"R2 adults 18-64, non-pregnant","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,Pre-BR,5.515151105457164,95.09714666370601,True
+after KIQ020,R2,"R2 adults 18-64, non-pregnant","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,In-BR,3.9254586523522774,72.33707116687022,False
+after KIQ020,R2,"R2 adults 18-64, non-pregnant","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,Post-BR,3.2251500808553644,41.82524703008771,False
+after KIQ020,R2,"R2 adults 18-64, non-pregnant","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,Pre-BR,4.651151245086277,88.36238481181303,False
+after KIQ020,R2,"R2 adults 18-64, non-pregnant","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,In-BR,3.6301564263798043,61.2257133340735,False
+after KIQ020,R2,"R2 adults 18-64, non-pregnant","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,Post-BR,3.0708536661088246,34.32885533473965,False
+after KIQ020,R2,"R2 adults 18-64, non-pregnant","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,Pre-BR,5.561109204280831,95.27700677251028,True
+after KIQ020,R2,"R2 adults 18-64, non-pregnant","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,In-BR,3.942658394672149,72.85000555123793,False
+after KIQ020,R2,"R2 adults 18-64, non-pregnant","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,Post-BR,3.0431597860588107,32.92994337737316,False
+after KIQ020,R2,"R2 adults 18-64, non-pregnant","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,Pre-BR,6.0725723018811655,96.97346508271345,True
+after KIQ020,R2,"R2 adults 18-64, non-pregnant",Inspiration4 CMP phase means (PR #9),Inspiration4,C001,Postflight,3.3600365766064058,48.75097146663706,False
+after KIQ020,R2,"R2 adults 18-64, non-pregnant",Inspiration4 CMP phase means (PR #9),Inspiration4,C001,Preflight,3.3074399922424753,46.055290329743535,False
+after KIQ020,R2,"R2 adults 18-64, non-pregnant",Inspiration4 CMP phase means (PR #9),Inspiration4,C002,Postflight,2.432114513381485,8.531142444765182,False
+after KIQ020,R2,"R2 adults 18-64, non-pregnant",Inspiration4 CMP phase means (PR #9),Inspiration4,C002,Preflight,2.766785585241253,20.0288664372155,False
+after KIQ020,R2,"R2 adults 18-64, non-pregnant",Inspiration4 CMP phase means (PR #9),Inspiration4,C003,Postflight,3.564562525023317,58.44787387587432,False
+after KIQ020,R2,"R2 adults 18-64, non-pregnant",Inspiration4 CMP phase means (PR #9),Inspiration4,C003,Preflight,4.649427146411289,88.33795936493838,False
+after KIQ020,R2,"R2 adults 18-64, non-pregnant",Inspiration4 CMP phase means (PR #9),Inspiration4,C004,Postflight,3.3621053008235626,48.84867325413567,False
+after KIQ020,R2,"R2 adults 18-64, non-pregnant",Inspiration4 CMP phase means (PR #9),Inspiration4,C004,Preflight,3.2832879040029126,44.77628511157988,False
+after KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,In-BR,3.203375450349944,37.49827419577523,False
+after KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,Post-BR,3.139525940801916,34.29518155460445,False
+after KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,Pre-BR,3.6924476795527235,61.7216622946293,False
+after KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,In-BR,3.158821973495814,35.285793179621706,False
+after KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,Post-BR,2.849612234456527,20.409360762115146,False
+after KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,Pre-BR,5.646106837580457,96.66919784619633,True
+after KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,In-BR,4.0394043192836255,75.13461272953197,False
+after KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,Post-BR,3.197544873454472,37.246306778958996,False
+after KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,Pre-BR,5.5584933898878965,96.33094021814165,True
+after KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,In-BR,4.079200826928913,76.380643379815,False
+after KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,Post-BR,3.360034409371232,45.195361038243824,False
+after KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,Pre-BR,4.644485921463261,89.01698191357173,False
+after KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,In-BR,3.9175867857923854,70.86842468590363,False
+after KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,Post-BR,3.398912423752824,47.32845506005799,False
+after KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,Pre-BR,5.90178806483435,97.32155184315891,True
+after KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,In-BR,4.01790419173461,74.42012978047771,False
+after KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,Post-BR,3.1845637136162193,36.6388236918404,False
+after KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,Pre-BR,6.115891400326727,97.790970592296,True
+after KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C001,Postflight,3.509358879254564,52.975286483501314,False
+after KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C001,Preflight,3.5113110773711056,53.09264117078558,False
+after KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C002,Postflight,2.6937256277807236,14.479497445809747,False
+after KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C002,Preflight,3.0244325058270656,28.517189010078695,False
+after KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C003,Postflight,3.784510659624948,65.5978185834599,False
+after KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C003,Preflight,4.95432075984054,92.90694463620046,False
+after KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C004,Postflight,3.577534667570961,56.43034654148833,False
+after KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C004,Preflight,3.483112763982293,51.56703023609002,False
+after KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,In-BR,3.190229838071917,37.19602284071397,False
+after KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,Post-BR,3.134523696460571,34.48069320768278,False
+after KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,Pre-BR,3.6520920794311627,60.12458571257437,False
+after KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,In-BR,3.107543607934438,33.06313141396797,False
+after KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,Post-BR,2.815478953117943,19.37467555804017,False
+after KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,Pre-BR,5.601266824960578,96.40618136804696,True
+after KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,In-BR,4.047292339557555,75.55404703909277,False
+after KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,Post-BR,3.238495802841355,39.57592940142954,False
+after KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,Pre-BR,5.55714002403962,96.23048356826258,True
+after KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,In-BR,4.084536976301768,76.77195224214351,False
+after KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,Post-BR,3.3587145950150643,45.589585912230966,False
+after KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,Pre-BR,4.6179298859156885,88.58363614582917,False
+after KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,In-BR,3.8740750838323352,69.53240426466478,False
+after KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,Post-BR,3.378146202153374,46.627800183684066,False
+after KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,Pre-BR,5.842961050381609,97.08501377630476,True
+after KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,In-BR,3.9997531162777626,73.9128698638342,False
+after KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,Post-BR,3.211760999901657,38.270175298486606,False
+after KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,Pre-BR,6.088945058077708,97.65603162560396,True
+after KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C001,Postflight,3.534211463126066,54.66597452381903,False
+after KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C001,Preflight,3.5472003746674883,55.27293055943777,False
+after KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C002,Postflight,2.6988981540879022,14.95427864073793,False
+after KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C002,Preflight,3.0611962127354144,30.715169907758654,False
+after KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C003,Postflight,3.775656276827954,65.57521063770315,False
+after KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C003,Preflight,4.950392045176279,92.82434213153377,False
+after KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C004,Postflight,3.543942415068138,55.1171984187198,False
+after KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C004,Preflight,3.4693437351977368,51.24386055983708,False
+after KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,In-BR,3.2084230547782453,37.37209424358503,False
+after KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,Post-BR,3.1611022329875773,35.00026237078239,False
+after KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,Pre-BR,3.8175715194291735,66.79960119641076,False
+after KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,In-BR,3.3258533962979455,43.23345752217033,False
+after KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,Post-BR,2.98769038050283,26.05866610694233,False
+after KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,Pre-BR,5.735862625367144,96.99323083381435,True
+after KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,In-BR,4.074411366400327,76.26593902503018,False
+after KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,Post-BR,3.154794880022715,34.632943275436844,False
+after KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,Pre-BR,5.678780605900054,96.85679802697172,True
+after KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,In-BR,4.095838371031154,76.8903814871176,False
+after KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,Post-BR,3.388657166254886,46.434381067324345,False
+after KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,Pre-BR,4.802538017656827,91.43621766280107,False
+after KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,In-BR,4.074215884861773,76.25544419373459,False
+after KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,Post-BR,3.5771004357139593,55.72230676391877,False
+after KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,Pre-BR,6.082483415266755,97.77509576533558,True
+after KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,In-BR,4.093720238077599,76.85364957758304,False
+after KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,Post-BR,3.1622812833265463,35.04748911161253,False
+after KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,Pre-BR,6.242257758270042,98.10568295114656,True
+after KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C001,Postflight,3.551029067832205,54.4157002676182,False
+after KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C001,Preflight,3.524239297294674,53.16681534344335,False
+after KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C002,Postflight,2.7902144900475316,17.44765702891326,False
+after KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C002,Preflight,3.1463906373477153,34.15018103583985,False
+after KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C003,Postflight,3.79768455364969,65.94427244582043,False
+after KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C003,Preflight,4.946486872182101,93.08390617620822,False
+after KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C004,Postflight,3.6975439242153123,61.636144198982,False
+after KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C004,Preflight,3.5547932779334235,54.59935981529097,False
+after KIQ020,D1,"D1 age 25+, non-pregnant, reports diabetes","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,In-BR,3.1529629652600972,37.707261292166955,False
+after KIQ020,D1,"D1 age 25+, non-pregnant, reports diabetes","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,Post-BR,3.164283453700476,38.307604345340195,False
+after KIQ020,D1,"D1 age 25+, non-pregnant, reports diabetes","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,Pre-BR,3.586162248035816,58.304745568896514,False
+after KIQ020,D1,"D1 age 25+, non-pregnant, reports diabetes","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,In-BR,2.5505098343782775,11.878216123499142,False
+after KIQ020,D1,"D1 age 25+, non-pregnant, reports diabetes","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,Post-BR,2.268929312505449,4.688393367638651,False
+after KIQ020,D1,"D1 age 25+, non-pregnant, reports diabetes","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,Pre-BR,4.899470890082554,90.45168667810177,False
+after KIQ020,D1,"D1 age 25+, non-pregnant, reports diabetes","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,In-BR,3.955565328716343,72.18410520297313,False
+after KIQ020,D1,"D1 age 25+, non-pregnant, reports diabetes","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,Post-BR,3.3704474825580304,48.45626072041166,False
+after KIQ020,D1,"D1 age 25+, non-pregnant, reports diabetes","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,Pre-BR,5.342749916678027,94.31103487707261,False
+after KIQ020,D1,"D1 age 25+, non-pregnant, reports diabetes","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,In-BR,3.913026190557563,70.72612921669526,False
+after KIQ020,D1,"D1 age 25+, non-pregnant, reports diabetes","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,Post-BR,3.2916388655126254,44.882790165809034,False
+after KIQ020,D1,"D1 age 25+, non-pregnant, reports diabetes","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,Pre-BR,4.349639065146742,82.46140651801029,False
+after KIQ020,D1,"D1 age 25+, non-pregnant, reports diabetes","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,In-BR,3.3282924613696494,46.64093767867353,False
+after KIQ020,D1,"D1 age 25+, non-pregnant, reports diabetes","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,Post-BR,2.793646184572132,20.754716981132077,False
+after KIQ020,D1,"D1 age 25+, non-pregnant, reports diabetes","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,Pre-BR,5.0195187372077745,91.78101772441396,False
+after KIQ020,D1,"D1 age 25+, non-pregnant, reports diabetes","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,In-BR,3.831998699685609,67.86735277301315,False
+after KIQ020,D1,"D1 age 25+, non-pregnant, reports diabetes","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,Post-BR,3.3178376205502866,46.16923956546598,False
+after KIQ020,D1,"D1 age 25+, non-pregnant, reports diabetes","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,Pre-BR,5.698213003677811,95.926243567753,True
+after KIQ020,D1,"D1 age 25+, non-pregnant, reports diabetes",Inspiration4 CMP phase means (PR #9),Inspiration4,C001,Postflight,3.372926381024776,48.55631789594054,False
+after KIQ020,D1,"D1 age 25+, non-pregnant, reports diabetes",Inspiration4 CMP phase means (PR #9),Inspiration4,C001,Preflight,3.2842871978295998,44.4253859348199,False
+after KIQ020,D1,"D1 age 25+, non-pregnant, reports diabetes",Inspiration4 CMP phase means (PR #9),Inspiration4,C002,Postflight,2.4148453688042433,7.833047455688965,False
+after KIQ020,D1,"D1 age 25+, non-pregnant, reports diabetes",Inspiration4 CMP phase means (PR #9),Inspiration4,C002,Preflight,2.7634040628610657,19.48256146369354,False
+after KIQ020,D1,"D1 age 25+, non-pregnant, reports diabetes",Inspiration4 CMP phase means (PR #9),Inspiration4,C003,Postflight,3.304890762915134,45.483133218982275,False
+after KIQ020,D1,"D1 age 25+, non-pregnant, reports diabetes",Inspiration4 CMP phase means (PR #9),Inspiration4,C003,Preflight,4.181977040579166,78.58776443682105,False
+after KIQ020,D1,"D1 age 25+, non-pregnant, reports diabetes",Inspiration4 CMP phase means (PR #9),Inspiration4,C004,Postflight,2.7300386623634054,18.11034877072613,False
+after KIQ020,D1,"D1 age 25+, non-pregnant, reports diabetes",Inspiration4 CMP phase means (PR #9),Inspiration4,C004,Preflight,2.7805483326535363,20.154373927958833,False
+after KIQ020,D2,"D2 age 25+, non-pregnant, reports kidney disease","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,In-BR,2.89578010305371,30.14991671293726,False
+after KIQ020,D2,"D2 age 25+, non-pregnant, reports kidney disease","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,Post-BR,2.9763158283721287,34.14769572459745,False
+after KIQ020,D2,"D2 age 25+, non-pregnant, reports kidney disease","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,Pre-BR,3.4631944875797513,55.63575791227096,False
+after KIQ020,D2,"D2 age 25+, non-pregnant, reports kidney disease","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,In-BR,2.5521100627296556,15.324819544697391,False
+after KIQ020,D2,"D2 age 25+, non-pregnant, reports kidney disease","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,Post-BR,2.3070361609568,7.440310938367573,False
+after KIQ020,D2,"D2 age 25+, non-pregnant, reports kidney disease","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,Pre-BR,4.791225564851718,87.28484175458078,False
+after KIQ020,D2,"D2 age 25+, non-pregnant, reports kidney disease","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,In-BR,3.7239071947644415,64.68628539700167,False
+after KIQ020,D2,"D2 age 25+, non-pregnant, reports kidney disease","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,Post-BR,3.1122791126438014,40.53303720155469,False
+after KIQ020,D2,"D2 age 25+, non-pregnant, reports kidney disease","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,Pre-BR,5.054331906787062,90.11660188784009,False
+after KIQ020,D2,"D2 age 25+, non-pregnant, reports kidney disease","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,In-BR,3.63550175596709,61.35480288728484,False
+after KIQ020,D2,"D2 age 25+, non-pregnant, reports kidney disease","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,Post-BR,3.1062041937327947,40.31093836757357,False
+after KIQ020,D2,"D2 age 25+, non-pregnant, reports kidney disease","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,Pre-BR,4.205877892729032,77.79011660188785,False
+after KIQ020,D2,"D2 age 25+, non-pregnant, reports kidney disease","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,In-BR,3.2659612376864544,47.91782343142698,False
+after KIQ020,D2,"D2 age 25+, non-pregnant, reports kidney disease","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,Post-BR,2.750510410675914,22.931704608550806,False
+after KIQ020,D2,"D2 age 25+, non-pregnant, reports kidney disease","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,Pre-BR,4.919554264154768,88.6729594669628,False
+after KIQ020,D2,"D2 age 25+, non-pregnant, reports kidney disease","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,In-BR,3.6772856718952096,63.24264297612437,False
+after KIQ020,D2,"D2 age 25+, non-pregnant, reports kidney disease","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,Post-BR,3.0697888741061385,38.589672404219876,False
+after KIQ020,D2,"D2 age 25+, non-pregnant, reports kidney disease","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,Pre-BR,5.386385694701462,93.00388672959467,False
+after KIQ020,D2,"D2 age 25+, non-pregnant, reports kidney disease",Inspiration4 CMP phase means (PR #9),Inspiration4,C001,Postflight,3.1034675656786295,40.14436424208773,False
+after KIQ020,D2,"D2 age 25+, non-pregnant, reports kidney disease",Inspiration4 CMP phase means (PR #9),Inspiration4,C001,Preflight,2.9626806565175356,33.53692393114936,False
+after KIQ020,D2,"D2 age 25+, non-pregnant, reports kidney disease",Inspiration4 CMP phase means (PR #9),Inspiration4,C002,Postflight,1.9622297328930478,2.2765130483064966,False
+after KIQ020,D2,"D2 age 25+, non-pregnant, reports kidney disease",Inspiration4 CMP phase means (PR #9),Inspiration4,C002,Preflight,2.5123780856642695,13.99222654081066,False
+after KIQ020,D2,"D2 age 25+, non-pregnant, reports kidney disease",Inspiration4 CMP phase means (PR #9),Inspiration4,C003,Postflight,2.9279325907585867,32.20433092726263,False
+after KIQ020,D2,"D2 age 25+, non-pregnant, reports kidney disease",Inspiration4 CMP phase means (PR #9),Inspiration4,C003,Preflight,3.7799723301360753,66.51860077734592,False
+after KIQ020,D2,"D2 age 25+, non-pregnant, reports kidney disease",Inspiration4 CMP phase means (PR #9),Inspiration4,C004,Postflight,2.50735053584604,13.77012770682954,False
+after KIQ020,D2,"D2 age 25+, non-pregnant, reports kidney disease",Inspiration4 CMP phase means (PR #9),Inspiration4,C004,Preflight,2.5598959736663005,15.491393670183232,False
+after KIQ020,D3,"D3 age 25+, non-pregnant, reports liver condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,In-BR,2.90041090207902,28.646981048920228,False
+after KIQ020,D3,"D3 age 25+, non-pregnant, reports liver condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,Post-BR,2.8128260789764843,24.680475980608197,False
+after KIQ020,D3,"D3 age 25+, non-pregnant, reports liver condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,Pre-BR,3.5641011030687384,57.47025121198766,False
+after KIQ020,D3,"D3 age 25+, non-pregnant, reports liver condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,In-BR,2.6386465055825856,17.276333186425738,False
+after KIQ020,D3,"D3 age 25+, non-pregnant, reports liver condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,Post-BR,2.113727396639405,3.1732040546496254,False
+after KIQ020,D3,"D3 age 25+, non-pregnant, reports liver condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,Pre-BR,4.963984464588889,90.30409872190393,False
+after KIQ020,D3,"D3 age 25+, non-pregnant, reports liver condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,In-BR,3.8377131129573634,68.66460996033494,False
+after KIQ020,D3,"D3 age 25+, non-pregnant, reports liver condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,Post-BR,2.9920840534008852,32.70163067430586,False
+after KIQ020,D3,"D3 age 25+, non-pregnant, reports liver condition","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,Pre-BR,5.336644329974866,93.34508594094315,False
+after KIQ020,D3,"D3 age 25+, non-pregnant, reports liver condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,In-BR,3.7034024887042523,63.46408109299251,False
+after KIQ020,D3,"D3 age 25+, non-pregnant, reports liver condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,Post-BR,2.997912342943316,33.09828118113707,False
+after KIQ020,D3,"D3 age 25+, non-pregnant, reports liver condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,Pre-BR,4.46069565209721,84.08990744821507,False
+after KIQ020,D3,"D3 age 25+, non-pregnant, reports liver condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,In-BR,3.4039793638607203,50.55090348171,False
+after KIQ020,D3,"D3 age 25+, non-pregnant, reports liver condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,Post-BR,2.6555254446566146,17.849272807404144,False
+after KIQ020,D3,"D3 age 25+, non-pregnant, reports liver condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,Pre-BR,5.271098443717971,92.90436315557514,False
+after KIQ020,D3,"D3 age 25+, non-pregnant, reports liver condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,In-BR,3.8609883463297185,69.67827236668136,False
+after KIQ020,D3,"D3 age 25+, non-pregnant, reports liver condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,Post-BR,3.0249940696747717,34.244160423093874,False
+after KIQ020,D3,"D3 age 25+, non-pregnant, reports liver condition","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,Pre-BR,5.789431922588727,95.41648303217276,True
+after KIQ020,D3,"D3 age 25+, non-pregnant, reports liver condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C001,Postflight,3.1232143359074196,38.210665491405905,False
+after KIQ020,D3,"D3 age 25+, non-pregnant, reports liver condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C001,Preflight,3.051653062908012,35.610401057734684,False
+after KIQ020,D3,"D3 age 25+, non-pregnant, reports liver condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C002,Postflight,2.3509352869310822,7.536359629792861,False
+after KIQ020,D3,"D3 age 25+, non-pregnant, reports liver condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C002,Preflight,2.748399476577485,21.595416483032174,False
+after KIQ020,D3,"D3 age 25+, non-pregnant, reports liver condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C003,Postflight,3.34438394648866,48.34728955486999,False
+after KIQ020,D3,"D3 age 25+, non-pregnant, reports liver condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C003,Preflight,4.341860847038875,81.40149845747025,False
+after KIQ020,D3,"D3 age 25+, non-pregnant, reports liver condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C004,Postflight,2.7779417180971513,23.314235345967386,False
+after KIQ020,D3,"D3 age 25+, non-pregnant, reports liver condition",Inspiration4 CMP phase means (PR #9),Inspiration4,C004,Preflight,2.8227361260925394,25.1211987659762,False
+after KIQ020,D4,"D4 age 25+, non-pregnant, reports heart failure","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,In-BR,3.0899329597110423,37.578288100208766,False
+after KIQ020,D4,"D4 age 25+, non-pregnant, reports heart failure","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,Post-BR,3.064584267448217,36.16910229645094,False
+after KIQ020,D4,"D4 age 25+, non-pregnant, reports heart failure","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0001,Pre-BR,3.484972997449854,55.79331941544885,False
+after KIQ020,D4,"D4 age 25+, non-pregnant, reports heart failure","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,In-BR,2.6476313372475535,17.32776617954071,False
+after KIQ020,D4,"D4 age 25+, non-pregnant, reports heart failure","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,Post-BR,2.113015817613,3.549060542797495,False
+after KIQ020,D4,"D4 age 25+, non-pregnant, reports heart failure","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0002,Pre-BR,5.022047996321282,91.2839248434238,False
+after KIQ020,D4,"D4 age 25+, non-pregnant, reports heart failure","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,In-BR,4.02068502753964,74.4258872651357,False
+after KIQ020,D4,"D4 age 25+, non-pregnant, reports heart failure","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,Post-BR,3.38729618032877,51.7223382045929,False
+after KIQ020,D4,"D4 age 25+, non-pregnant, reports heart failure","overlap workbook v3, all panels pooled, Ca total mg/dL (OMROS Nov 11)",Bed Rest,C1G0003,Pre-BR,5.25284356058349,92.69311064718163,False
+after KIQ020,D4,"D4 age 25+, non-pregnant, reports heart failure","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,In-BR,3.7699055288377354,65.50104384133611,False
+after KIQ020,D4,"D4 age 25+, non-pregnant, reports heart failure","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,Post-BR,3.193103767164911,42.275574112734866,False
+after KIQ020,D4,"D4 age 25+, non-pregnant, reports heart failure","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0001,Pre-BR,4.233786057492268,79.12317327766179,False
+after KIQ020,D4,"D4 age 25+, non-pregnant, reports heart failure","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,In-BR,3.3332267149404085,49.63465553235908,False
+after KIQ020,D4,"D4 age 25+, non-pregnant, reports heart failure","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,Post-BR,2.603151185249761,15.657620041753653,False
+after KIQ020,D4,"D4 age 25+, non-pregnant, reports heart failure","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0002,Pre-BR,5.016544996937922,91.2839248434238,False
+after KIQ020,D4,"D4 age 25+, non-pregnant, reports heart failure","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,In-BR,3.823480710556925,67.22338204592901,False
+after KIQ020,D4,"D4 age 25+, non-pregnant, reports heart failure","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,Post-BR,3.328469480097931,49.53027139874739,False
+after KIQ020,D4,"D4 age 25+, non-pregnant, reports heart failure","Flight Chemistry only, Ca total mg/dL (PR #9)",Bed Rest,C1G0003,Pre-BR,5.501265707603351,93.99791231732776,False
+after KIQ020,D4,"D4 age 25+, non-pregnant, reports heart failure",Inspiration4 CMP phase means (PR #9),Inspiration4,C001,Postflight,3.1970750940129977,42.379958246346554,False
+after KIQ020,D4,"D4 age 25+, non-pregnant, reports heart failure",Inspiration4 CMP phase means (PR #9),Inspiration4,C001,Preflight,3.176124106845895,41.49269311064718,False
+after KIQ020,D4,"D4 age 25+, non-pregnant, reports heart failure",Inspiration4 CMP phase means (PR #9),Inspiration4,C002,Postflight,2.253287185594789,5.793319415448852,False
+after KIQ020,D4,"D4 age 25+, non-pregnant, reports heart failure",Inspiration4 CMP phase means (PR #9),Inspiration4,C002,Preflight,2.694205945116895,19.102296450939455,False
+after KIQ020,D4,"D4 age 25+, non-pregnant, reports heart failure",Inspiration4 CMP phase means (PR #9),Inspiration4,C003,Postflight,3.2933992906745804,47.75574112734864,False
+after KIQ020,D4,"D4 age 25+, non-pregnant, reports heart failure",Inspiration4 CMP phase means (PR #9),Inspiration4,C003,Preflight,4.3185279975566395,80.89770354906054,False
+after KIQ020,D4,"D4 age 25+, non-pregnant, reports heart failure",Inspiration4 CMP phase means (PR #9),Inspiration4,C004,Postflight,2.623626399553369,16.2839248434238,False
+after KIQ020,D4,"D4 age 25+, non-pregnant, reports heart failure",Inspiration4 CMP phase means (PR #9),Inspiration4,C004,Preflight,2.8296164423418606,24.739039665970772,False

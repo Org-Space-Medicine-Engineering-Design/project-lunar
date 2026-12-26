@@ -1,0 +1,12 @@
+kidney_1999_2000,reference_id,reference,reference_type,N,N_1999_2000,condition_number,P95,"Bed Rest, Flight Chemistry only: above P95","Bed Rest, all panels pooled: above P95",Inspiration4: above P95,"C1G0002 Pre-BR pct, Flight Chemistry only","C1G0002 Pre-BR pct, all panels pooled","C1G0003 Pre-BR pct, Flight Chemistry only","C1G0003 Pre-BR pct, all panels pooled"
+before KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition",healthy reference,26846,0,12.07,5.251,2/9,2/9,0/8,97.4,96.9,97.9,96.5
+before KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition",healthy reference,23188,0,12.04,5.265,2/9,2/9,0/8,97.2,96.6,97.7,96.4
+before KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition",healthy reference,17700,0,14.16,5.177,2/9,2/9,0/8,97.9,97.2,98.2,97.0
+after KIQ020,R2,"R2 adults 18-64, non-pregnant",healthy reference,45035,3269,12.46,5.495,2/9,1/9,0/8,95.3,94.0,97.0,95.1
+after KIQ020,R7,"R7 adults 20+, non-pregnant, no reported condition",healthy reference,28972,2126,11.98,5.249,2/9,2/9,0/8,97.3,96.7,97.8,96.3
+after KIQ020,S1,"S1 age 25+, non-pregnant, no reported condition",healthy reference,25043,1855,11.89,5.272,2/9,2/9,0/8,97.1,96.4,97.7,96.2
+after KIQ020,S2,"S2 age 25-55, non-pregnant, no reported condition",healthy reference,19057,1357,14.0,5.183,2/9,2/9,0/8,97.8,97.0,98.1,96.9
+after KIQ020,D1,"D1 age 25+, non-pregnant, reports diabetes",disease reference,6996,387,13.17,5.456,1/9,0/9,0/8,91.8,90.5,95.9,94.3
+after KIQ020,D2,"D2 age 25+, non-pregnant, reports kidney disease",disease reference,1801,124,14.63,5.763,0/9,0/9,0/8,88.7,87.3,93.0,90.1
+after KIQ020,D3,"D3 age 25+, non-pregnant, reports liver condition",disease reference,2269,122,17.54,5.639,1/9,0/9,0/8,92.9,90.3,95.4,93.3
+after KIQ020,D4,"D4 age 25+, non-pregnant, reports heart failure",disease reference,1916,118,13.22,5.645,0/9,0/9,0/8,91.3,91.3,94.0,92.7
