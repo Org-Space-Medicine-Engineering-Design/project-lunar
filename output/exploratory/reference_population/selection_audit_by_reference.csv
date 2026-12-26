@@ -49,5 +49,5 @@ R5 men 18-64,sex == male,24392,22169
 "R7 adults 20+, non-pregnant, no reported condition",exclude cancer unknown,24,30032
 "R7 adults 20+, non-pregnant, no reported condition",exclude liver_condition == yes,752,29280
 "R7 adults 20+, non-pregnant, no reported condition",exclude liver_condition unknown,31,29249
-"R7 adults 20+, non-pregnant, no reported condition",exclude kidney_disease == yes,216,29033
-"R7 adults 20+, non-pregnant, no reported condition",exclude kidney_disease unknown,2187,26846
+"R7 adults 20+, non-pregnant, no reported condition",exclude kidney_disease == yes,248,29001
+"R7 adults 20+, non-pregnant, no reported condition",exclude kidney_disease unknown,29,28972
