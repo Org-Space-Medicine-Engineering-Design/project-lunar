@@ -69,3 +69,4 @@ abbefebfa5585b1e19c079fa14be20c113a4649318070197214b258d05b93c50  questionnaire_
 1de8e4e184ed375fddc053dbb5b82db13ee55e4d4d0ae12da9e407537230125c  questionnaire_xpt/P_MCQ.xpt  https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_MCQ.xpt
 e1f6cc9b6b06c826731b453a77c8b44acd53f03e254f1a0690a0c6e3598d2e15  questionnaire_xpt/P_KIQ_U.xpt  https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_KIQ_U.xpt
 29b7f6c59ab570c042c866312f0eb4329009e85fadbda6f9427a8bf31ecb3a3f  questionnaire_xpt/P_SMQ.xpt  https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/2017/DataFiles/P_SMQ.xpt
+308f8ffeadf87276f79c2506584c05187bb23d59b9133cc39ee2533b0a8d702a  questionnaire_xpt/KIQ.xpt  https://wwwn.cdc.gov/Nchs/Data/Nhanes/Public/1999/DataFiles/KIQ.xpt

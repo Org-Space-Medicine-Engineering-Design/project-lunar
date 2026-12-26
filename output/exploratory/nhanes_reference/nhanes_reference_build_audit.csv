@@ -33,7 +33,7 @@ questionnaire,all,5524,cancer == yes
 questionnaire,all,51517,cancer == no
 questionnaire,all,2312,liver_condition == yes
 questionnaire,all,54681,liver_condition == no
-questionnaire,all,1722,kidney_disease == yes
-questionnaire,all,51158,kidney_disease == no
+questionnaire,all,1851,kidney_disease == yes
+questionnaire,all,55140,kidney_disease == no
 questionnaire,all,11519,current_smoker == yes
 questionnaire,all,46633,current_smoker == no
