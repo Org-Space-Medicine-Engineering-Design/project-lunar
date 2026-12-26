@@ -1,0 +1,4 @@
+pair,marker,n_rows_differ,max_abs_diff
+W1_main_fb54a6b_17 vs W2_PR2_17,ALKALINE PHOSPHATASE,499,120.0
+W1_main_fb54a6b_17 vs W2_PR2_17,BILIRUBIN; TOTAL,376,1.0
+W1_main_fb54a6b_17 vs W2_PR2_17,CREATININE,306,4.1000000000000005
