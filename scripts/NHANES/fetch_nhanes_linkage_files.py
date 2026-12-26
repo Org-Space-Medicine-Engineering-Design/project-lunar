@@ -47,9 +47,10 @@ def main() -> None:
     for year, (demo, suffix) in CYCLES.items():
         jobs.append((year, demo, a.out / "demo_xpt"))
         jobs += [(year, f"{q}{suffix}", a.out / "questionnaire_xpt") for q in QUESTIONNAIRES
-                 if not (year == 1999 and q == "KIQ_U")]  # KIQ_U starts in 2001-2002
+                 if not (year == 1999 and q == "KIQ_U")]  # KIQ_U starts in 2001-2002; 1999-2000 uses KIQ.xpt
     jobs.append((2017, "P_DEMO", a.out / "demo_xpt"))
     jobs += [(2017, f"P_{q}", a.out / "questionnaire_xpt") for q in QUESTIONNAIRES]
+    jobs.append((1999, "KIQ", a.out / "questionnaire_xpt"))  # 1999-2000 kidney questionnaire (KIQ020)
     manifest, failed = [], []
     for year, name, folder in jobs:
         url = URL.format(year=year, name=name)

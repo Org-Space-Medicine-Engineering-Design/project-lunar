@@ -94,6 +94,12 @@ HEALTH_CONDITIONS = {
     "kidney_disease": ("KIQ_U", ["KIQ022"], {1}, {2}),
     "current_smoker": ("SMQ", ["SMQ040"], {1, 2}, {3}),     # asked if SMQ020 == 1
 }
+# 1999-2000 has no KIQ_U file. Its kidney questionnaire (KIQ.xpt) asks the same question
+# ("ever told you had weak or failing kidneys", asked from age 20) as KIQ020, with the
+# same codes (1 yes, 2 no, 7 refused, 9 don't know). Used only when the main file is absent.
+CONDITION_ALTERNATES = {
+    "kidney_disease": [("KIQ", ["KIQ020"])],
+}
 SAS_ZERO = 1e-30  # pandas reads an exact zero in SAS XPORT as ~5.4e-79
 
 
@@ -184,13 +190,17 @@ def load_conditions(q_dir: Path | None, seqns: pd.Series) -> pd.DataFrame:
         return out
     for name, (stem, candidates, yes, no) in HEALTH_CONDITIONS.items():
         vals = {}
+        sources = [(stem, candidates)] + CONDITION_ALTERNATES.get(name, [])
         for _, (_, _, suffix) in CYCLES.items():
-            fname = f"P_{stem}.xpt" if suffix == "P_" else f"{stem}{suffix}.xpt"
-            path = q_dir / fname
-            if not path.exists():
+            for src_stem, src_candidates in sources:
+                fname = f"P_{src_stem}.xpt" if suffix == "P_" else f"{src_stem}{suffix}.xpt"
+                path = q_dir / fname
+                if path.exists():
+                    break
+            else:
                 continue
             d = read_xpt(path)
-            col = next((c for c in candidates if c in d.columns), None)
+            col = next((c for c in src_candidates if c in d.columns), None)
             if col is None:
                 continue
             code = pd.to_numeric(d[col], errors="coerce")
