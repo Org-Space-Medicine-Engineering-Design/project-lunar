@@ -1,0 +1,12 @@
+Analysis_status,NHANES_cycle,Cycle_duration_years,N_rows,Active_weight_column,WTMEC2YR_missing,WTMEC2YR_nonpositive,WTMEC2YR_positive,WTMEC2YR_positive_coverage_pct,WTMECPRP_missing,WTMECPRP_nonpositive,WTMECPRP_positive,WTMECPRP_positive_coverage_pct,SDMVSTRA_missing,SDMVSTRA_nonpositive,SDMVSTRA_positive,SDMVSTRA_positive_coverage_pct,SDMVPSU_missing,SDMVPSU_nonpositive,SDMVPSU_positive,SDMVPSU_positive_coverage_pct,N_valid_design_ids,N_design_strata,N_cycle_stratum_PSU_clusters
+Exploratory / post-submission,1999-2000,2.0,6229,WTMEC2YR,0,0,6229,100.0,6229,0,0,0.0,0,0,6229,100.0,0,0,6229,100.0,6229,13,27
+Exploratory / post-submission,2001-2002,2.0,6880,WTMEC2YR,0,0,6880,100.0,6880,0,0,0.0,0,0,6880,100.0,0,0,6880,100.0,6880,15,30
+Exploratory / post-submission,2003-2004,2.0,6484,WTMEC2YR,0,0,6484,100.0,6484,0,0,0.0,0,0,6484,100.0,0,0,6484,100.0,6484,15,30
+Exploratory / post-submission,2005-2006,2.0,6335,WTMEC2YR,0,0,6335,100.0,6335,0,0,0.0,0,0,6335,100.0,0,0,6335,100.0,6335,15,30
+Exploratory / post-submission,2007-2008,2.0,6362,WTMEC2YR,0,0,6362,100.0,6362,0,0,0.0,0,0,6362,100.0,0,0,6362,100.0,6362,16,32
+Exploratory / post-submission,2009-2010,2.0,6842,WTMEC2YR,0,0,6842,100.0,6842,0,0,0.0,0,0,6842,100.0,0,0,6842,100.0,6842,15,31
+Exploratory / post-submission,2011-2012,2.0,5958,WTMEC2YR,0,0,5958,100.0,5958,0,0,0.0,0,0,5958,100.0,0,0,5958,100.0,5958,14,31
+Exploratory / post-submission,2013-2014,2.0,6498,WTMEC2YR,0,0,6498,100.0,6498,0,0,0.0,0,0,6498,100.0,0,0,6498,100.0,6498,15,30
+Exploratory / post-submission,2015-2016,2.0,6222,WTMEC2YR,0,0,6222,100.0,6222,0,0,0.0,0,0,6222,100.0,0,0,6222,100.0,6222,15,30
+Exploratory / post-submission,2017-March 2020,3.2,9434,WTMECPRP,9434,0,0,0.0,0,0,9434,100.0,0,0,9434,100.0,0,0,9434,100.0,9434,24,49
+Exploratory / post-submission,2021-2023,2.0,6234,WTMEC2YR,0,0,6234,100.0,6234,0,0,0.0,0,0,6234,100.0,0,0,6234,100.0,6234,15,30

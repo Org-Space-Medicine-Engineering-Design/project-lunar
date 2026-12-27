@@ -1,0 +1,625 @@
+Analysis_status,Reference_ID,Reference,Weighting_scheme,Dataset,Subject_ID,Analysis_Phase,Mahalanobis_D,Reference_percentile,Above_reference_P95,Source_route
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",unweighted,Inspiration4,C001,Postflight,3.2725413661311875,44.49426759961894,False,Inspiration4
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",unweighted,Inspiration4,C001,Preflight,3.2135281606723143,41.60835714989652,False,Inspiration4
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",unweighted,Inspiration4,C002,Postflight,2.3778892324383434,7.972799842317927,False,Inspiration4
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",unweighted,Inspiration4,C002,Preflight,2.6807926867470266,17.637396931769654,False,Inspiration4
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",unweighted,Inspiration4,C003,Postflight,3.487192988094351,54.406885450543676,False,Inspiration4
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",unweighted,Inspiration4,C003,Preflight,4.418857832231581,83.45159488847278,False,Inspiration4
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",unweighted,Inspiration4,C004,Postflight,3.2585226871992656,43.773200617588124,False,Inspiration4
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",unweighted,Inspiration4,C004,Preflight,3.2397934777088735,42.864886173253176,False,Inspiration4
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",unweighted,Bed Rest Flight Chemistry,C1G0001,In-BR,3.7719596094567707,65.79777274071154,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",unweighted,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.2288484763167427,42.326139088729015,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",unweighted,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.498500190308947,84.85102329095628,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",unweighted,Bed Rest Flight Chemistry,C1G0002,In-BR,3.6123161144637552,59.68759239183995,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",unweighted,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.0024771183242187,31.628395913406262,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",unweighted,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.505458762936724,95.05765250813049,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",unweighted,Bed Rest Flight Chemistry,C1G0003,In-BR,3.913482589964976,70.71219736539535,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",unweighted,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.1512055504321674,38.63703557701784,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",unweighted,Bed Rest Flight Chemistry,C1G0003,Pre-BR,5.880201612506055,96.55891724976183,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",unweighted,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.0148841009096716,32.18849577871949,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",unweighted,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,3.0582305561471963,34.26792812325482,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",unweighted,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.6455047229539743,61.04924279754279,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",unweighted,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,2.7634112632977184,21.035774120429682,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",unweighted,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.4118651618953013,8.803915771492395,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",unweighted,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.152954407998482,92.80575539568345,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",unweighted,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,3.9567524075664817,72.12312341907295,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",unweighted,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.169022470880238,39.48293420058474,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",unweighted,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.4431380699857295,94.75871357708354,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",nchs_pooled,Inspiration4,C001,Postflight,3.260338135442771,43.974650294105345,False,Inspiration4
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",nchs_pooled,Inspiration4,C001,Preflight,3.20756713988993,41.525383285094385,False,Inspiration4
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",nchs_pooled,Inspiration4,C002,Postflight,2.409728850573955,8.566014658532685,False,Inspiration4
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",nchs_pooled,Inspiration4,C002,Preflight,2.7585103654880143,20.538509070924633,False,Inspiration4
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",nchs_pooled,Inspiration4,C003,Postflight,3.470723186987464,53.92334217545167,False,Inspiration4
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",nchs_pooled,Inspiration4,C003,Preflight,4.497526929280204,84.83507708511125,False,Inspiration4
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",nchs_pooled,Inspiration4,C004,Postflight,3.247549658693091,43.362152637329785,False,Inspiration4
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",nchs_pooled,Inspiration4,C004,Preflight,3.2072832186021083,41.50163141311443,False,Inspiration4
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",nchs_pooled,Bed Rest Flight Chemistry,C1G0001,In-BR,3.81813620502393,67.7407833481114,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",nchs_pooled,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.1954639344934446,40.975312014335884,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",nchs_pooled,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.547935405680138,85.63244475576488,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",nchs_pooled,Bed Rest Flight Chemistry,C1G0002,In-BR,3.774081665895494,66.17150371492517,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",nchs_pooled,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.0990085324768146,36.266500429981264,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",nchs_pooled,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.733926576885214,96.02147795235705,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",nchs_pooled,Bed Rest Flight Chemistry,C1G0003,In-BR,4.013508773272998,73.87732145053077,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",nchs_pooled,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.161412854881644,39.237667789534775,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",nchs_pooled,Bed Rest Flight Chemistry,C1G0003,Pre-BR,5.99763794509817,96.8941588476906,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,2.9723628068098376,30.281998318578825,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,2.97621216775158,30.472308888254258,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.6010280691524215,59.40928033850507,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,2.897864763453649,26.693689769808095,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.4707923056520844,10.237676277122532,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.343124397430266,94.03338585529872,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,4.033275553949008,74.50217634911638,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.1561819492795657,38.96245417137762,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.558627809965964,95.19913402889831,True,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",equal_cycle_weighted,Inspiration4,C001,Postflight,3.2580748414425114,44.05801864860598,False,Inspiration4
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",equal_cycle_weighted,Inspiration4,C001,Preflight,3.20611330999172,41.67605194794237,False,Inspiration4
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",equal_cycle_weighted,Inspiration4,C002,Postflight,2.428508206529176,9.30846203794809,False,Inspiration4
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",equal_cycle_weighted,Inspiration4,C002,Preflight,2.792276873045121,22.430247810665588,False,Inspiration4
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",equal_cycle_weighted,Inspiration4,C003,Postflight,3.4896496553727725,54.908531092463164,False,Inspiration4
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",equal_cycle_weighted,Inspiration4,C003,Preflight,4.559485636813564,85.77561913124904,False,Inspiration4
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",equal_cycle_weighted,Inspiration4,C004,Postflight,3.240843913418425,43.29517987378349,False,Inspiration4
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",equal_cycle_weighted,Inspiration4,C004,Preflight,3.20084742011586,41.41860848267191,False,Inspiration4
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0001,In-BR,3.7917100819030667,66.83993764045363,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.197615671764461,41.252592873402016,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.538571295756225,85.41053746503364,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0002,In-BR,3.7826052832587425,66.53145683642845,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.10703215852909,36.953459686780704,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.745344251839178,96.01879194945883,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0003,In-BR,4.012214166048394,73.83082306665236,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.157779575365891,39.34768364008174,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.019558824128855,96.93198575206772,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,2.949678658785035,29.400667186719108,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,2.978815340118796,30.90124638847215,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.5989056232802863,59.3845226967071,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,2.898021379007702,27.024957474528648,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.4860810329737766,10.992216481592493,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.339621461382607,93.92396224511981,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,4.026253200289544,74.16775705608173,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.1584928607423217,39.37117461814496,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R0,"R0 corrected loader, repository cycles, all ages (PR #9 primary)",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.569563751243218,95.20038549397557,True,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",unweighted,Inspiration4,C001,Postflight,3.2851560722723763,45.2135333024851,False,Inspiration4
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",unweighted,Inspiration4,C001,Preflight,3.2315760465763192,42.59097961294537,False,Inspiration4
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",unweighted,Inspiration4,C002,Postflight,2.3619805761799575,7.624050736274803,False,Inspiration4
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",unweighted,Inspiration4,C002,Preflight,2.6689787870397064,17.17384795448978,False,Inspiration4
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",unweighted,Inspiration4,C003,Postflight,3.466118948610355,53.64462832412423,False,Inspiration4
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",unweighted,Inspiration4,C003,Preflight,4.384238434249704,82.75129970875636,False,Inspiration4
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",unweighted,Inspiration4,C004,Postflight,3.2365876918829377,42.82778518740303,False,Inspiration4
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",unweighted,Inspiration4,C004,Preflight,3.215245728304882,41.78529627915839,False,Inspiration4
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",unweighted,Bed Rest Flight Chemistry,C1G0001,In-BR,3.7808270599930656,66.31372655760909,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",unweighted,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.2160589856257684,41.827485778056015,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",unweighted,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.488301954605701,84.68112904542856,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",unweighted,Bed Rest Flight Chemistry,C1G0002,In-BR,3.5914409918227577,58.93192520210131,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",unweighted,Bed Rest Flight Chemistry,C1G0002,Post-BR,2.987712472613634,30.97661885190125,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",unweighted,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.470590116760432,94.82566210294237,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",unweighted,Bed Rest Flight Chemistry,C1G0003,In-BR,3.9133108628373363,70.88516290590381,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",unweighted,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.155943532495171,39.03481314134843,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",unweighted,Bed Rest Flight Chemistry,C1G0003,Pre-BR,5.878677417893617,96.5431829935491,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",unweighted,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.0262261987847,32.80165491711805,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",unweighted,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,3.048955353608921,33.82781240643458,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",unweighted,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.6448471971175014,61.14619341843817,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",unweighted,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,2.7559364142520764,20.663327798796917,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",unweighted,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.3999086513004375,8.537249244671875,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",unweighted,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.143785674656203,92.69849478755546,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",unweighted,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,3.964075937857327,72.43800865565203,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",unweighted,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.1737527887333266,39.84730123302213,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",unweighted,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.427347510295819,94.61199270529954,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",nchs_pooled,Inspiration4,C001,Postflight,3.2725559629795837,44.67122497315252,False,Inspiration4
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",nchs_pooled,Inspiration4,C001,Preflight,3.225050422893553,42.394060453243824,False,Inspiration4
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",nchs_pooled,Inspiration4,C002,Postflight,2.400126829921499,8.318918899747139,False,Inspiration4
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",nchs_pooled,Inspiration4,C002,Preflight,2.7469621019351984,20.0951065849434,False,Inspiration4
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",nchs_pooled,Inspiration4,C003,Postflight,3.4688726709152498,53.89399541383992,False,Inspiration4
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",nchs_pooled,Inspiration4,C003,Preflight,4.470633526976458,84.43628581023886,False,Inspiration4
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",nchs_pooled,Inspiration4,C004,Postflight,3.2432974611361733,43.307092307877795,False,Inspiration4
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",nchs_pooled,Inspiration4,C004,Preflight,3.196907629835837,41.10613870258271,False,Inspiration4
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",nchs_pooled,Bed Rest Flight Chemistry,C1G0001,In-BR,3.8207281875423096,67.84084459794398,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",nchs_pooled,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.189175860675747,40.69657909859933,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",nchs_pooled,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.539254710180176,85.54876135011257,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",nchs_pooled,Bed Rest Flight Chemistry,C1G0002,In-BR,3.7553252590934236,65.56729362291323,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",nchs_pooled,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.0809576810485777,35.43468320481169,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",nchs_pooled,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.706866069975158,95.86117346557297,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",nchs_pooled,Bed Rest Flight Chemistry,C1G0003,In-BR,4.020406514329947,74.17984040257474,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",nchs_pooled,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.1648586503652005,39.41272086663676,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",nchs_pooled,Bed Rest Flight Chemistry,C1G0003,Pre-BR,5.99509300516251,96.85760293978336,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,2.988011805562329,30.997697459121227,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,2.975508241833008,30.345655208341626,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.6010901319702207,59.543316622596144,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,2.891748418720071,26.53791536841934,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.4579900590057653,9.839490757512257,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.310975438789014,93.73667879638231,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,4.041650408140293,74.80729085942338,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.1560961186351806,39.002368531120666,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.535608869497578,95.03542680394652,True,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",equal_cycle_weighted,Inspiration4,C001,Postflight,3.2698308402254215,44.735543687051965,False,Inspiration4
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",equal_cycle_weighted,Inspiration4,C001,Preflight,3.2238337769905834,42.494756970564545,False,Inspiration4
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",equal_cycle_weighted,Inspiration4,C002,Postflight,2.4115218906777462,8.80728377840536,False,Inspiration4
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",equal_cycle_weighted,Inspiration4,C002,Preflight,2.771379526485046,21.39502923949512,False,Inspiration4
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",equal_cycle_weighted,Inspiration4,C003,Postflight,3.4803585127425465,54.55296225541156,False,Inspiration4
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",equal_cycle_weighted,Inspiration4,C003,Preflight,4.51192878771063,85.0581768413195,False,Inspiration4
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",equal_cycle_weighted,Inspiration4,C004,Postflight,3.236488207807546,43.12511273964335,False,Inspiration4
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",equal_cycle_weighted,Inspiration4,C004,Preflight,3.190517121930384,40.85066956069854,False,Inspiration4
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0001,In-BR,3.7972197781925314,67.15285297673644,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.1891012333704833,40.80007737119398,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.528980343922425,85.31485342423358,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0002,In-BR,3.760791513557533,65.91829615168028,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.0855351884440507,35.91132305365358,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.715662215643017,95.8705127031996,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0003,In-BR,4.018748389699937,74.12693337617094,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.160885549174771,39.46350571194866,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.015640415803981,96.90419879969416,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,2.9681716127252846,30.256096851082855,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,2.9759931527590022,30.689083349351368,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.595794856971845,59.35914518031622,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,2.8902776704469,26.666011116083524,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.467500220993857,10.336584023041114,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.30704877976409,93.65699360056139,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,4.034421469393875,74.56450227312911,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.157104395897363,39.24314245546356,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R1,"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.542869802014367,95.04202349851926,True,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",unweighted,Inspiration4,C001,Postflight,3.3600365766064066,48.75097146663706,False,Inspiration4
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",unweighted,Inspiration4,C001,Preflight,3.3074399922424744,46.055290329743535,False,Inspiration4
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",unweighted,Inspiration4,C002,Postflight,2.4321145133814883,8.531142444765182,False,Inspiration4
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",unweighted,Inspiration4,C002,Preflight,2.766785585241255,20.0288664372155,False,Inspiration4
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",unweighted,Inspiration4,C003,Postflight,3.5645625250233195,58.44787387587432,False,Inspiration4
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",unweighted,Inspiration4,C003,Preflight,4.64942714641129,88.33795936493838,False,Inspiration4
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",unweighted,Inspiration4,C004,Postflight,3.3621053008235653,48.84867325413567,False,Inspiration4
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",unweighted,Inspiration4,C004,Preflight,3.2832879040029175,44.77628511157988,False,Inspiration4
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0001,In-BR,3.9254586523522756,72.33707116687022,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.2251500808553595,41.82524703008771,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.651151245086278,88.36238481181303,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0002,In-BR,3.6301564263798043,61.2257133340735,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.070853666108823,34.32885533473965,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.5611092042808306,95.27700677251028,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0003,In-BR,3.942658394672148,72.85000555123793,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.04315978605881,32.92994337737316,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.072572301881163,96.97346508271345,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.0919762237823627,35.29255023870323,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,3.0243855034796425,31.95736649272788,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.7192472244514354,64.91395581214611,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,2.811361059928682,21.934051293438436,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.458600832790826,9.226157433107582,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.293348340300134,94.04019096258466,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,3.914410196940859,71.96180748306872,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.038294899054366,32.68124791828578,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.515151105457157,95.09714666370601,True,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",nchs_pooled,Inspiration4,C001,Postflight,3.351816861938416,47.342274597726906,False,Inspiration4
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",nchs_pooled,Inspiration4,C001,Preflight,3.2964503151247166,44.71909977293051,False,Inspiration4
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",nchs_pooled,Inspiration4,C002,Postflight,2.488713676408597,9.526667366229296,False,Inspiration4
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",nchs_pooled,Inspiration4,C002,Preflight,2.8621305599066833,23.377198483112142,False,Inspiration4
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",nchs_pooled,Inspiration4,C003,Postflight,3.565833258206285,57.867898617662135,False,Inspiration4
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",nchs_pooled,Inspiration4,C003,Preflight,4.731798300366072,89.5836771029496,False,Inspiration4
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",nchs_pooled,Inspiration4,C004,Postflight,3.384481078768407,48.953633928576735,False,Inspiration4
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",nchs_pooled,Inspiration4,C004,Preflight,3.292171824986569,44.4953492143071,False,Inspiration4
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0001,In-BR,3.9346262273488835,72.48301953551534,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.2189616558168535,41.07258902040686,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.678320220600183,88.90450901976054,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0002,In-BR,3.819598077062436,68.39384386504317,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.174066560767849,38.789728392617995,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.7957005183686805,96.30814120722985,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0003,In-BR,4.065498505672397,76.50610204544991,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.102882931903179,35.203393261461805,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.147809159184303,97.2587484584303,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.0514392789518716,32.543103159770254,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,2.9829204683563817,29.02678957683277,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.6731516616897135,62.441706714977705,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,2.9618456000865616,28.063492504073526,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.5331333147602453,10.786274425222835,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.414539483933279,94.83908857127818,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,4.021880571799841,75.21232388233781,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.080690153378245,34.08820962907077,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.587835368682635,95.61169142828959,True,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",equal_cycle_weighted,Inspiration4,C001,Postflight,3.3507769506067135,47.48856918407798,False,Inspiration4
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",equal_cycle_weighted,Inspiration4,C001,Preflight,3.299167217729506,44.98323077994709,False,Inspiration4
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",equal_cycle_weighted,Inspiration4,C002,Postflight,2.4991911604782127,10.049592320909113,False,Inspiration4
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",equal_cycle_weighted,Inspiration4,C002,Preflight,2.8837169639131366,24.70407890349258,False,Inspiration4
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",equal_cycle_weighted,Inspiration4,C003,Postflight,3.580169309045257,58.485753146121155,False,Inspiration4
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",equal_cycle_weighted,Inspiration4,C003,Preflight,4.777148619268566,90.07065026671525,False,Inspiration4
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",equal_cycle_weighted,Inspiration4,C004,Postflight,3.3769954933879953,48.80242483458312,False,Inspiration4
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",equal_cycle_weighted,Inspiration4,C004,Preflight,3.2847859707315905,44.31140420066855,False,Inspiration4
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0001,In-BR,3.9087623277949075,71.4869301210293,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.2191291215720703,41.14498475666228,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.6698037904158,88.77082591474533,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0002,In-BR,3.8288084387929056,68.7862575608824,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.1835931688362606,39.430842020953556,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.808047393822124,96.32033088126197,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0003,In-BR,4.067796403222746,76.51087032618611,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.1014731548497356,35.25468466941352,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.177137371563188,97.32581308714076,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.03029544839883,31.660180879863297,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,2.983811807789738,29.28669559042261,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.6698075282228957,62.28329129357249,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,2.9640308143760583,28.256351661755495,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.5491395824945964,11.496633132260154,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.411725198983611,94.79943560599799,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,4.018105224863367,75.08366058550911,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.083365404255375,34.35748097814518,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R2,"R2 adults 18-64, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.598495878999764,95.617519939299,True,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",unweighted,Inspiration4,C001,Postflight,3.3085243651088683,46.91415765370749,False,Inspiration4
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",unweighted,Inspiration4,C001,Preflight,3.301769637231291,46.59066549741791,False,Inspiration4
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",unweighted,Inspiration4,C002,Postflight,2.31194872939342,6.407483192049108,False,Inspiration4
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",unweighted,Inspiration4,C002,Preflight,2.75883714710752,20.7502679528403,False,Inspiration4
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",unweighted,Inspiration4,C003,Postflight,3.421974681628205,52.16798207151905,False,Inspiration4
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",unweighted,Inspiration4,C003,Preflight,4.534666984414845,85.92419370554418,False,Inspiration4
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",unweighted,Inspiration4,C004,Postflight,3.035048475263037,33.46584819253629,False,Inspiration4
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",unweighted,Inspiration4,C004,Preflight,3.0516194139359447,34.233654876741696,False,Inspiration4
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0001,In-BR,3.9135499610276407,71.50540777550424,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.1652219796855707,39.88112637630323,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.449178319814471,84.44119653122868,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0002,In-BR,3.4940647646798704,55.44772483679236,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0002,Post-BR,2.956384740277091,29.652148494592225,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.361668389669802,93.95303517490012,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0003,In-BR,3.861348123555812,69.78661210172464,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.1532183818655732,39.32573321640846,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0003,Pre-BR,5.909569378849513,96.42989379323784,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.0376327325673897,33.58082432037416,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,2.953128095850639,29.484556172659065,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.5189953914847023,56.58189613173536,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,2.664062334645565,17.000876936568254,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.365368812695082,7.578680697651759,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.1751050244772685,92.79158140894475,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,3.934395809923001,72.15434083601286,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.190670802834302,41.13027379908409,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.43458074288609,94.40319594660431,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",nchs_pooled,Inspiration4,C001,Postflight,3.3110058205899455,46.13245593507153,False,Inspiration4
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",nchs_pooled,Inspiration4,C001,Preflight,3.2977160322376777,45.46254141908053,False,Inspiration4
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",nchs_pooled,Inspiration4,C002,Postflight,2.388631267298041,7.756019719824134,False,Inspiration4
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",nchs_pooled,Inspiration4,C002,Preflight,2.850642864180232,24.233467821744853,False,Inspiration4
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",nchs_pooled,Inspiration4,C003,Postflight,3.4532733704888794,53.05764757691087,False,Inspiration4
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",nchs_pooled,Inspiration4,C003,Preflight,4.643170672463051,87.66280356628022,False,Inspiration4
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",nchs_pooled,Inspiration4,C004,Postflight,3.127686663837978,37.386851471703054,False,Inspiration4
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",nchs_pooled,Inspiration4,C004,Preflight,3.1081157909044714,36.40676344149773,False,Inspiration4
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0001,In-BR,3.922265185622137,71.82044135245803,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.1783897621493047,39.84489936244386,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.527296834834722,85.88248165870169,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0002,In-BR,3.694177368724101,63.508826989471686,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.061949773957916,34.14385103945994,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.63585092331856,95.49467637442082,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0003,In-BR,4.005290268496117,74.12867720998005,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.183580437778089,40.10168350629299,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.03398820747579,96.90407813360031,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.0083084239386184,31.447279992869582,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,2.9322586028644366,27.820759898888657,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.5285411980705916,56.370515200300616,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,2.832034707861136,23.417618591607074,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.4354814695818514,8.801964268507962,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.322242342431022,93.92843599152003,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,4.042175105259388,75.11020191992486,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.191152261492199,40.50646104721577,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.54533746926085,95.12481358392645,True,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",equal_cycle_weighted,Inspiration4,C001,Postflight,3.3043402400275927,45.97567004259503,False,Inspiration4
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",equal_cycle_weighted,Inspiration4,C001,Preflight,3.2925982145687125,45.4202564743844,False,Inspiration4
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",equal_cycle_weighted,Inspiration4,C002,Postflight,2.3985617778511337,8.14799964280397,False,Inspiration4
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",equal_cycle_weighted,Inspiration4,C002,Preflight,2.8687512493913254,25.242797600681342,False,Inspiration4
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",equal_cycle_weighted,Inspiration4,C003,Postflight,3.4644239255749163,53.653639458334176,False,Inspiration4
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",equal_cycle_weighted,Inspiration4,C003,Preflight,4.6902241591815645,88.32059310078036,False,Inspiration4
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",equal_cycle_weighted,Inspiration4,C004,Postflight,3.118496991434852,37.07523600573372,False,Inspiration4
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",equal_cycle_weighted,Inspiration4,C004,Preflight,3.1011179436240384,36.247280694271346,False,Inspiration4
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0001,In-BR,3.8948071611663395,70.88065820205054,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.17636846404688,39.93199743815212,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.512937148592011,85.59522244122209,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0002,In-BR,3.698988434183574,63.782095154220386,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.0678058754672017,34.60504738018365,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.644841502806888,95.51298433050353,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0003,In-BR,4.0003614551431985,74.01127582615199,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.1744803694251424,39.86388317732434,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.056702278842069,96.9064777770842,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,2.9850748788602415,30.577565301465032,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,2.931192369346405,27.951610315746734,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.522459198750379,56.27838268306784,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,2.8292962290345027,23.544662027314498,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.4466110915659125,9.33203864258004,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.322355788806474,93.86269229604042,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,4.031667072899754,74.90843342116169,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.1870517491978756,40.48407115859104,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R3,"R3 age 25+, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.55576143345779,95.13878585850277,True,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",unweighted,Inspiration4,C001,Postflight,3.409018945182987,51.13777556888778,False,Inspiration4
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",unweighted,Inspiration4,C001,Preflight,3.352597746611047,48.258724129362065,False,Inspiration4
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",unweighted,Inspiration4,C002,Postflight,2.5086195361586268,10.426355213177606,False,Inspiration4
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",unweighted,Inspiration4,C002,Preflight,2.914909650656578,26.380063190031596,False,Inspiration4
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",unweighted,Inspiration4,C003,Postflight,3.576363164498152,58.96907948453974,False,Inspiration4
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",unweighted,Inspiration4,C003,Preflight,4.662789853810991,88.7819943909972,False,Inspiration4
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",unweighted,Inspiration4,C004,Postflight,3.4156733034495876,51.43952571976286,False,Inspiration4
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",unweighted,Inspiration4,C004,Preflight,3.3274001198777228,46.95587347793674,False,Inspiration4
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0001,In-BR,3.9582244805823237,73.64123682061842,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.2490474366493127,43.09347154673577,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.735132458340396,89.71919485959744,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0002,In-BR,3.7138320697439977,64.7981823990912,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.166463180666728,39.00386950193475,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.659356706674069,95.72934786467393,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0003,In-BR,3.9766363581334323,74.24473712236856,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.0628242481188117,33.91316695658348,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.1411434775148415,97.13159856579928,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.087458752084964,35.07756753878377,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,3.0340221787212487,32.28371614185807,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.7749969857021237,67.2228336114168,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,2.9057672988995193,25.989562994781497,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.528350925923477,10.934005467002734,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.340215546320772,94.34839717419858,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,3.9628141421106844,73.81873690936845,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.052830449134792,33.35226667613334,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.603251987173519,95.48794774397388,True,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",nchs_pooled,Inspiration4,C001,Postflight,3.377777613365608,48.739376196512,False,Inspiration4
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",nchs_pooled,Inspiration4,C001,Preflight,3.3155488724774633,45.99496316239469,False,Inspiration4
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",nchs_pooled,Inspiration4,C002,Postflight,2.554989198228075,11.476490516519533,False,Inspiration4
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",nchs_pooled,Inspiration4,C002,Preflight,2.9684698941956063,28.473199298990014,False,Inspiration4
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",nchs_pooled,Inspiration4,C003,Postflight,3.57900295673834,58.601494036634506,False,Inspiration4
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",nchs_pooled,Inspiration4,C003,Preflight,4.743158990435239,89.98813878040069,False,Inspiration4
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",nchs_pooled,Inspiration4,C004,Postflight,3.4317463890952973,51.42484251331993,False,Inspiration4
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",nchs_pooled,Inspiration4,C004,Preflight,3.33236002185869,46.71200183330153,False,Inspiration4
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0001,In-BR,3.9474631761112278,73.23796509325226,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.2428713392380395,42.45610431004256,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.7333919068068555,89.8318045824065,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0002,In-BR,3.864449984819953,70.2525473618076,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.245369079528161,42.534206665981934,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.837279836824524,96.32367633678467,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0003,In-BR,4.075735005927826,77.1730902835152,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.102128609786163,35.3444320036222,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.164799868895271,97.23297661954392,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.042299357764739,32.22324639005108,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,2.9967081541272105,29.960267163921497,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.716732416228369,64.43052074155439,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,3.0201591743022385,31.08966204175074,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.5879288963524716,12.402158557462256,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.4136571017863275,94.81576458881786,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,4.037455945516361,76.02015958927275,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.0777456086691393,34.03731703633342,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.6301859827292215,95.70396748933439,True,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",equal_cycle_weighted,Inspiration4,C001,Postflight,3.3748310460141386,48.946516478957726,False,Inspiration4
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",equal_cycle_weighted,Inspiration4,C001,Preflight,3.317380488427016,46.28516355820137,False,Inspiration4
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",equal_cycle_weighted,Inspiration4,C002,Postflight,2.5607666202907207,11.77894033667573,False,Inspiration4
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",equal_cycle_weighted,Inspiration4,C002,Preflight,2.9833677458467553,29.342463401523734,False,Inspiration4
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",equal_cycle_weighted,Inspiration4,C003,Postflight,3.5891116171290522,59.03644964263872,False,Inspiration4
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",equal_cycle_weighted,Inspiration4,C003,Preflight,4.780840920777413,90.36794077731308,False,Inspiration4
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",equal_cycle_weighted,Inspiration4,C004,Postflight,3.423743660355265,51.25392009002332,False,Inspiration4
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",equal_cycle_weighted,Inspiration4,C004,Preflight,3.322660392126034,46.55510386526317,False,Inspiration4
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0001,In-BR,3.9265479294900576,72.4982829261535,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.244515790418527,42.61610370589015,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.73289368246209,89.81185603757912,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0002,In-BR,3.873773237582004,70.62759324804793,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.2577059989036723,43.33214576309701,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.845677499209027,96.30054565016958,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0003,In-BR,4.081477857548655,77.24107038905017,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.101420473733986,35.43261220213969,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.193802710144381,97.27562748838811,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.0252990394059682,31.40521604676354,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,2.9974585101236464,30.093910298135167,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.7159495396338142,64.5085562018609,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,3.022054943334602,31.24942057842741,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.604916455914478,13.228572137548,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.407404878802247,94.76290698136849,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,4.0351091563248165,75.98356301800655,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.0789449179277866,34.18313088037772,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R4,"R4 age 25-55, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.639236962700927,95.71928256316376,True,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R5,R5 men 18-64,unweighted,Inspiration4,C001,Postflight,3.21468884721472,42.52785421083495,False,Inspiration4
+Exploratory / post-submission,R5,R5 men 18-64,unweighted,Inspiration4,C001,Preflight,3.1766619330000054,40.65587081059137,False,Inspiration4
+Exploratory / post-submission,R5,R5 men 18-64,unweighted,Inspiration4,C002,Postflight,2.7392959771663525,20.235463936127026,False,Inspiration4
+Exploratory / post-submission,R5,R5 men 18-64,unweighted,Inspiration4,C002,Preflight,2.8746659880686924,26.158148766295277,False,Inspiration4
+Exploratory / post-submission,R5,R5 men 18-64,unweighted,Inspiration4,C003,Postflight,3.9026590589835726,71.99693265370563,False,Inspiration4
+Exploratory / post-submission,R5,R5 men 18-64,unweighted,Inspiration4,C003,Preflight,5.044521011493188,92.15571293247328,False,Inspiration4
+Exploratory / post-submission,R5,R5 men 18-64,unweighted,Inspiration4,C004,Postflight,3.2447764701354798,44.0525057512743,False,Inspiration4
+Exploratory / post-submission,R5,R5 men 18-64,unweighted,Inspiration4,C004,Preflight,3.23312881787978,43.46610131264378,False,Inspiration4
+Exploratory / post-submission,R5,R5 men 18-64,unweighted,Bed Rest Flight Chemistry,C1G0001,In-BR,4.068744681409288,76.8956651179575,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R5,R5 men 18-64,unweighted,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.1973217782595964,41.65275835626325,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R5,R5 men 18-64,unweighted,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.742445674820528,89.53493617213226,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R5,R5 men 18-64,unweighted,Bed Rest Flight Chemistry,C1G0002,In-BR,3.593809933227907,60.57557851053273,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R5,R5 men 18-64,unweighted,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.0129999144555337,32.87022418692769,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R5,R5 men 18-64,unweighted,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.570494271302695,95.25914565384095,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R5,R5 men 18-64,unweighted,Bed Rest Flight Chemistry,C1G0003,In-BR,3.850360847902096,70.2783165681808,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R5,R5 men 18-64,unweighted,Bed Rest Flight Chemistry,C1G0003,Post-BR,2.78558931516069,22.247282240967117,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R5,R5 men 18-64,unweighted,Bed Rest Flight Chemistry,C1G0003,Pre-BR,5.907173039255092,96.37782489061301,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R5,R5 men 18-64,unweighted,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.2115890702879284,42.38801930623844,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R5,R5 men 18-64,unweighted,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,2.9443807171822796,29.57733772384862,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R5,R5 men 18-64,unweighted,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.743834729646118,66.31783120573775,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R5,R5 men 18-64,unweighted,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,2.748021858041623,20.60534981280166,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R5,R5 men 18-64,unweighted,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.3835267590705054,8.15553250033831,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R5,R5 men 18-64,unweighted,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.24457738656109,93.64427804591998,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R5,R5 men 18-64,unweighted,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,3.740630848782446,66.21408272813387,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R5,R5 men 18-64,unweighted,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,2.7544757054243707,20.885019621994676,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R5,R5 men 18-64,unweighted,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.424941368953333,94.59154675447697,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R5,R5 men 18-64,nchs_pooled,Inspiration4,C001,Postflight,3.210770053018824,41.5314211043534,False,Inspiration4
+Exploratory / post-submission,R5,R5 men 18-64,nchs_pooled,Inspiration4,C001,Preflight,3.167132365646603,39.515639100764716,False,Inspiration4
+Exploratory / post-submission,R5,R5 men 18-64,nchs_pooled,Inspiration4,C002,Postflight,2.794986219255719,21.77670221306381,False,Inspiration4
+Exploratory / post-submission,R5,R5 men 18-64,nchs_pooled,Inspiration4,C002,Preflight,2.9948991275257564,31.198833006557955,False,Inspiration4
+Exploratory / post-submission,R5,R5 men 18-64,nchs_pooled,Inspiration4,C003,Postflight,3.920780869721446,71.90512165964624,False,Inspiration4
+Exploratory / post-submission,R5,R5 men 18-64,nchs_pooled,Inspiration4,C003,Preflight,5.129137715715434,93.01493028118783,False,Inspiration4
+Exploratory / post-submission,R5,R5 men 18-64,nchs_pooled,Inspiration4,C004,Postflight,3.275543250105388,44.63857470495921,False,Inspiration4
+Exploratory / post-submission,R5,R5 men 18-64,nchs_pooled,Inspiration4,C004,Preflight,3.25913202950048,43.77650487671074,False,Inspiration4
+Exploratory / post-submission,R5,R5 men 18-64,nchs_pooled,Bed Rest Flight Chemistry,C1G0001,In-BR,4.12615112976919,78.08743837553354,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R5,R5 men 18-64,nchs_pooled,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.2190336735669303,41.967038798486165,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R5,R5 men 18-64,nchs_pooled,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.814266131010887,90.38956713014356,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R5,R5 men 18-64,nchs_pooled,Bed Rest Flight Chemistry,C1G0002,In-BR,3.765600171551437,66.42452279208064,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R5,R5 men 18-64,nchs_pooled,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.1119382285361894,36.65994572993931,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R5,R5 men 18-64,nchs_pooled,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.7722589219286045,96.21534302520827,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R5,R5 men 18-64,nchs_pooled,Bed Rest Flight Chemistry,C1G0003,In-BR,4.00386503503491,74.51520929791461,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R5,R5 men 18-64,nchs_pooled,Bed Rest Flight Chemistry,C1G0003,Post-BR,2.879770895066679,25.27079762508107,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R5,R5 men 18-64,nchs_pooled,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.020579007257372,96.86910225167095,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R5,R5 men 18-64,nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.219402359511838,42.02235520647491,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R5,R5 men 18-64,nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,2.933232570868468,27.913155765865888,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R5,R5 men 18-64,nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.752417760265003,65.94734506802291,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R5,R5 men 18-64,nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,2.8864657838312655,25.55151267067964,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R5,R5 men 18-64,nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.4597338424099453,9.481430640781765,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R5,R5 men 18-64,nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.37395822166193,94.51559392607768,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R5,R5 men 18-64,nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,3.887354638986972,70.95533797200532,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R5,R5 men 18-64,nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,2.824516272341853,23.012075930430587,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R5,R5 men 18-64,nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.50825582177327,95.16185752560258,True,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R5,R5 men 18-64,equal_cycle_weighted,Inspiration4,C001,Postflight,3.2075704527604008,41.597916196192834,False,Inspiration4
+Exploratory / post-submission,R5,R5 men 18-64,equal_cycle_weighted,Inspiration4,C001,Preflight,3.166709209480855,39.68981849538032,False,Inspiration4
+Exploratory / post-submission,R5,R5 men 18-64,equal_cycle_weighted,Inspiration4,C002,Postflight,2.8110711279913194,22.785982737419044,False,Inspiration4
+Exploratory / post-submission,R5,R5 men 18-64,equal_cycle_weighted,Inspiration4,C002,Preflight,3.023016162384689,32.50305004238321,False,Inspiration4
+Exploratory / post-submission,R5,R5 men 18-64,equal_cycle_weighted,Inspiration4,C003,Postflight,3.93972051377297,72.50940364934587,False,Inspiration4
+Exploratory / post-submission,R5,R5 men 18-64,equal_cycle_weighted,Inspiration4,C003,Preflight,5.177379225018042,93.32805938681489,False,Inspiration4
+Exploratory / post-submission,R5,R5 men 18-64,equal_cycle_weighted,Inspiration4,C004,Postflight,3.265506112858836,44.27457426285134,False,Inspiration4
+Exploratory / post-submission,R5,R5 men 18-64,equal_cycle_weighted,Inspiration4,C004,Preflight,3.2469777123688854,43.39482944357312,False,Inspiration4
+Exploratory / post-submission,R5,R5 men 18-64,equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0001,In-BR,4.0994522523313695,77.30675554357255,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R5,R5 men 18-64,equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.2207198237708576,42.17970089436546,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R5,R5 men 18-64,equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.8119049015917685,90.3436852339451,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R5,R5 men 18-64,equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0002,In-BR,3.7816159302655556,67.24234840222412,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R5,R5 men 18-64,equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.1299233183248854,37.86143448180773,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R5,R5 men 18-64,equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.7928829770153385,96.27866862756275,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R5,R5 men 18-64,equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0003,In-BR,4.0117447068965815,74.74700217613432,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R5,R5 men 18-64,equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0003,Post-BR,2.8775604154547865,25.479471353272924,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R5,R5 men 18-64,equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.061226149126252,96.95561548819906,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R5,R5 men 18-64,equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.1966124874630246,41.13989440490816,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R5,R5 men 18-64,equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,2.934178719597125,28.247729215764192,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R5,R5 men 18-64,equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.7496216604934305,66.00561298576822,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R5,R5 men 18-64,equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,2.894526406581374,26.226410342038502,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R5,R5 men 18-64,equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.484109416282751,10.377040397358638,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R5,R5 men 18-64,equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.373448514736066,94.51422893262894,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R5,R5 men 18-64,equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,3.8850236748883327,70.92049746487211,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R5,R5 men 18-64,equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,2.824949706884055,23.345278135310462,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R5,R5 men 18-64,equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.526394810167409,95.1579612098256,True,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",unweighted,Inspiration4,C001,Postflight,4.114923972677761,78.05038047756494,False,Inspiration4
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",unweighted,Inspiration4,C001,Preflight,4.138406732821266,78.67576314178255,False,Inspiration4
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",unweighted,Inspiration4,C002,Postflight,2.4923778880171312,10.928890055103647,False,Inspiration4
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",unweighted,Inspiration4,C002,Preflight,2.940081479582974,28.72386950056853,False,Inspiration4
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",unweighted,Inspiration4,C003,Postflight,3.542103157484707,57.959415726406014,False,Inspiration4
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",unweighted,Inspiration4,C003,Preflight,4.586740309656507,87.43549374617336,False,Inspiration4
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",unweighted,Inspiration4,C004,Postflight,3.896845791170801,71.49042246129625,False,Inspiration4
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",unweighted,Inspiration4,C004,Preflight,3.6746454235444754,63.592233009708735,False,Inspiration4
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0001,In-BR,4.007475994407405,75.12901250765329,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.5581100430234733,58.66789119216304,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.711942075699921,89.17169596781247,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0002,In-BR,4.045237749258649,76.31855156127001,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.3730523851229433,50.14431907635791,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.878817654499276,96.26519723607102,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0003,In-BR,4.318934664725974,82.76480363859005,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.8899865284417894,71.24551736202221,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",unweighted,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.640869653908927,97.9882795416776,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.2445816050864473,43.84238607539579,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,3.4657783142303327,54.52199772588122,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.873793512335185,70.72946733140908,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,3.3104991495519362,47.13111169421849,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.847725610182275,24.38555059914283,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,6.105090988811086,96.91244642700953,True,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,4.4565449763887335,85.3931601504417,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.9945582639821233,74.73104172133299,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",unweighted,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.997940778288134,96.63692819032624,True,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",nchs_pooled,Inspiration4,C001,Postflight,4.103901213041895,77.65652080018415,False,Inspiration4
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",nchs_pooled,Inspiration4,C001,Preflight,4.1401977533768966,78.6333279934719,False,Inspiration4
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",nchs_pooled,Inspiration4,C002,Postflight,2.5563754169273905,12.282983593203998,False,Inspiration4
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",nchs_pooled,Inspiration4,C002,Preflight,3.0184818339634147,32.046158960911654,False,Inspiration4
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",nchs_pooled,Inspiration4,C003,Postflight,3.538105492999696,57.12031724984239,False,Inspiration4
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",nchs_pooled,Inspiration4,C003,Preflight,4.677080332397605,89.04392461038766,False,Inspiration4
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",nchs_pooled,Inspiration4,C004,Postflight,3.930952154093386,72.58266755634298,False,Inspiration4
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",nchs_pooled,Inspiration4,C004,Preflight,3.674262806923245,62.95688615709365,False,Inspiration4
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0001,In-BR,3.9934410477335978,74.5014570002329,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.5387118226660554,57.15176212015834,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.710398520708927,89.49193246290888,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0002,In-BR,4.292988068553963,82.3790692371059,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.5025982545691585,55.496398110666334,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0002,Pre-BR,6.188568231371525,97.24733999597518,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0003,In-BR,4.432653456171277,85.15896224561531,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.9233312508882228,72.30536784156251,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",nchs_pooled,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.715224156368357,98.10157945106427,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.177556546495991,39.75919048259902,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,3.4005709657799628,50.82151269441067,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.780018040876922,67.04669340899206,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,3.4880255726811082,54.85233445900553,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.947181042584271,28.355560665357956,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,6.252875058994612,97.3701448827032,True,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,4.522801737473295,86.72236854631744,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,4.011129803840219,74.98573021737623,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,6.0595729590051794,96.93703512572122,True,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",equal_cycle_weighted,Inspiration4,C001,Postflight,4.102383439772801,77.61078102895728,False,Inspiration4
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",equal_cycle_weighted,Inspiration4,C001,Preflight,4.142081669036744,78.62516386542622,False,Inspiration4
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",equal_cycle_weighted,Inspiration4,C002,Postflight,2.5620601265340106,12.761806536085032,False,Inspiration4
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",equal_cycle_weighted,Inspiration4,C002,Preflight,3.03297733813002,33.02432658226028,False,Inspiration4
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",equal_cycle_weighted,Inspiration4,C003,Postflight,3.549052225515139,57.6532525413566,False,Inspiration4
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",equal_cycle_weighted,Inspiration4,C003,Preflight,4.7182864453444555,89.58052762331302,False,Inspiration4
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",equal_cycle_weighted,Inspiration4,C004,Postflight,3.926713393297579,72.25208148064198,False,Inspiration4
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",equal_cycle_weighted,Inspiration4,C004,Preflight,3.6700518936630693,62.91400530541386,False,Inspiration4
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0001,In-BR,3.971997994032233,73.89805034432275,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.5360369415169752,57.040540615334464,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.694409216985398,89.23802348258619,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0002,In-BR,4.2888530038241015,82.28232975508053,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.4986761057425784,55.39473199776901,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0002,Pre-BR,6.185014371628359,97.20976804737668,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0003,In-BR,4.423413448109112,85.06064482662933,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.9171589856143,71.92922713777028,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.72100850656453,98.11290141923612,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.1616250542469264,39.21988867181974,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,3.3997224463036626,50.84426122532162,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.776232296668888,66.9060147827731,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,3.478799556639587,54.45256206767598,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.9476315482954947,28.62914006063919,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,6.24055379624021,97.340194314893,True,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,4.513181162302065,86.51017944043305,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,4.008753703854539,74.98352865377268,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R6,"R6 women 18-64, non-pregnant",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,6.0557708020086585,96.91017055201587,True,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",unweighted,Inspiration4,C001,Postflight,3.522900114929044,53.706324964612975,False,Inspiration4
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",unweighted,Inspiration4,C001,Preflight,3.5356180064609015,54.29859196900842,False,Inspiration4
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",unweighted,Inspiration4,C002,Postflight,2.6987948122309318,14.449079937420844,False,Inspiration4
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",unweighted,Inspiration4,C002,Preflight,3.068733825821066,30.7122103851598,False,Inspiration4
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",unweighted,Inspiration4,C003,Postflight,3.793988455387719,66.20353125232809,False,Inspiration4
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",unweighted,Inspiration4,C003,Preflight,4.959909766937513,92.90024584668107,False,Inspiration4
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",unweighted,Inspiration4,C004,Postflight,3.603137652112692,57.6696714594353,False,Inspiration4
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",unweighted,Inspiration4,C004,Preflight,3.499299858373343,52.60001489979885,False,Inspiration4
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",unweighted,Bed Rest Flight Chemistry,C1G0001,In-BR,4.133965301406333,78.279818222454,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",unweighted,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.368047109467942,45.846681069805555,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",unweighted,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.709087210583538,90.07673396409149,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",unweighted,Bed Rest Flight Chemistry,C1G0002,In-BR,3.9380816626824378,71.84683006779409,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",unweighted,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.4046565626654064,47.70543097668182,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",unweighted,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.948139349902778,97.40371004991432,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",unweighted,Bed Rest Flight Chemistry,C1G0003,In-BR,4.036342201359394,75.16576026223646,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",unweighted,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.185144394707549,36.78387841764136,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",unweighted,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.1760157167292125,97.86932876406169,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",unweighted,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.2263879729584235,38.81025106161067,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",unweighted,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,3.1380905510753374,34.19503836698205,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",unweighted,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.7086408614109185,62.56798033226551,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",unweighted,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,3.167287048191801,35.88244058705207,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",unweighted,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.857247154654282,20.669745958429562,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",unweighted,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.716991330173345,96.85986739179022,True,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",unweighted,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,4.0567823890708175,75.7580272666319,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",unweighted,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.203106934501931,37.692766147657004,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",unweighted,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.606738182387393,96.51717201817776,True,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",nchs_pooled,Inspiration4,C001,Postflight,3.509044114744259,52.09294890811116,False,Inspiration4
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",nchs_pooled,Inspiration4,C001,Preflight,3.510555124731331,52.17319767208955,False,Inspiration4
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",nchs_pooled,Inspiration4,C002,Postflight,2.7659130475792693,16.284938313906842,False,Inspiration4
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",nchs_pooled,Inspiration4,C002,Preflight,3.171139337536465,35.250649893724855,False,Inspiration4
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",nchs_pooled,Inspiration4,C003,Postflight,3.8046962493968075,65.56590137751286,False,Inspiration4
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",nchs_pooled,Inspiration4,C003,Preflight,5.016993054775381,93.40787069076939,False,Inspiration4
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",nchs_pooled,Inspiration4,C004,Postflight,3.644682231994386,58.589045398003286,False,Inspiration4
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",nchs_pooled,Inspiration4,C004,Preflight,3.5135867426467855,52.30446833867392,False,Inspiration4
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",nchs_pooled,Bed Rest Flight Chemistry,C1G0001,In-BR,4.12627882970547,77.2725158840233,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",nchs_pooled,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.3693180954984903,45.16267449357982,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",nchs_pooled,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.766232075003917,90.4943046235371,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",nchs_pooled,Bed Rest Flight Chemistry,C1G0002,In-BR,4.162797657677769,78.40368554200799,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",nchs_pooled,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.5533986613864736,54.19022039789827,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",nchs_pooled,Bed Rest Flight Chemistry,C1G0002,Pre-BR,6.240591580095913,98.16362161264153,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",nchs_pooled,Bed Rest Flight Chemistry,C1G0003,In-BR,4.170843398703457,78.60433997744238,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",nchs_pooled,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.2094190966683978,37.20065126795603,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",nchs_pooled,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.26615289745476,98.18425564962584,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.1920611527954468,36.295698749924924,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,3.11450776923756,32.20785853612804,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.697265335495227,61.07699042973425,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,3.36568179647654,44.950732041246305,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.988940135184073,26.13031979835444,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.888313989982679,97.57562233247033,True,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,4.159545806611281,78.31522128781639,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.200746635301911,36.69227370982766,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",nchs_pooled,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.690066722393767,96.90341432906668,True,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",equal_cycle_weighted,Inspiration4,C001,Postflight,3.5116692625783896,52.32235363482324,False,Inspiration4
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",equal_cycle_weighted,Inspiration4,C001,Preflight,3.518250758986669,52.60038648530818,False,Inspiration4
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",equal_cycle_weighted,Inspiration4,C002,Postflight,2.7706362607188506,16.829545608041823,False,Inspiration4
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",equal_cycle_weighted,Inspiration4,C002,Preflight,3.190259126715555,36.42168275404095,False,Inspiration4
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",equal_cycle_weighted,Inspiration4,C003,Postflight,3.8207595145095254,66.36465465181772,False,Inspiration4
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",equal_cycle_weighted,Inspiration4,C003,Preflight,5.065408056889957,93.68798579143571,False,Inspiration4
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",equal_cycle_weighted,Inspiration4,C004,Postflight,3.637910980752939,58.466880884898764,False,Inspiration4
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",equal_cycle_weighted,Inspiration4,C004,Preflight,3.5026051329106633,51.83871661937018,False,Inspiration4
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0001,In-BR,4.109201659343857,76.93919161629465,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.369412008726884,45.472316690054335,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.780048200850012,90.60333452824139,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0002,In-BR,4.17355508358136,78.79347842111275,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.5589837701115115,54.549041944059894,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0002,Pre-BR,6.258960022217485,98.16174545882835,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0003,In-BR,4.184490681367979,79.04372858289929,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.213927941851266,37.70903946705636,False,Bed Rest Flight Chemistry
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",equal_cycle_weighted,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.3170188906407265,98.23304299255838,True,Bed Rest Flight Chemistry
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.173486389872831,35.62051529589285,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,3.112320744972986,32.34201994515752,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.7075076225453145,61.719875273263035,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,3.36674780695934,45.3684490560172,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.9940613550130326,26.582894143155833,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.89298919276711,97.49465398873495,True,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,4.171154748067302,78.7059526958355,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.2076947441324783,37.40058994303505,False,Bed Rest pooled overlap workbook v3
+Exploratory / post-submission,R7,"R7 adults 20+, non-pregnant, no reported condition",equal_cycle_weighted,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.728295498914324,96.93737035735094,True,Bed Rest pooled overlap workbook v3
