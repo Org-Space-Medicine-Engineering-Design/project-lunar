@@ -6,6 +6,7 @@ All notable changes to the active LUNAR workflow are documented here. The Data C
 
 ### Added (exploratory / post-submission)
 
+- NHANES 14-marker survey-weighting and stratified PSU-bootstrap sensitivity analysis across R0-R7, with profile scores and figures in `output/exploratory/bsa_weighting_sensitivity/`.
 - NHANES reference builder (`scripts/NHANES/nhanes_reference_builder.py`): one row per participant from the CDC BIOPRO `.xpt` files, 2001-2002 LBDS* names, first exam only, 2017-2018 counted once, 2007-2008 and 2021-2023 added, globulin and ratios re-derived; linked by SEQN to sex, age, pregnancy and survey design, with optional self-reported conditions. 73,478 participants (60,882 in the repository cycles).
 - Dynamic reference population (`scripts/NHANES/reference_population.py`): user-defined age, sex, pregnancy, condition and cycle criteria; refits means, SDs, covariance, inverse and empirical distance percentiles, with held-out calibration. Scenario run in `output/exploratory/reference_population/`.
 - Self-reported health conditions filled in the linked reference from the public CDC questionnaires, a reference with no reported condition (R7), and a check that the 14 markers move in the expected direction in disease subgroups (`scripts/validation/check_condition_marker_directions.py`, `output/exploratory/nhanes_condition_check/`).
