@@ -1,0 +1,469 @@
+analysis_status,reference_population,cycle_policy,reference_N,Dataset,Subject_ID,Analysis_Phase,D,empirical_percentile,above_P95
+Exploratory / post-submission,R1,all_11_cycles,73478,Inspiration4,C001,Postflight,3.28515607227,45.2135333025,False
+Exploratory / post-submission,R1,all_11_cycles,73478,Inspiration4,C001,Preflight,3.23157604658,42.5909796129,False
+Exploratory / post-submission,R1,all_11_cycles,73478,Inspiration4,C002,Postflight,2.36198057618,7.62405073627,False
+Exploratory / post-submission,R1,all_11_cycles,73478,Inspiration4,C002,Preflight,2.66897878704,17.1738479545,False
+Exploratory / post-submission,R1,all_11_cycles,73478,Inspiration4,C003,Postflight,3.46611894861,53.6446283241,False
+Exploratory / post-submission,R1,all_11_cycles,73478,Inspiration4,C003,Preflight,4.38423843425,82.7512997088,False
+Exploratory / post-submission,R1,all_11_cycles,73478,Inspiration4,C004,Postflight,3.23658769188,42.8277851874,False
+Exploratory / post-submission,R1,all_11_cycles,73478,Inspiration4,C004,Preflight,3.2152457283,41.7852962792,False
+Exploratory / post-submission,R1,all_11_cycles,73478,Bed Rest Flight Chemistry,C1G0001,In-BR,3.78082705999,66.3137265576,False
+Exploratory / post-submission,R1,all_11_cycles,73478,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.21605898563,41.8274857781,False
+Exploratory / post-submission,R1,all_11_cycles,73478,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.48830195461,84.6811290454,False
+Exploratory / post-submission,R1,all_11_cycles,73478,Bed Rest Flight Chemistry,C1G0002,In-BR,3.59144099182,58.9319252021,False
+Exploratory / post-submission,R1,all_11_cycles,73478,Bed Rest Flight Chemistry,C1G0002,Post-BR,2.98771247261,30.9766188519,False
+Exploratory / post-submission,R1,all_11_cycles,73478,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.47059011676,94.8256621029,False
+Exploratory / post-submission,R1,all_11_cycles,73478,Bed Rest Flight Chemistry,C1G0003,In-BR,3.91331086284,70.8851629059,False
+Exploratory / post-submission,R1,all_11_cycles,73478,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.1559435325,39.0348131413,False
+Exploratory / post-submission,R1,all_11_cycles,73478,Bed Rest Flight Chemistry,C1G0003,Pre-BR,5.87867741789,96.5431829935,True
+Exploratory / post-submission,R1,all_11_cycles,73478,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.02622619878,32.8016549171,False
+Exploratory / post-submission,R1,all_11_cycles,73478,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,3.04895535361,33.8278124064,False
+Exploratory / post-submission,R1,all_11_cycles,73478,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.64484719712,61.1461934184,False
+Exploratory / post-submission,R1,all_11_cycles,73478,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,2.75593641425,20.6633277988,False
+Exploratory / post-submission,R1,all_11_cycles,73478,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.3999086513,8.53724924467,False
+Exploratory / post-submission,R1,all_11_cycles,73478,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.14378567466,92.6984947876,False
+Exploratory / post-submission,R1,all_11_cycles,73478,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,3.96407593786,72.4380086557,False
+Exploratory / post-submission,R1,all_11_cycles,73478,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.17375278873,39.847301233,False
+Exploratory / post-submission,R1,all_11_cycles,73478,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.4273475103,94.6119927053,False
+Exploratory / post-submission,R1,drop_2021_2023,67244,Inspiration4,C001,Postflight,3.27739290627,44.8426625424,False
+Exploratory / post-submission,R1,drop_2021_2023,67244,Inspiration4,C001,Preflight,3.22685568623,42.3591695913,False
+Exploratory / post-submission,R1,drop_2021_2023,67244,Inspiration4,C002,Postflight,2.39127453947,8.48700255785,False
+Exploratory / post-submission,R1,drop_2021_2023,67244,Inspiration4,C002,Preflight,2.69646621068,18.4730236155,False
+Exploratory / post-submission,R1,drop_2021_2023,67244,Inspiration4,C003,Postflight,3.49994696861,55.0487775861,False
+Exploratory / post-submission,R1,drop_2021_2023,67244,Inspiration4,C003,Preflight,4.44875190998,83.8647314259,False
+Exploratory / post-submission,R1,drop_2021_2023,67244,Inspiration4,C004,Postflight,3.25597182622,43.7347570043,False
+Exploratory / post-submission,R1,drop_2021_2023,67244,Inspiration4,C004,Preflight,3.23302052542,42.662542383,False
+Exploratory / post-submission,R1,drop_2021_2023,67244,Bed Rest Flight Chemistry,C1G0001,In-BR,3.76146361574,65.5136517756,False
+Exploratory / post-submission,R1,drop_2021_2023,67244,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.2122230718,41.6245315567,False
+Exploratory / post-submission,R1,drop_2021_2023,67244,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.48523042401,84.5086550473,False
+Exploratory / post-submission,R1,drop_2021_2023,67244,Bed Rest Flight Chemistry,C1G0002,In-BR,3.59167468506,58.8364761168,False
+Exploratory / post-submission,R1,drop_2021_2023,67244,Bed Rest Flight Chemistry,C1G0002,Post-BR,2.98344555184,30.9663315686,False
+Exploratory / post-submission,R1,drop_2021_2023,67244,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.485603652,94.9185057403,False
+Exploratory / post-submission,R1,drop_2021_2023,67244,Bed Rest Flight Chemistry,C1G0003,In-BR,3.90667826668,70.4940217715,False
+Exploratory / post-submission,R1,drop_2021_2023,67244,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.15495301608,38.941764321,False
+Exploratory / post-submission,R1,drop_2021_2023,67244,Bed Rest Flight Chemistry,C1G0003,Pre-BR,5.89298620698,96.5840818512,True
+Exploratory / post-submission,R1,drop_2021_2023,67244,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.0064142708,32.0370590685,False
+Exploratory / post-submission,R1,drop_2021_2023,67244,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,3.0414114679,33.6743798703,False
+Exploratory / post-submission,R1,drop_2021_2023,67244,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.63969322276,60.8961394325,False
+Exploratory / post-submission,R1,drop_2021_2023,67244,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,2.74999600444,20.6962702992,False
+Exploratory / post-submission,R1,drop_2021_2023,67244,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.39540677157,8.61638213075,False
+Exploratory / post-submission,R1,drop_2021_2023,67244,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.15518504446,92.7458211885,False
+Exploratory / post-submission,R1,drop_2021_2023,67244,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,3.96418657196,72.3097971566,False
+Exploratory / post-submission,R1,drop_2021_2023,67244,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.17200136158,39.7760394979,False
+Exploratory / post-submission,R1,drop_2021_2023,67244,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.45881757594,94.7757420736,False
+Exploratory / post-submission,R1,drop_1999_2000,67249,Inspiration4,C001,Postflight,3.29436032469,45.9590477182,False
+Exploratory / post-submission,R1,drop_1999_2000,67249,Inspiration4,C001,Preflight,3.26384064272,44.4363484959,False
+Exploratory / post-submission,R1,drop_1999_2000,67249,Inspiration4,C002,Postflight,2.37818708499,8.1235408705,False
+Exploratory / post-submission,R1,drop_1999_2000,67249,Inspiration4,C002,Preflight,2.71444081394,19.0887596842,False
+Exploratory / post-submission,R1,drop_1999_2000,67249,Inspiration4,C003,Postflight,3.48980842832,54.9301848355,False
+Exploratory / post-submission,R1,drop_1999_2000,67249,Inspiration4,C003,Preflight,4.41556342201,83.3231720918,False
+Exploratory / post-submission,R1,drop_1999_2000,67249,Inspiration4,C004,Postflight,3.26470663864,44.467575726,False
+Exploratory / post-submission,R1,drop_1999_2000,67249,Inspiration4,C004,Preflight,3.22558401225,42.6043509941,False
+Exploratory / post-submission,R1,drop_1999_2000,67249,Bed Rest Flight Chemistry,C1G0001,In-BR,3.81492038401,67.7482193044,False
+Exploratory / post-submission,R1,drop_1999_2000,67249,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.21622750293,42.1909619474,False
+Exploratory / post-submission,R1,drop_1999_2000,67249,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.53351581437,85.431753632,False
+Exploratory / post-submission,R1,drop_1999_2000,67249,Bed Rest Flight Chemistry,C1G0002,In-BR,3.60549797331,59.8477300778,False
+Exploratory / post-submission,R1,drop_1999_2000,67249,Bed Rest Flight Chemistry,C1G0002,Post-BR,2.98640510455,31.1662626954,False
+Exploratory / post-submission,R1,drop_1999_2000,67249,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.52038435027,95.0081042097,True
+Exploratory / post-submission,R1,drop_1999_2000,67249,Bed Rest Flight Chemistry,C1G0003,In-BR,3.92451309946,71.447902571,False
+Exploratory / post-submission,R1,drop_1999_2000,67249,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.15249472718,39.1485375247,False
+Exploratory / post-submission,R1,drop_1999_2000,67249,Bed Rest Flight Chemistry,C1G0003,Pre-BR,5.93948334225,96.6631474074,True
+Exploratory / post-submission,R1,drop_1999_2000,67249,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.03131199055,33.2748442356,False
+Exploratory / post-submission,R1,drop_1999_2000,67249,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,3.04100852241,33.7402786659,False
+Exploratory / post-submission,R1,drop_1999_2000,67249,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.65186214875,61.7436690508,False
+Exploratory / post-submission,R1,drop_1999_2000,67249,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,2.76293575207,21.1631399723,False
+Exploratory / post-submission,R1,drop_1999_2000,67249,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.40021888557,8.64250769528,False
+Exploratory / post-submission,R1,drop_1999_2000,67249,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.22465393303,93.1984118723,False
+Exploratory / post-submission,R1,drop_1999_2000,67249,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,3.97345100977,72.8977382563,False
+Exploratory / post-submission,R1,drop_1999_2000,67249,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.17654193036,40.2132373716,False
+Exploratory / post-submission,R1,drop_1999_2000,67249,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.48370275681,94.8014096864,False
+Exploratory / post-submission,R1,drop_both_endpoints,61015,Inspiration4,C001,Postflight,3.28803947676,45.636318938,False
+Exploratory / post-submission,R1,drop_both_endpoints,61015,Inspiration4,C001,Preflight,3.26426135344,44.4956158322,False
+Exploratory / post-submission,R1,drop_both_endpoints,61015,Inspiration4,C002,Postflight,2.41886772484,9.40096697533,False
+Exploratory / post-submission,R1,drop_both_endpoints,61015,Inspiration4,C002,Preflight,2.75327537142,21.0292551012,False
+Exploratory / post-submission,R1,drop_both_endpoints,61015,Inspiration4,C003,Postflight,3.53884236958,56.9712365812,False
+Exploratory / post-submission,R1,drop_both_endpoints,61015,Inspiration4,C003,Preflight,4.4997009463,84.7283454888,False
+Exploratory / post-submission,R1,drop_both_endpoints,61015,Inspiration4,C004,Postflight,3.29375988332,45.9329673031,False
+Exploratory / post-submission,R1,drop_both_endpoints,61015,Inspiration4,C004,Preflight,3.24952240842,43.72859133,False
+Exploratory / post-submission,R1,drop_both_endpoints,61015,Bed Rest Flight Chemistry,C1G0001,In-BR,3.80124062908,67.1638121773,False
+Exploratory / post-submission,R1,drop_both_endpoints,61015,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.21669094333,42.2191264443,False
+Exploratory / post-submission,R1,drop_both_endpoints,61015,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.55164968569,85.5724002295,False
+Exploratory / post-submission,R1,drop_both_endpoints,61015,Bed Rest Flight Chemistry,C1G0002,In-BR,3.61424361537,60.0770302385,False
+Exploratory / post-submission,R1,drop_both_endpoints,61015,Bed Rest Flight Chemistry,C1G0002,Post-BR,2.98294669491,31.2136359911,False
+Exploratory / post-submission,R1,drop_both_endpoints,61015,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.55681915635,95.1700401541,True
+Exploratory / post-submission,R1,drop_both_endpoints,61015,Bed Rest Flight Chemistry,C1G0003,In-BR,3.92685768976,71.3480291732,False
+Exploratory / post-submission,R1,drop_both_endpoints,61015,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.15348749126,39.2641153815,False
+Exploratory / post-submission,R1,drop_both_endpoints,61015,Bed Rest Flight Chemistry,C1G0003,Pre-BR,5.97445434445,96.7712857494,True
+Exploratory / post-submission,R1,drop_both_endpoints,61015,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.01361436849,32.7001556994,False
+Exploratory / post-submission,R1,drop_both_endpoints,61015,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,3.03694949158,33.8211915103,False
+Exploratory / post-submission,R1,drop_both_endpoints,61015,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.6595094936,61.9798410227,False
+Exploratory / post-submission,R1,drop_both_endpoints,61015,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,2.76278905201,21.3980168811,False
+Exploratory / post-submission,R1,drop_both_endpoints,61015,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.39429234615,8.72572318282,False
+Exploratory / post-submission,R1,drop_both_endpoints,61015,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.25204460444,93.3475374908,False
+Exploratory / post-submission,R1,drop_both_endpoints,61015,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,3.9814399434,72.9738588872,False
+Exploratory / post-submission,R1,drop_both_endpoints,61015,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.17663438564,40.3671228386,False
+Exploratory / post-submission,R1,drop_both_endpoints,61015,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.5406404877,95.0962877981,True
+Exploratory / post-submission,R1,era_1999_2016,57810,Inspiration4,C001,Postflight,3.27430618758,45.0596782564,False
+Exploratory / post-submission,R1,era_1999_2016,57810,Inspiration4,C001,Preflight,3.25611280095,44.1273136136,False
+Exploratory / post-submission,R1,era_1999_2016,57810,Inspiration4,C002,Postflight,2.48174684455,11.323300467,False
+Exploratory / post-submission,R1,era_1999_2016,57810,Inspiration4,C002,Preflight,2.84718820556,25.2378481232,False
+Exploratory / post-submission,R1,era_1999_2016,57810,Inspiration4,C003,Postflight,3.58256129561,58.7925964366,False
+Exploratory / post-submission,R1,era_1999_2016,57810,Inspiration4,C003,Preflight,4.6999171287,87.9571008476,False
+Exploratory / post-submission,R1,era_1999_2016,57810,Inspiration4,C004,Postflight,3.275528847,45.1340598512,False
+Exploratory / post-submission,R1,era_1999_2016,57810,Inspiration4,C004,Preflight,3.23579760274,43.153433662,False
+Exploratory / post-submission,R1,era_1999_2016,57810,Bed Rest Flight Chemistry,C1G0001,In-BR,3.72540682606,64.4006227296,False
+Exploratory / post-submission,R1,era_1999_2016,57810,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.2217889331,42.5082165715,False
+Exploratory / post-submission,R1,era_1999_2016,57810,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.49142512998,84.6462549732,False
+Exploratory / post-submission,R1,era_1999_2016,57810,Bed Rest Flight Chemistry,C1G0002,In-BR,3.62266579367,60.3857464107,False
+Exploratory / post-submission,R1,era_1999_2016,57810,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.00283264278,32.3508043591,False
+Exploratory / post-submission,R1,era_1999_2016,57810,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.52874775148,95.0579484518,True
+Exploratory / post-submission,R1,era_1999_2016,57810,Bed Rest Flight Chemistry,C1G0003,In-BR,3.91359850397,70.8078187165,False
+Exploratory / post-submission,R1,era_1999_2016,57810,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.16245422262,39.866805051,False
+Exploratory / post-submission,R1,era_1999_2016,57810,Bed Rest Flight Chemistry,C1G0003,Pre-BR,5.95139323658,96.7341290434,True
+Exploratory / post-submission,R1,era_1999_2016,57810,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,2.97842568506,31.1468604048,False
+Exploratory / post-submission,R1,era_1999_2016,57810,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,3.04883084257,34.4594360837,False
+Exploratory / post-submission,R1,era_1999_2016,57810,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.66384192465,62.1120913337,False
+Exploratory / post-submission,R1,era_1999_2016,57810,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,2.75786768662,21.5429856426,False
+Exploratory / post-submission,R1,era_1999_2016,57810,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.44623141429,10.2750389206,False
+Exploratory / post-submission,R1,era_1999_2016,57810,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.15786619439,92.7296315516,False
+Exploratory / post-submission,R1,era_1999_2016,57810,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,3.98102697267,72.9510465317,False
+Exploratory / post-submission,R1,era_1999_2016,57810,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.18868359442,41.0223144785,False
+Exploratory / post-submission,R1,era_1999_2016,57810,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.51732718779,95.0043245113,True
+Exploratory / post-submission,R1,era_2017_2023,15668,Inspiration4,C001,Postflight,3.79731319864,67.5070206791,False
+Exploratory / post-submission,R1,era_2017_2023,15668,Inspiration4,C001,Preflight,3.59581773885,60.4863415879,False
+Exploratory / post-submission,R1,era_2017_2023,15668,Inspiration4,C002,Postflight,2.66472504306,17.2389583865,False
+Exploratory / post-submission,R1,era_2017_2023,15668,Inspiration4,C002,Preflight,2.77391850552,21.9555782487,False
+Exploratory / post-submission,R1,era_2017_2023,15668,Inspiration4,C003,Postflight,3.57124801871,59.4013275466,False
+Exploratory / post-submission,R1,era_2017_2023,15668,Inspiration4,C003,Preflight,4.21632156274,79.4868521828,False
+Exploratory / post-submission,R1,era_2017_2023,15668,Inspiration4,C004,Postflight,3.50893898807,56.7781465407,False
+Exploratory / post-submission,R1,era_2017_2023,15668,Inspiration4,C004,Preflight,3.61920837786,61.2267041103,False
+Exploratory / post-submission,R1,era_2017_2023,15668,Bed Rest Flight Chemistry,C1G0001,In-BR,4.86007030548,89.9157518509,False
+Exploratory / post-submission,R1,era_2017_2023,15668,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.87577785423,70.2387030891,False
+Exploratory / post-submission,R1,era_2017_2023,15668,Bed Rest Flight Chemistry,C1G0001,Pre-BR,5.55087904692,94.8366096502,False
+Exploratory / post-submission,R1,era_2017_2023,15668,Bed Rest Flight Chemistry,C1G0002,In-BR,4.2048432775,79.2315547613,False
+Exploratory / post-submission,R1,era_2017_2023,15668,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.57092406804,59.4013275466,False
+Exploratory / post-submission,R1,era_2017_2023,15668,Bed Rest Flight Chemistry,C1G0002,Pre-BR,6.02522253725,96.7896349247,True
+Exploratory / post-submission,R1,era_2017_2023,15668,Bed Rest Flight Chemistry,C1G0003,In-BR,4.66151259206,87.6116926219,False
+Exploratory / post-submission,R1,era_2017_2023,15668,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.74682679503,65.5922900179,False
+Exploratory / post-submission,R1,era_2017_2023,15668,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.21036018124,97.2938473321,True
+Exploratory / post-submission,R1,era_2017_2023,15668,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,4.09521900431,76.4807250447,False
+Exploratory / post-submission,R1,era_2017_2023,15668,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,3.76192425603,66.211386265,False
+Exploratory / post-submission,R1,era_2017_2023,15668,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,4.76813048594,89.0030635691,False
+Exploratory / post-submission,R1,era_2017_2023,15668,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,3.55818993857,58.8907327036,False
+Exploratory / post-submission,R1,era_2017_2023,15668,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.98501058897,31.484554506,False
+Exploratory / post-submission,R1,era_2017_2023,15668,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.92183002807,96.4768955834,True
+Exploratory / post-submission,R1,era_2017_2023,15668,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,4.79322988612,89.2711258616,False
+Exploratory / post-submission,R1,era_2017_2023,15668,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.67318412078,63.1031401583,False
+Exploratory / post-submission,R1,era_2017_2023,15668,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,6.0830231038,97.0002552974,True
+Exploratory / post-submission,R2,all_11_cycles,45035,Inspiration4,C001,Postflight,3.36003657661,48.7509714666,False
+Exploratory / post-submission,R2,all_11_cycles,45035,Inspiration4,C001,Preflight,3.30743999224,46.0552903297,False
+Exploratory / post-submission,R2,all_11_cycles,45035,Inspiration4,C002,Postflight,2.43211451338,8.53114244477,False
+Exploratory / post-submission,R2,all_11_cycles,45035,Inspiration4,C002,Preflight,2.76678558524,20.0288664372,False
+Exploratory / post-submission,R2,all_11_cycles,45035,Inspiration4,C003,Postflight,3.56456252502,58.4478738759,False
+Exploratory / post-submission,R2,all_11_cycles,45035,Inspiration4,C003,Preflight,4.64942714641,88.3379593649,False
+Exploratory / post-submission,R2,all_11_cycles,45035,Inspiration4,C004,Postflight,3.36210530082,48.8486732541,False
+Exploratory / post-submission,R2,all_11_cycles,45035,Inspiration4,C004,Preflight,3.283287904,44.7762851116,False
+Exploratory / post-submission,R2,all_11_cycles,45035,Bed Rest Flight Chemistry,C1G0001,In-BR,3.92545865235,72.3370711669,False
+Exploratory / post-submission,R2,all_11_cycles,45035,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.22515008086,41.8252470301,False
+Exploratory / post-submission,R2,all_11_cycles,45035,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.65115124509,88.3623848118,False
+Exploratory / post-submission,R2,all_11_cycles,45035,Bed Rest Flight Chemistry,C1G0002,In-BR,3.63015642638,61.2257133341,False
+Exploratory / post-submission,R2,all_11_cycles,45035,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.07085366611,34.3288553347,False
+Exploratory / post-submission,R2,all_11_cycles,45035,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.56110920428,95.2770067725,True
+Exploratory / post-submission,R2,all_11_cycles,45035,Bed Rest Flight Chemistry,C1G0003,In-BR,3.94265839467,72.8500055512,False
+Exploratory / post-submission,R2,all_11_cycles,45035,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.04315978606,32.9299433774,False
+Exploratory / post-submission,R2,all_11_cycles,45035,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.07257230188,96.9734650827,True
+Exploratory / post-submission,R2,all_11_cycles,45035,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.09197622378,35.2925502387,False
+Exploratory / post-submission,R2,all_11_cycles,45035,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,3.02438550348,31.9573664927,False
+Exploratory / post-submission,R2,all_11_cycles,45035,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.71924722445,64.9139558121,False
+Exploratory / post-submission,R2,all_11_cycles,45035,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,2.81136105993,21.9340512934,False
+Exploratory / post-submission,R2,all_11_cycles,45035,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.45860083279,9.22615743311,False
+Exploratory / post-submission,R2,all_11_cycles,45035,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.2933483403,94.0401909626,False
+Exploratory / post-submission,R2,all_11_cycles,45035,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,3.91441019694,71.9618074831,False
+Exploratory / post-submission,R2,all_11_cycles,45035,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.03829489905,32.6812479183,False
+Exploratory / post-submission,R2,all_11_cycles,45035,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.51515110546,95.0971466637,True
+Exploratory / post-submission,R2,drop_2021_2023,41272,Inspiration4,C001,Postflight,3.35916876503,48.6552626478,False
+Exploratory / post-submission,R2,drop_2021_2023,41272,Inspiration4,C001,Preflight,3.31112529687,46.2298895135,False
+Exploratory / post-submission,R2,drop_2021_2023,41272,Inspiration4,C002,Postflight,2.4755992534,9.9171351037,False
+Exploratory / post-submission,R2,drop_2021_2023,41272,Inspiration4,C002,Preflight,2.80398551978,21.8259352588,False
+Exploratory / post-submission,R2,drop_2021_2023,41272,Inspiration4,C003,Postflight,3.59701344263,59.7402597403,False
+Exploratory / post-submission,R2,drop_2021_2023,41272,Inspiration4,C003,Preflight,4.70230057425,89.0022291142,False
+Exploratory / post-submission,R2,drop_2021_2023,41272,Inspiration4,C004,Postflight,3.38153564028,49.8013180849,False
+Exploratory / post-submission,R2,drop_2021_2023,41272,Inspiration4,C004,Preflight,3.29828812745,45.592653615,False
+Exploratory / post-submission,R2,drop_2021_2023,41272,Bed Rest Flight Chemistry,C1G0001,In-BR,3.90587121612,71.5618336887,False
+Exploratory / post-submission,R2,drop_2021_2023,41272,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.21612410306,41.44698585,False
+Exploratory / post-submission,R2,drop_2021_2023,41272,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.6418917953,88.2075014538,False
+Exploratory / post-submission,R2,drop_2021_2023,41272,Bed Rest Flight Chemistry,C1G0002,In-BR,3.6279895434,61.0849970925,False
+Exploratory / post-submission,R2,drop_2021_2023,41272,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.06882092933,34.2435549525,False
+Exploratory / post-submission,R2,drop_2021_2023,41272,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.57986304108,95.3891257996,True
+Exploratory / post-submission,R2,drop_2021_2023,41272,Bed Rest Flight Chemistry,C1G0003,In-BR,3.93457939345,72.4655941074,False
+Exploratory / post-submission,R2,drop_2021_2023,41272,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.04578013266,33.104768366,False
+Exploratory / post-submission,R2,drop_2021_2023,41272,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.10199290262,97.0464237255,True
+Exploratory / post-submission,R2,drop_2021_2023,41272,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.07048277208,34.3307811591,False
+Exploratory / post-submission,R2,drop_2021_2023,41272,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,3.01135109678,31.3263229308,False
+Exploratory / post-submission,R2,drop_2021_2023,41272,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.71379443898,64.5570847063,False
+Exploratory / post-submission,R2,drop_2021_2023,41272,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,2.8084416824,21.9906958713,False
+Exploratory / post-submission,R2,drop_2021_2023,41272,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.45345948843,9.31624345803,False
+Exploratory / post-submission,R2,drop_2021_2023,41272,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.3327723994,94.2479162628,False
+Exploratory / post-submission,R2,drop_2021_2023,41272,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,3.91950414134,72.039154875,False
+Exploratory / post-submission,R2,drop_2021_2023,41272,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.04092512316,32.8430897461,False
+Exploratory / post-submission,R2,drop_2021_2023,41272,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.56682097583,95.3261290948,True
+Exploratory / post-submission,R2,drop_1999_2000,41766,Inspiration4,C001,Postflight,3.3813629895,49.8300052674,False
+Exploratory / post-submission,R2,drop_1999_2000,41766,Inspiration4,C001,Preflight,3.34843553084,48.1492122779,False
+Exploratory / post-submission,R2,drop_1999_2000,41766,Inspiration4,C002,Postflight,2.45244050842,9.0839438778,False
+Exploratory / post-submission,R2,drop_1999_2000,41766,Inspiration4,C002,Preflight,2.81952395667,22.2310012929,False
+Exploratory / post-submission,R2,drop_1999_2000,41766,Inspiration4,C003,Postflight,3.58210221264,59.4191447589,False
+Exploratory / post-submission,R2,drop_1999_2000,41766,Inspiration4,C003,Preflight,4.66289777585,88.5337355744,False
+Exploratory / post-submission,R2,drop_1999_2000,41766,Inspiration4,C004,Postflight,3.39079489146,50.2490063688,False
+Exploratory / post-submission,R2,drop_1999_2000,41766,Inspiration4,C004,Preflight,3.29466924431,45.4819709812,False
+Exploratory / post-submission,R2,drop_1999_2000,41766,Bed Rest Flight Chemistry,C1G0001,In-BR,3.97720571443,74.1224919791,False
+Exploratory / post-submission,R2,drop_1999_2000,41766,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.23634751899,42.4819230953,False
+Exploratory / post-submission,R2,drop_1999_2000,41766,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.71042590365,89.0820284442,False
+Exploratory / post-submission,R2,drop_1999_2000,41766,Bed Rest Flight Chemistry,C1G0002,In-BR,3.64072687172,61.885265527,False
+Exploratory / post-submission,R2,drop_1999_2000,41766,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.07401633023,34.5879423454,False
+Exploratory / post-submission,R2,drop_1999_2000,41766,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.60315890196,95.4460566011,True
+Exploratory / post-submission,R2,drop_1999_2000,41766,Bed Rest Flight Chemistry,C1G0003,In-BR,3.95454045157,73.4233587128,False
+Exploratory / post-submission,R2,drop_1999_2000,41766,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.03986202009,32.8353205957,False
+Exploratory / post-submission,R2,drop_1999_2000,41766,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.12663711983,97.0669922904,True
+Exploratory / post-submission,R2,drop_1999_2000,41766,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.10955229525,36.3094382991,False
+Exploratory / post-submission,R2,drop_1999_2000,41766,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,3.02510784328,32.0523871091,False
+Exploratory / post-submission,R2,drop_1999_2000,41766,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.73544516199,65.7328927836,False
+Exploratory / post-submission,R2,drop_1999_2000,41766,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,2.81236298068,21.9053775798,False
+Exploratory / post-submission,R2,drop_1999_2000,41766,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.46562457339,9.450270555,False
+Exploratory / post-submission,R2,drop_1999_2000,41766,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.36254541613,94.3782023656,False
+Exploratory / post-submission,R2,drop_1999_2000,41766,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,3.92225917382,72.3890245654,False
+Exploratory / post-submission,R2,drop_1999_2000,41766,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.04285331926,32.9622180721,False
+Exploratory / post-submission,R2,drop_1999_2000,41766,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.56127725128,95.2832447445,True
+Exploratory / post-submission,R2,drop_both_endpoints,38003,Inspiration4,C001,Postflight,3.38503138461,49.9697392311,False
+Exploratory / post-submission,R2,drop_both_endpoints,38003,Inspiration4,C001,Preflight,3.36014101432,48.7672025893,False
+Exploratory / post-submission,R2,drop_both_endpoints,38003,Inspiration4,C002,Postflight,2.50943478389,10.9122963977,False
+Exploratory / post-submission,R2,drop_both_endpoints,38003,Inspiration4,C002,Preflight,2.87039036703,24.6980501539,False
+Exploratory / post-submission,R2,drop_both_endpoints,38003,Inspiration4,C003,Postflight,3.62707503643,61.2056942873,False
+Exploratory / post-submission,R2,drop_both_endpoints,38003,Inspiration4,C003,Preflight,4.72744371108,89.2850564429,False
+Exploratory / post-submission,R2,drop_both_endpoints,38003,Inspiration4,C004,Postflight,3.42003005517,51.7169697129,False
+Exploratory / post-submission,R2,drop_both_endpoints,38003,Inspiration4,C004,Preflight,3.31452349972,46.5094860932,False
+Exploratory / post-submission,R2,drop_both_endpoints,38003,Bed Rest Flight Chemistry,C1G0001,In-BR,3.96452748702,73.5757703339,False
+Exploratory / post-submission,R2,drop_both_endpoints,38003,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.23190756524,42.4177038655,False
+Exploratory / post-submission,R2,drop_both_endpoints,38003,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.72272847404,89.2192721627,False
+Exploratory / post-submission,R2,drop_both_endpoints,38003,Bed Rest Flight Chemistry,C1G0002,In-BR,3.64627514074,62.0082625056,False
+Exploratory / post-submission,R2,drop_both_endpoints,38003,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.07208597966,34.5525353262,False
+Exploratory / post-submission,R2,drop_both_endpoints,38003,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.64369265241,95.6266610531,True
+Exploratory / post-submission,R2,drop_both_endpoints,38003,Bed Rest Flight Chemistry,C1G0003,In-BR,3.95482841571,73.3126332132,False
+Exploratory / post-submission,R2,drop_both_endpoints,38003,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.04468114311,33.1526458437,False
+Exploratory / post-submission,R2,drop_both_endpoints,38003,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.17859007307,97.1923269216,True
+Exploratory / post-submission,R2,drop_both_endpoints,38003,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.0906538673,35.489303476,False
+Exploratory / post-submission,R2,drop_both_endpoints,38003,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,3.01562286825,31.6948661948,False
+Exploratory / post-submission,R2,drop_both_endpoints,38003,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.74232319115,65.9368997184,False
+Exploratory / post-submission,R2,drop_both_endpoints,38003,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,2.81412973934,22.2719259006,False
+Exploratory / post-submission,R2,drop_both_endpoints,38003,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.45894608607,9.50714417283,False
+Exploratory / post-submission,R2,drop_both_endpoints,38003,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.41714414281,94.6609478199,False
+Exploratory / post-submission,R2,drop_both_endpoints,38003,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,3.93425984478,72.7232060627,False
+Exploratory / post-submission,R2,drop_both_endpoints,38003,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.04811503189,33.3605241691,False
+Exploratory / post-submission,R2,drop_both_endpoints,38003,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.63755611687,95.5950845986,True
+Exploratory / post-submission,R2,era_1999_2016,35120,Inspiration4,C001,Postflight,3.35327550863,48.8724373576,False
+Exploratory / post-submission,R2,era_1999_2016,35120,Inspiration4,C001,Preflight,3.34674406019,48.5706150342,False
+Exploratory / post-submission,R2,era_1999_2016,35120,Inspiration4,C002,Postflight,2.58694061608,13.5620728929,False
+Exploratory / post-submission,R2,era_1999_2016,35120,Inspiration4,C002,Preflight,2.96905213181,30.0370159453,False
+Exploratory / post-submission,R2,era_1999_2016,35120,Inspiration4,C003,Postflight,3.70192749676,64.3451025057,False
+Exploratory / post-submission,R2,era_1999_2016,35120,Inspiration4,C003,Preflight,4.99290906508,91.9362186788,False
+Exploratory / post-submission,R2,era_1999_2016,35120,Inspiration4,C004,Postflight,3.40211344899,51.1645785877,False
+Exploratory / post-submission,R2,era_1999_2016,35120,Inspiration4,C004,Preflight,3.29462041073,45.8456719818,False
+Exploratory / post-submission,R2,era_1999_2016,35120,Bed Rest Flight Chemistry,C1G0001,In-BR,3.85660689903,70.0939635535,False
+Exploratory / post-submission,R2,era_1999_2016,35120,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.2181595201,42.0444191344,False
+Exploratory / post-submission,R2,era_1999_2016,35120,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.63705896405,88.1093394077,False
+Exploratory / post-submission,R2,era_1999_2016,35120,Bed Rest Flight Chemistry,C1G0002,In-BR,3.66268169211,62.736332574,False
+Exploratory / post-submission,R2,era_1999_2016,35120,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.10923965386,36.6828018223,False
+Exploratory / post-submission,R2,era_1999_2016,35120,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.62108172507,95.4954441913,True
+Exploratory / post-submission,R2,era_1999_2016,35120,Bed Rest Flight Chemistry,C1G0003,In-BR,3.93978302061,72.8986332574,False
+Exploratory / post-submission,R2,era_1999_2016,35120,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.05085881294,33.9009111617,False
+Exploratory / post-submission,R2,era_1999_2016,35120,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.17667312452,97.215261959,True
+Exploratory / post-submission,R2,era_1999_2016,35120,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.03114197074,32.9413439636,False
+Exploratory / post-submission,R2,era_1999_2016,35120,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,3.01187079534,32.0501138952,False
+Exploratory / post-submission,R2,era_1999_2016,35120,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.73515773299,65.5865603645,False
+Exploratory / post-submission,R2,era_1999_2016,35120,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,2.81959554896,23.0523917995,False
+Exploratory / post-submission,R2,era_1999_2016,35120,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.53804772727,12.0615034169,False
+Exploratory / post-submission,R2,era_1999_2016,35120,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.35510462877,94.2995444191,False
+Exploratory / post-submission,R2,era_1999_2016,35120,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,3.94431670089,73.0296127563,False
+Exploratory / post-submission,R2,era_1999_2016,35120,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.05366897771,33.9977220957,False
+Exploratory / post-submission,R2,era_1999_2016,35120,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.64646577059,95.6007972665,True
+Exploratory / post-submission,R2,era_2017_2023,9915,Inspiration4,C001,Postflight,3.80788825653,68.9460413515,False
+Exploratory / post-submission,R2,era_2017_2023,9915,Inspiration4,C001,Preflight,3.57715478821,59.8184568835,False
+Exploratory / post-submission,R2,era_2017_2023,9915,Inspiration4,C002,Postflight,2.6729728926,16.6011094302,False
+Exploratory / post-submission,R2,era_2017_2023,9915,Inspiration4,C002,Preflight,2.8388329879,23.459404942,False
+Exploratory / post-submission,R2,era_2017_2023,9915,Inspiration4,C003,Postflight,3.6268220168,62.0574886536,False
+Exploratory / post-submission,R2,era_2017_2023,9915,Inspiration4,C003,Preflight,4.41457174009,84.6192637418,False
+Exploratory / post-submission,R2,era_2017_2023,9915,Inspiration4,C004,Postflight,3.6228393735,61.8961169945,False
+Exploratory / post-submission,R2,era_2017_2023,9915,Inspiration4,C004,Preflight,3.69215047163,64.2763489662,False
+Exploratory / post-submission,R2,era_2017_2023,9915,Bed Rest Flight Chemistry,C1G0001,In-BR,4.9950414225,91.8507312153,False
+Exploratory / post-submission,R2,era_2017_2023,9915,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.92267777344,72.9198184569,False
+Exploratory / post-submission,R2,era_2017_2023,9915,Bed Rest Flight Chemistry,C1G0001,Pre-BR,5.75897809438,95.683308119,True
+Exploratory / post-submission,R2,era_2017_2023,9915,Bed Rest Flight Chemistry,C1G0002,In-BR,4.29411218339,82.5718608169,False
+Exploratory / post-submission,R2,era_2017_2023,9915,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.60330640549,60.9984871407,False
+Exploratory / post-submission,R2,era_2017_2023,9915,Bed Rest Flight Chemistry,C1G0002,Pre-BR,6.21123537012,97.1356530509,True
+Exploratory / post-submission,R2,era_2017_2023,9915,Bed Rest Flight Chemistry,C1G0003,In-BR,4.7482540039,89.4402420575,False
+Exploratory / post-submission,R2,era_2017_2023,9915,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.66683398286,63.4997478568,False
+Exploratory / post-submission,R2,era_2017_2023,9915,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.37767526921,97.3676248109,True
+Exploratory / post-submission,R2,era_2017_2023,9915,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,4.16989962939,79.7881996974,False
+Exploratory / post-submission,R2,era_2017_2023,9915,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,3.77882732953,67.9878971256,False
+Exploratory / post-submission,R2,era_2017_2023,9915,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,4.86331438899,90.6707009581,False
+Exploratory / post-submission,R2,era_2017_2023,9915,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,3.61856770544,61.7246596067,False
+Exploratory / post-submission,R2,era_2017_2023,9915,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,3.00574466053,31.366616238,False
+Exploratory / post-submission,R2,era_2017_2023,9915,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,6.02161182929,96.4699949571,True
+Exploratory / post-submission,R2,era_2017_2023,9915,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,4.78826977781,89.9041855774,False
+Exploratory / post-submission,R2,era_2017_2023,9915,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.56755811799,59.4049420071,False
+Exploratory / post-submission,R2,era_2017_2023,9915,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,6.15283089237,96.9440242057,True
+Exploratory / post-submission,R7,all_11_cycles,26846,Inspiration4,C001,Postflight,3.52290011493,53.7063249646,False
+Exploratory / post-submission,R7,all_11_cycles,26846,Inspiration4,C001,Preflight,3.53561800646,54.298591969,False
+Exploratory / post-submission,R7,all_11_cycles,26846,Inspiration4,C002,Postflight,2.69879481223,14.4490799374,False
+Exploratory / post-submission,R7,all_11_cycles,26846,Inspiration4,C002,Preflight,3.06873382582,30.7122103852,False
+Exploratory / post-submission,R7,all_11_cycles,26846,Inspiration4,C003,Postflight,3.79398845539,66.2035312523,False
+Exploratory / post-submission,R7,all_11_cycles,26846,Inspiration4,C003,Preflight,4.95990976694,92.9002458467,False
+Exploratory / post-submission,R7,all_11_cycles,26846,Inspiration4,C004,Postflight,3.60313765211,57.6696714594,False
+Exploratory / post-submission,R7,all_11_cycles,26846,Inspiration4,C004,Preflight,3.49929985837,52.6000148998,False
+Exploratory / post-submission,R7,all_11_cycles,26846,Bed Rest Flight Chemistry,C1G0001,In-BR,4.13396530141,78.2798182225,False
+Exploratory / post-submission,R7,all_11_cycles,26846,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.36804710947,45.8466810698,False
+Exploratory / post-submission,R7,all_11_cycles,26846,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.70908721058,90.0767339641,False
+Exploratory / post-submission,R7,all_11_cycles,26846,Bed Rest Flight Chemistry,C1G0002,In-BR,3.93808166268,71.8468300678,False
+Exploratory / post-submission,R7,all_11_cycles,26846,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.40465656267,47.7054309767,False
+Exploratory / post-submission,R7,all_11_cycles,26846,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.9481393499,97.4037100499,True
+Exploratory / post-submission,R7,all_11_cycles,26846,Bed Rest Flight Chemistry,C1G0003,In-BR,4.03634220136,75.1657602622,False
+Exploratory / post-submission,R7,all_11_cycles,26846,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.18514439471,36.7838784176,False
+Exploratory / post-submission,R7,all_11_cycles,26846,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.17601571673,97.8693287641,True
+Exploratory / post-submission,R7,all_11_cycles,26846,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.22638797296,38.8102510616,False
+Exploratory / post-submission,R7,all_11_cycles,26846,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,3.13809055108,34.195038367,False
+Exploratory / post-submission,R7,all_11_cycles,26846,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.70864086141,62.5679803323,False
+Exploratory / post-submission,R7,all_11_cycles,26846,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,3.16728704819,35.8824405871,False
+Exploratory / post-submission,R7,all_11_cycles,26846,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.85724715465,20.6697459584,False
+Exploratory / post-submission,R7,all_11_cycles,26846,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.71699133017,96.8598673918,True
+Exploratory / post-submission,R7,all_11_cycles,26846,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,4.05678238907,75.7580272666,False
+Exploratory / post-submission,R7,all_11_cycles,26846,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.2031069345,37.6927661477,False
+Exploratory / post-submission,R7,all_11_cycles,26846,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.60673818239,96.5171720182,True
+Exploratory / post-submission,R7,drop_2021_2023,24293,Inspiration4,C001,Postflight,3.53649751221,54.3613386572,False
+Exploratory / post-submission,R7,drop_2021_2023,24293,Inspiration4,C001,Preflight,3.54616542749,54.842958877,False
+Exploratory / post-submission,R7,drop_2021_2023,24293,Inspiration4,C002,Postflight,2.74839598013,16.5438603713,False
+Exploratory / post-submission,R7,drop_2021_2023,24293,Inspiration4,C002,Preflight,3.10909573196,32.8530852509,False
+Exploratory / post-submission,R7,drop_2021_2023,24293,Inspiration4,C003,Postflight,3.84826155567,68.3200922076,False
+Exploratory / post-submission,R7,drop_2021_2023,24293,Inspiration4,C003,Preflight,5.032187146,93.4013913473,False
+Exploratory / post-submission,R7,drop_2021_2023,24293,Inspiration4,C004,Postflight,3.63092935259,58.798830939,False
+Exploratory / post-submission,R7,drop_2021_2023,24293,Inspiration4,C004,Preflight,3.52582932639,53.7973901947,False
+Exploratory / post-submission,R7,drop_2021_2023,24293,Bed Rest Flight Chemistry,C1G0001,In-BR,4.129310811,77.9072160705,False
+Exploratory / post-submission,R7,drop_2021_2023,24293,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.36280580645,45.6180792821,False
+Exploratory / post-submission,R7,drop_2021_2023,24293,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.73438249118,90.1370765241,False
+Exploratory / post-submission,R7,drop_2021_2023,24293,Bed Rest Flight Chemistry,C1G0002,In-BR,3.94792771306,72.0289795414,False
+Exploratory / post-submission,R7,drop_2021_2023,24293,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.41183623465,47.9850162598,False
+Exploratory / post-submission,R7,drop_2021_2023,24293,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.98387628306,97.5054542461,True
+Exploratory / post-submission,R7,drop_2021_2023,24293,Bed Rest Flight Chemistry,C1G0003,In-BR,4.03983908068,75.1739184127,False
+Exploratory / post-submission,R7,drop_2021_2023,24293,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.18781571477,36.9571481497,False
+Exploratory / post-submission,R7,drop_2021_2023,24293,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.24620931629,97.9706088174,True
+Exploratory / post-submission,R7,drop_2021_2023,24293,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.2072596652,37.9986004199,False
+Exploratory / post-submission,R7,drop_2021_2023,24293,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,3.12533300824,33.7257646236,False
+Exploratory / post-submission,R7,drop_2021_2023,24293,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.72154114158,63.0058041411,False
+Exploratory / post-submission,R7,drop_2021_2023,24293,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,3.16942919979,36.0144897707,False
+Exploratory / post-submission,R7,drop_2021_2023,24293,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.85713623223,20.9319557074,False
+Exploratory / post-submission,R7,drop_2021_2023,24293,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.76266041318,96.9456221957,True
+Exploratory / post-submission,R7,drop_2021_2023,24293,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,4.06964430397,76.1742065616,False
+Exploratory / post-submission,R7,drop_2021_2023,24293,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.20834386176,38.0562301898,False
+Exploratory / post-submission,R7,drop_2021_2023,24293,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.69501056752,96.7850821224,True
+Exploratory / post-submission,R7,drop_1999_2000,26846,Inspiration4,C001,Postflight,3.52290011493,53.7063249646,False
+Exploratory / post-submission,R7,drop_1999_2000,26846,Inspiration4,C001,Preflight,3.53561800646,54.298591969,False
+Exploratory / post-submission,R7,drop_1999_2000,26846,Inspiration4,C002,Postflight,2.69879481223,14.4490799374,False
+Exploratory / post-submission,R7,drop_1999_2000,26846,Inspiration4,C002,Preflight,3.06873382582,30.7122103852,False
+Exploratory / post-submission,R7,drop_1999_2000,26846,Inspiration4,C003,Postflight,3.79398845539,66.2035312523,False
+Exploratory / post-submission,R7,drop_1999_2000,26846,Inspiration4,C003,Preflight,4.95990976694,92.9002458467,False
+Exploratory / post-submission,R7,drop_1999_2000,26846,Inspiration4,C004,Postflight,3.60313765211,57.6696714594,False
+Exploratory / post-submission,R7,drop_1999_2000,26846,Inspiration4,C004,Preflight,3.49929985837,52.6000148998,False
+Exploratory / post-submission,R7,drop_1999_2000,26846,Bed Rest Flight Chemistry,C1G0001,In-BR,4.13396530141,78.2798182225,False
+Exploratory / post-submission,R7,drop_1999_2000,26846,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.36804710947,45.8466810698,False
+Exploratory / post-submission,R7,drop_1999_2000,26846,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.70908721058,90.0767339641,False
+Exploratory / post-submission,R7,drop_1999_2000,26846,Bed Rest Flight Chemistry,C1G0002,In-BR,3.93808166268,71.8468300678,False
+Exploratory / post-submission,R7,drop_1999_2000,26846,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.40465656267,47.7054309767,False
+Exploratory / post-submission,R7,drop_1999_2000,26846,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.9481393499,97.4037100499,True
+Exploratory / post-submission,R7,drop_1999_2000,26846,Bed Rest Flight Chemistry,C1G0003,In-BR,4.03634220136,75.1657602622,False
+Exploratory / post-submission,R7,drop_1999_2000,26846,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.18514439471,36.7838784176,False
+Exploratory / post-submission,R7,drop_1999_2000,26846,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.17601571673,97.8693287641,True
+Exploratory / post-submission,R7,drop_1999_2000,26846,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.22638797296,38.8102510616,False
+Exploratory / post-submission,R7,drop_1999_2000,26846,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,3.13809055108,34.195038367,False
+Exploratory / post-submission,R7,drop_1999_2000,26846,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.70864086141,62.5679803323,False
+Exploratory / post-submission,R7,drop_1999_2000,26846,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,3.16728704819,35.8824405871,False
+Exploratory / post-submission,R7,drop_1999_2000,26846,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.85724715465,20.6697459584,False
+Exploratory / post-submission,R7,drop_1999_2000,26846,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.71699133017,96.8598673918,True
+Exploratory / post-submission,R7,drop_1999_2000,26846,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,4.05678238907,75.7580272666,False
+Exploratory / post-submission,R7,drop_1999_2000,26846,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.2031069345,37.6927661477,False
+Exploratory / post-submission,R7,drop_1999_2000,26846,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.60673818239,96.5171720182,True
+Exploratory / post-submission,R7,drop_both_endpoints,24293,Inspiration4,C001,Postflight,3.53649751221,54.3613386572,False
+Exploratory / post-submission,R7,drop_both_endpoints,24293,Inspiration4,C001,Preflight,3.54616542749,54.842958877,False
+Exploratory / post-submission,R7,drop_both_endpoints,24293,Inspiration4,C002,Postflight,2.74839598013,16.5438603713,False
+Exploratory / post-submission,R7,drop_both_endpoints,24293,Inspiration4,C002,Preflight,3.10909573196,32.8530852509,False
+Exploratory / post-submission,R7,drop_both_endpoints,24293,Inspiration4,C003,Postflight,3.84826155567,68.3200922076,False
+Exploratory / post-submission,R7,drop_both_endpoints,24293,Inspiration4,C003,Preflight,5.032187146,93.4013913473,False
+Exploratory / post-submission,R7,drop_both_endpoints,24293,Inspiration4,C004,Postflight,3.63092935259,58.798830939,False
+Exploratory / post-submission,R7,drop_both_endpoints,24293,Inspiration4,C004,Preflight,3.52582932639,53.7973901947,False
+Exploratory / post-submission,R7,drop_both_endpoints,24293,Bed Rest Flight Chemistry,C1G0001,In-BR,4.129310811,77.9072160705,False
+Exploratory / post-submission,R7,drop_both_endpoints,24293,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.36280580645,45.6180792821,False
+Exploratory / post-submission,R7,drop_both_endpoints,24293,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.73438249118,90.1370765241,False
+Exploratory / post-submission,R7,drop_both_endpoints,24293,Bed Rest Flight Chemistry,C1G0002,In-BR,3.94792771306,72.0289795414,False
+Exploratory / post-submission,R7,drop_both_endpoints,24293,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.41183623465,47.9850162598,False
+Exploratory / post-submission,R7,drop_both_endpoints,24293,Bed Rest Flight Chemistry,C1G0002,Pre-BR,5.98387628306,97.5054542461,True
+Exploratory / post-submission,R7,drop_both_endpoints,24293,Bed Rest Flight Chemistry,C1G0003,In-BR,4.03983908068,75.1739184127,False
+Exploratory / post-submission,R7,drop_both_endpoints,24293,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.18781571477,36.9571481497,False
+Exploratory / post-submission,R7,drop_both_endpoints,24293,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.24620931629,97.9706088174,True
+Exploratory / post-submission,R7,drop_both_endpoints,24293,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.2072596652,37.9986004199,False
+Exploratory / post-submission,R7,drop_both_endpoints,24293,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,3.12533300824,33.7257646236,False
+Exploratory / post-submission,R7,drop_both_endpoints,24293,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.72154114158,63.0058041411,False
+Exploratory / post-submission,R7,drop_both_endpoints,24293,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,3.16942919979,36.0144897707,False
+Exploratory / post-submission,R7,drop_both_endpoints,24293,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.85713623223,20.9319557074,False
+Exploratory / post-submission,R7,drop_both_endpoints,24293,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.76266041318,96.9456221957,True
+Exploratory / post-submission,R7,drop_both_endpoints,24293,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,4.06964430397,76.1742065616,False
+Exploratory / post-submission,R7,drop_both_endpoints,24293,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.20834386176,38.0562301898,False
+Exploratory / post-submission,R7,drop_both_endpoints,24293,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.69501056752,96.7850821224,True
+Exploratory / post-submission,R7,era_1999_2016,20559,Inspiration4,C001,Postflight,3.54682231109,55.4307116105,False
+Exploratory / post-submission,R7,era_1999_2016,20559,Inspiration4,C001,Preflight,3.62985756057,59.2489907097,False
+Exploratory / post-submission,R7,era_1999_2016,20559,Inspiration4,C002,Postflight,2.90100281143,23.1771973345,False
+Exploratory / post-submission,R7,era_1999_2016,20559,Inspiration4,C002,Preflight,3.33102362729,44.6519772362,False
+Exploratory / post-submission,R7,era_1999_2016,20559,Inspiration4,C003,Postflight,4.01508277144,74.7555814972,False
+Exploratory / post-submission,R7,era_1999_2016,20559,Inspiration4,C003,Preflight,5.44752106241,95.7488204679,True
+Exploratory / post-submission,R7,era_1999_2016,20559,Inspiration4,C004,Postflight,3.66133537514,60.6498370543,False
+Exploratory / post-submission,R7,era_1999_2016,20559,Inspiration4,C004,Preflight,3.51667668966,53.7574784766,False
+Exploratory / post-submission,R7,era_1999_2016,20559,Bed Rest Flight Chemistry,C1G0001,In-BR,4.12218987833,78.22851306,False
+Exploratory / post-submission,R7,era_1999_2016,20559,Bed Rest Flight Chemistry,C1G0001,Post-BR,3.372307044,46.5586847609,False
+Exploratory / post-submission,R7,era_1999_2016,20559,Bed Rest Flight Chemistry,C1G0001,Pre-BR,4.83670386034,91.3128070431,False
+Exploratory / post-submission,R7,era_1999_2016,20559,Bed Rest Flight Chemistry,C1G0002,In-BR,3.99025277097,73.9043727808,False
+Exploratory / post-submission,R7,era_1999_2016,20559,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.44557475025,50.0559365728,False
+Exploratory / post-submission,R7,era_1999_2016,20559,Bed Rest Flight Chemistry,C1G0002,Pre-BR,6.04243212344,97.4269176516,True
+Exploratory / post-submission,R7,era_1999_2016,20559,Bed Rest Flight Chemistry,C1G0003,In-BR,4.08512167424,77.0854613551,False
+Exploratory / post-submission,R7,era_1999_2016,20559,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.21888466515,39.1215526047,False
+Exploratory / post-submission,R7,era_1999_2016,20559,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.38049988727,98.0106036286,True
+Exploratory / post-submission,R7,era_1999_2016,20559,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,3.19071982199,37.5991050148,False
+Exploratory / post-submission,R7,era_1999_2016,20559,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,3.13172180815,34.5882581838,False
+Exploratory / post-submission,R7,era_1999_2016,20559,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,3.83382386606,68.1356097086,False
+Exploratory / post-submission,R7,era_1999_2016,20559,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,3.19004229911,37.5504645168,False
+Exploratory / post-submission,R7,era_1999_2016,20559,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,2.92638657376,24.3591614378,False
+Exploratory / post-submission,R7,era_1999_2016,20559,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,5.79659831238,96.8189114257,True
+Exploratory / post-submission,R7,era_1999_2016,20559,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,4.1512250918,78.9678486308,False
+Exploratory / post-submission,R7,era_1999_2016,20559,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.25122966669,40.7947857386,False
+Exploratory / post-submission,R7,era_1999_2016,20559,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,5.86478067304,96.9794250693,True
+Exploratory / post-submission,R7,era_2017_2023,6287,Inspiration4,C001,Postflight,3.85368563489,68.8086527756,False
+Exploratory / post-submission,R7,era_2017_2023,6287,Inspiration4,C001,Preflight,3.8147553925,67.4089390806,False
+Exploratory / post-submission,R7,era_2017_2023,6287,Inspiration4,C002,Postflight,3.09300272336,31.9707332591,False
+Exploratory / post-submission,R7,era_2017_2023,6287,Inspiration4,C002,Preflight,3.29291088963,42.0073166852,False
+Exploratory / post-submission,R7,era_2017_2023,6287,Inspiration4,C003,Postflight,3.92507378687,71.2740575791,False
+Exploratory / post-submission,R7,era_2017_2023,6287,Inspiration4,C003,Preflight,4.82372245387,91.8562112295,False
+Exploratory / post-submission,R7,era_2017_2023,6287,Inspiration4,C004,Postflight,3.96382767257,72.8010179736,False
+Exploratory / post-submission,R7,era_2017_2023,6287,Inspiration4,C004,Preflight,3.95997199975,72.6260537617,False
+Exploratory / post-submission,R7,era_2017_2023,6287,Bed Rest Flight Chemistry,C1G0001,In-BR,5.19972228941,94.9260378559,False
+Exploratory / post-submission,R7,era_2017_2023,6287,Bed Rest Flight Chemistry,C1G0001,Post-BR,4.10993794956,77.7954509305,False
+Exploratory / post-submission,R7,era_2017_2023,6287,Bed Rest Flight Chemistry,C1G0001,Pre-BR,5.66363097117,96.9619850485,True
+Exploratory / post-submission,R7,era_2017_2023,6287,Bed Rest Flight Chemistry,C1G0002,In-BR,4.46889727356,86.7504374105,False
+Exploratory / post-submission,R7,era_2017_2023,6287,Bed Rest Flight Chemistry,C1G0002,Post-BR,3.85594937616,68.8563702879,False
+Exploratory / post-submission,R7,era_2017_2023,6287,Bed Rest Flight Chemistry,C1G0002,Pre-BR,6.52465030351,98.4253220932,True
+Exploratory / post-submission,R7,era_2017_2023,6287,Bed Rest Flight Chemistry,C1G0003,In-BR,4.71871300754,90.7746142834,False
+Exploratory / post-submission,R7,era_2017_2023,6287,Bed Rest Flight Chemistry,C1G0003,Post-BR,3.72189019069,63.5279147447,False
+Exploratory / post-submission,R7,era_2017_2023,6287,Bed Rest Flight Chemistry,C1G0003,Pre-BR,6.2618671315,98.1867345316,True
+Exploratory / post-submission,R7,era_2017_2023,6287,Bed Rest pooled overlap workbook v3,C1G0001,In-BR,4.36675088623,84.6190551933,False
+Exploratory / post-submission,R7,era_2017_2023,6287,Bed Rest pooled overlap workbook v3,C1G0001,Post-BR,3.96759990022,72.9918880229,False
+Exploratory / post-submission,R7,era_2017_2023,6287,Bed Rest pooled overlap workbook v3,C1G0001,Pre-BR,4.82203016752,91.8403053921,False
+Exploratory / post-submission,R7,era_2017_2023,6287,Bed Rest pooled overlap workbook v3,C1G0002,In-BR,3.83709019549,68.1883251153,False
+Exploratory / post-submission,R7,era_2017_2023,6287,Bed Rest pooled overlap workbook v3,C1G0002,Post-BR,3.33596781701,44.1705105774,False
+Exploratory / post-submission,R7,era_2017_2023,6287,Bed Rest pooled overlap workbook v3,C1G0002,Pre-BR,6.43317716083,98.3616987434,True
+Exploratory / post-submission,R7,era_2017_2023,6287,Bed Rest pooled overlap workbook v3,C1G0003,In-BR,4.7960997095,91.6017178304,False
+Exploratory / post-submission,R7,era_2017_2023,6287,Bed Rest pooled overlap workbook v3,C1G0003,Post-BR,3.63632388592,59.5037378718,False
+Exploratory / post-submission,R7,era_2017_2023,6287,Bed Rest pooled overlap workbook v3,C1G0003,Pre-BR,6.08745880748,97.8845236202,True

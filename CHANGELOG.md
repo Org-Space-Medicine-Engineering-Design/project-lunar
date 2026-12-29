@@ -11,6 +11,7 @@ All notable changes to the active LUNAR workflow are documented here. The Data C
 - Self-reported health conditions filled in the linked reference from the public CDC questionnaires, a reference with no reported condition (R7), and a check that the 14 markers move in the expected direction in disease subgroups (`scripts/validation/check_condition_marker_directions.py`, `output/exploratory/nhanes_condition_check/`).
 - Review follow-up on the NHANES reference: the 2017-March 2020 examination weight is carried as WTMECPRP, and `select_reference` warns when a condition filter has only "unknown" values. No result changes.
 - Reconciliation of the NHANES extraction workflows (`scripts/validation/reconcile_nhanes_extraction.py`, `output/exploratory/nhanes_reconciliation/`). See `docs/validation/nhanes-reference-population.md`.
+- NHANES cycle-shift, duration-pooled weighting, cycle-policy and leave-one-cycle-out sensitivity outputs for DEI/BSA discussion; exploratory / post-submission only (`output/exploratory/nhanes_cycle_shift_sensitivity/`).
 
 ## hrp-data-challenge-v1.0.0 — Data Challenge submission baseline
 
