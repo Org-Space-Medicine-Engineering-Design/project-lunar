@@ -1,0 +1,53 @@
+reference,step,rows_removed,rows_left
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)",linked reference rows,0,73478
+"R0 corrected loader, repository cycles, all ages (PR #9 primary)","cycles in ['1999-2000', '2001-2002', '2003-2004', '2005-2006', '2009-2010', '2011-2012', '2013-2014', '2015-2016', '2017-March 2020']",12596,60882
+"R1 all cycles incl. 2007-2008 and 2021-2023, all ages",linked reference rows,0,73478
+"R2 adults 18-64, non-pregnant",linked reference rows,0,73478
+"R2 adults 18-64, non-pregnant",drop rows without linked demographics,0,73478
+"R2 adults 18-64, non-pregnant",age >= 18,12428,61050
+"R2 adults 18-64, non-pregnant",age <= 64,14489,46561
+"R2 adults 18-64, non-pregnant",exclude pregnant (RIDEXPRG == 1),1526,45035
+"R3 age 25+, non-pregnant",linked reference rows,0,73478
+"R3 age 25+, non-pregnant",drop rows without linked demographics,0,73478
+"R3 age 25+, non-pregnant",age >= 25,21180,52298
+"R3 age 25+, non-pregnant",exclude pregnant (RIDEXPRG == 1),983,51315
+"R4 age 25-55, non-pregnant",linked reference rows,0,73478
+"R4 age 25-55, non-pregnant",drop rows without linked demographics,0,73478
+"R4 age 25-55, non-pregnant",age >= 25,21180,52298
+"R4 age 25-55, non-pregnant",age <= 55,23147,29151
+"R4 age 25-55, non-pregnant",exclude pregnant (RIDEXPRG == 1),982,28169
+R5 men 18-64,linked reference rows,0,73478
+R5 men 18-64,drop rows without linked demographics,0,73478
+R5 men 18-64,age >= 18,12428,61050
+R5 men 18-64,age <= 64,14489,46561
+R5 men 18-64,sex == male,24392,22169
+"R6 women 18-64, non-pregnant",linked reference rows,0,73478
+"R6 women 18-64, non-pregnant",drop rows without linked demographics,0,73478
+"R6 women 18-64, non-pregnant",age >= 18,12428,61050
+"R6 women 18-64, non-pregnant",age <= 64,14489,46561
+"R6 women 18-64, non-pregnant",sex == female,22169,24392
+"R6 women 18-64, non-pregnant",exclude pregnant (RIDEXPRG == 1),1526,22866
+"R7 adults 20+, non-pregnant, no reported condition",linked reference rows,0,73478
+"R7 adults 20+, non-pregnant, no reported condition",drop rows without linked demographics,0,73478
+"R7 adults 20+, non-pregnant, no reported condition",age >= 20,16380,57098
+"R7 adults 20+, non-pregnant, no reported condition",exclude pregnant (RIDEXPRG == 1),1416,55682
+"R7 adults 20+, non-pregnant, no reported condition",exclude diabetes == yes,7031,48651
+"R7 adults 20+, non-pregnant, no reported condition",exclude diabetes unknown,35,48616
+"R7 adults 20+, non-pregnant, no reported condition",exclude hypertension == yes,15011,33605
+"R7 adults 20+, non-pregnant, no reported condition",exclude hypertension unknown,169,33436
+"R7 adults 20+, non-pregnant, no reported condition",exclude heart_failure == yes,296,33140
+"R7 adults 20+, non-pregnant, no reported condition",exclude heart_failure unknown,42,33098
+"R7 adults 20+, non-pregnant, no reported condition",exclude coronary_heart_disease == yes,354,32744
+"R7 adults 20+, non-pregnant, no reported condition",exclude coronary_heart_disease unknown,37,32707
+"R7 adults 20+, non-pregnant, no reported condition",exclude angina == yes,161,32546
+"R7 adults 20+, non-pregnant, no reported condition",exclude angina unknown,20,32526
+"R7 adults 20+, non-pregnant, no reported condition",exclude heart_attack == yes,205,32321
+"R7 adults 20+, non-pregnant, no reported condition",exclude heart_attack unknown,12,32309
+"R7 adults 20+, non-pregnant, no reported condition",exclude stroke == yes,324,31985
+"R7 adults 20+, non-pregnant, no reported condition",exclude stroke unknown,17,31968
+"R7 adults 20+, non-pregnant, no reported condition",exclude cancer == yes,1912,30056
+"R7 adults 20+, non-pregnant, no reported condition",exclude cancer unknown,24,30032
+"R7 adults 20+, non-pregnant, no reported condition",exclude liver_condition == yes,752,29280
+"R7 adults 20+, non-pregnant, no reported condition",exclude liver_condition unknown,31,29249
+"R7 adults 20+, non-pregnant, no reported condition",exclude kidney_disease == yes,216,29033
+"R7 adults 20+, non-pregnant, no reported condition",exclude kidney_disease unknown,2187,26846
